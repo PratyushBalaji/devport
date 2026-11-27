@@ -2,6 +2,9 @@
 	import { jobs } from '#lib/data/experience.ts';
 
 	let open = $state(0);
+
+	// `**phrase**` in a bullet is drawn in the accent colour.
+	const parts = (s: string) => s.split(/(\*\*[^*]+\*\*)/).map((t) => ({ hi: t.startsWith('**'), t: t.replace(/\*\*/g, '') }));
 </script>
 
 <div class="list">
@@ -19,7 +22,7 @@
 			</h3>
 			<div id="job-{i}" class="body" hidden={open !== i}>
 				<ul>
-					{#each j.bullets as b (b)}<li>{b}</li>{/each}
+					{#each j.bullets as b (b)}<li>{#each parts(b) as p, k (k)}{#if p.hi}<span class="accent">{p.t}</span>{:else}{p.t}{/if}{/each}</li>{/each}
 				</ul>
 				<div class="tags">
 					<span class="where">{j.where} ·</span>
