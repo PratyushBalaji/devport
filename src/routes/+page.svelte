@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { site, education, progress } from '#lib/data/site.ts';
-	import { leets, featured, courseProjects } from '#lib/data/projects.ts';
+	import { leets, featured } from '#lib/data/projects.ts';
 	import { nav } from '#lib/nav.svelte.ts';
 	import { clock } from '#lib/time.svelte.ts';
 	import GitHubIcon from '#lib/components/GitHubIcon.svelte';
@@ -59,7 +59,8 @@
 			]
 		},
 		cryptor: { caption: 'argon2id → xchacha20-poly1305 · 64 KiB chunks' },
-		'bmtc-api': { caption: '~18 endpoints · routes · stops · live vehicles' }
+		'bmtc-api': { caption: '~18 endpoints · routes · stops · live vehicles' },
+		'vim-editor': { caption: 'modal editing · search · undo/redo · macros' }
 	});
 
 	// Track which section is on screen for the header path.
@@ -160,15 +161,12 @@
 
 		<div class="cards">
 			{#each featured as p (p.slug)}
-				<ProjectCard project={p} commit={gh.commits[p.repo]?.[0]}>
+				<ProjectCard project={p} commit={p.repo ? gh.commits[p.repo]?.[0] : undefined}>
 					{#if widgets[p.slug]}<StatRow {...widgets[p.slug]} />{/if}
 				</ProjectCard>
 			{/each}
 		</div>
 
-		{#each courseProjects as c (c.name)}
-			<div class="course"><span><span class="text">{c.name}</span> · {c.desc}</span><span>{c.note}</span></div>
-		{/each}
 	</section>
 
 	<section id="experience" class="block">
@@ -324,19 +322,6 @@
 		gap: 14px;
 	}
 
-	.course {
-		font-size: 12px;
-		color: var(--muted);
-		display: flex;
-		justify-content: space-between;
-		padding: 2px 4px;
-		flex-wrap: wrap;
-		gap: 8px;
-	}
-
-	.course .text {
-		color: var(--text);
-	}
 
 	@media (max-width: 560px) {
 		.degrees {

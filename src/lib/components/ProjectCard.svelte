@@ -19,7 +19,7 @@
 <article class="card" class:wide>
 	<div class="top">
 		<a class="title" href={resolve('/projects/[slug]', { slug: project.slug })}>
-			{#if wide}<span class="muted owner">{'PratyushBalaji / '}</span>{/if}<span class="accent">{project.repo.toLowerCase()}</span>
+			{#if wide}<span class="muted owner">{'PratyushBalaji / '}</span>{/if}<span class="accent">{project.repo?.toLowerCase() ?? project.label ?? project.slug}</span>
 			<span class="muted arrow" aria-hidden="true">→</span>
 		</a>
 		<div class="meta">
@@ -30,7 +30,7 @@
 					<span class="status" style="color: {tone}; border-color: {tone}">{project.status}</span>
 				{/if}
 			{/if}
-			<a class="gh" href="https://github.com/PratyushBalaji/{project.repo}" aria-label="{project.name} on GitHub"><GitHubIcon /></a>
+			{#if project.repo}<a class="gh" href="https://github.com/PratyushBalaji/{project.repo}" aria-label="{project.name} on GitHub"><GitHubIcon /></a>{/if}
 		</div>
 	</div>
 	<p class="desc" class:muted={wide}>{project.card}</p>

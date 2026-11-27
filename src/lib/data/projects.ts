@@ -2,7 +2,8 @@ export type Section = { h: string; paras?: string[]; bullets?: string[] };
 
 export type Project = {
 	slug: string;
-	repo: string; // GitHub repo name, exact case
+	repo?: string; // GitHub repo name, exact case; omit for projects with no public repo
+	label?: string; // card title when there's no repo
 	name: string;
 	card: string; // one line for the home-page card
 	desc: string; // the repo-style description on the project page
@@ -201,11 +202,86 @@ export const featured: Project[] = [
 				]
 			}
 		]
+	},
+	{
+		slug: 'vim-editor',
+		label: 'vim-like-editor',
+		name: 'Vim-like Text Editor',
+		card: 'A modal terminal text editor in C++, built solo for CS 246E.',
+		desc: 'A modal, Vim-style terminal text editor written in C++ with ncurses.',
+		when: 'sep – dec 2025',
+		status: 'course project',
+		tone: 'muted',
+		tags: ['c++', 'ncurses', 'oop', 'design patterns'],
+		stats: [
+			{ v: 'solo', k: 'CS 246E project' },
+			{ v: 'MVC', k: '+ Command, Observer' }
+		],
+		sections: [
+			{
+				h: 'what it is',
+				paras: [
+					'A terminal text editor in the style of Vim, written in C++ with ncurses for CS 246E, Waterloo’s enriched object-oriented programming course. The code is coursework, so it isn’t public.'
+				],
+				bullets: [
+					'Modal editing, search, and file I/O.',
+					'Undo and redo.',
+					'Macros, beyond what the assignment required.'
+				]
+			},
+			{
+				h: 'how it is built',
+				paras: [
+					'Planned in UML first, then structured around SOLID principles with MVC plus the Command and Observer patterns, so each editing action is an object that can be undone and redone.'
+				],
+				bullets: [
+					'Memory managed with RAII and smart pointers.',
+					'Checked for leaks and memory errors with Valgrind and AddressSanitizer.'
+				]
+			}
+		]
+	},
+	{
+		slug: 'devport',
+		repo: 'devport',
+		name: 'DevPort',
+		card: 'The site you are currently on!',
+		desc: 'My developer portfolio.',
+		when: 'nov 2026 – present',
+		status: 'live',
+		tone: 'live',
+		live: 'https://pratyushbalaji.vercel.app/',
+		tags: ['sveltekit', 'svelte 5', 'typescript', 'vercel', 'github actions'],
+		stats: [{ v: 'static', k: 'rebuilt on every push' }],
+		sections: [
+			{
+				h: 'what it is',
+				paras: [
+					'The site you’re on. It’s fully static, but every number on it comes from somewhere real, fetched when the site is built.'
+				],
+				bullets: [
+					'Latest commits, line counts and the language mix come from the GitHub API.',
+					'The LeetCode map is rebuilt from One-Line-Leets’ solution table and LeetCode’s problem list.',
+					'Chennai Metro ridership is read from the tracker’s daily CSV archive; the Trainset Tracker fleet comes from its JSON endpoint.',
+					'If any source is unreachable, the build falls back to a saved snapshot instead of failing.'
+				]
+			},
+			{
+				h: 'details',
+				bullets: [
+					'The metro map behind the intro is traced from the Trainset Tracker’s Namma Metro route map, with animated trains.',
+					'The header path types itself out as you scroll, and each segment is a link.',
+					'GitHub Actions type-checks and builds every push; Vercel deploys main.'
+				]
+			},
+			{
+				h: 'credits',
+				paras: [
+					'Design inspired by jasoncameron.dev. Licensed AGPL-3.0.'
+				]
+			}
+		]
 	}
 ];
 
 export const allProjects = [leets, ...featured];
-
-export const courseProjects = [
-	{ name: 'vim-like editor', desc: 'modal C++/ncurses editor, CS 246E solo project', note: 'course project · no public repo' }
-];

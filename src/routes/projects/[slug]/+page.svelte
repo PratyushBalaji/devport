@@ -10,10 +10,10 @@
 
 	let { data }: PageProps = $props();
 	const p = $derived(data.project);
-	const all = $derived(data.github.commits[p.repo] ?? []);
+	const all = $derived(p.repo ? (data.github.commits[p.repo] ?? []) : []);
 	const human = $derived(all.filter((c) => !c.bot));
 	const commits = $derived((human.length ? human : all).slice(0, 3));
-	const repoUrl = $derived(`https://github.com/${site.github}/${p.repo}`);
+	const repoUrl = $derived(p.repo ? `https://github.com/${site.github}/${p.repo}` : '');
 	const isLeets = $derived(p.slug === 'one-line-leets');
 
 	// `inline code` in write-ups
@@ -31,8 +31,12 @@
 	<div class="frame">
 		<div class="card preview">
 			<div class="top">
-				<span><span class="muted">{`${site.github} / `}</span><b class="accent">{p.repo.toLowerCase()}</b></span>
-				<a class="gh" href={repoUrl} aria-label="{p.name} on GitHub"><GitHubIcon size={18} /></a>
+				{#if p.repo}
+					<span><span class="muted">{`${site.github} / `}</span><b class="accent">{p.repo.toLowerCase()}</b></span>
+					<a class="gh" href={repoUrl} aria-label="{p.name} on GitHub"><GitHubIcon size={18} /></a>
+				{:else}
+					<span><b class="accent">{p.label ?? p.slug}</b> <span class="muted">{'· no public repo'}</span></span>
+				{/if}
 			</div>
 			<p>{p.desc}</p>
 			{#if p.stats.length}
@@ -68,14 +72,14 @@
 	{/each}
 
 	<section class="commits">
-		<div class="muted">recent commits</div>
+		{#if commits.length}<div class="muted">recent commits</div>{/if}
 		{#each commits as c (c.sha)}
 			<a class="row" href={c.url}>
 				<span class="accent">{c.sha}</span><span class="msg">{c.msg}{#if c.problem}{' '}<ProblemTag problem={c.problem} />{/if}</span><span class="muted when">{ago(c.date, clock.now)}</span>
 			</a>
 		{/each}
 		<div class="links">
-			<a class="accent" href={repoUrl}><GitHubIcon size={14} />view on github ↗</a>
+			{#if repoUrl}<a class="accent" href={repoUrl}><GitHubIcon size={14} />view on github ↗</a>{/if}
 			{#if p.live}<a style="color: var(--live)" href={p.live}>● live site ↗</a>{/if}
 		</div>
 	</section>

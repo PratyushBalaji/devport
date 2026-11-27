@@ -6,7 +6,7 @@ import { GITHUB_TOKEN } from '$app/env/private';
 import { snapshot } from '#lib/data/snapshot.ts';
 
 const OWNER = 'PratyushBalaji';
-const FEATURED = ['One-Line-Leets', 'trainset-tracker', 'chennai-metro-ridership-tracker', 'cryptor', 'BMTC-API'];
+const FEATURED = ['One-Line-Leets', 'trainset-tracker', 'chennai-metro-ridership-tracker', 'cryptor', 'BMTC-API', 'devport'];
 const LANGUAGE_REPOS = [
 	...FEATURED,
 	'chennai-metro-ridership-visualisation',
