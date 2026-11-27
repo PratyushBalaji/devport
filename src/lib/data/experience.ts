@@ -5,16 +5,28 @@ export type Job = {
 	when: string;
 	where: string;
 	summary: string;
+	type?: string; // employment type, only where known
+	duration: string;
+	initials: string; // shown when there's no logo
+	logo?: string; // image in static/logos/
+	mode?: string; // on-site / hybrid / remote
+	url?: string;
 	tags: string[];
 	bullets: string[];
 };
 
 export const jobs: Job[] = [
 	{
-		role: 'Procurement Coordinator',
+		role: 'Procurement Coordinator, Major Projects',
 		org: 'Green Infrastructure Partners',
 		when: 'jan – aug 2026',
 		where: 'markham, on',
+		type: 'co-op',
+		duration: '8 mos',
+		initials: 'GIP',
+		logo: '/logos/gip.jpg',
+		url: 'https://gipi.com/',
+		mode: 'on-site',
 		summary: 'automation and approval workflows for major infrastructure projects',
 		tags: ['python', 'selenium', 'groovy', 'power bi'],
 		bullets: [
@@ -24,10 +36,16 @@ export const jobs: Job[] = [
 		]
 	},
 	{
-		role: 'Project Trainee, Risk & Compliance',
+		role: 'Project Trainee, Data Analytics',
 		org: 'Niyo',
 		when: 'jul – sep 2025',
 		where: 'bengaluru',
+		type: 'internship',
+		duration: '3 mos',
+		initials: 'N',
+		logo: '/logos/niyo.jpg',
+		url: 'https://goniyo.com/',
+		mode: 'on-site',
 		summary: 'backend for an internal anti-money-laundering graph platform',
 		tags: ['typescript', 'nestjs', 'neo4j', 'docker', 'aws ec2'],
 		bullets: [
@@ -42,6 +60,11 @@ export const jobs: Job[] = [
 		org: 'The New India Foundation',
 		when: 'sep 2023 – sep 2024',
 		where: 'bengaluru',
+		duration: '1 yr 1 mo',
+		initials: 'NIF',
+		logo: '/logos/nif.jpg',
+		url: 'https://www.newindiafoundation.org/',
+		mode: 'hybrid',
 		summary: 'automated intake for a fellowship programme',
 		tags: ['python', 'pandas'],
 		bullets: [
