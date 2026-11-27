@@ -37,7 +37,7 @@
 			class="grid"
 			role="img"
 			aria-label="Map of all {leets.total} LeetCode problems by number; the {leets.solved.length} with a one-line solution are lit by difficulty"
-			style="aspect-ratio: {COLS} / {rows}; min-width: {COLS * PITCH}px; background-size: calc(100% / {COLS}) calc(100% / {rows})"
+			style="aspect-ratio: {COLS} / {rows}; background-size: calc(100% / {COLS}) calc(100% / {rows})"
 		>
 			{#each leets.solved as s (s.id)}
 				<span

@@ -5,6 +5,7 @@
 	import GitHubIcon from '#lib/components/GitHubIcon.svelte';
 	import LeetsMap from '#lib/components/LeetsMap.svelte';
 	import CommitStrip from '#lib/components/CommitStrip.svelte';
+	import ProblemTag from '#lib/components/ProblemTag.svelte';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -41,7 +42,7 @@
 			{/if}
 			{#if isLeets}<LeetsMap leets={data.github.leets} />{/if}
 			{#if commits[0]}
-				<CommitStrip sha={commits[0].sha} msg={commits[0].msg} date={commits[0].date} url={commits[0].url} />
+				<CommitStrip sha={commits[0].sha} msg={commits[0].msg} date={commits[0].date} url={commits[0].url} problem={commits[0].problem} />
 			{/if}
 		</div>
 	</div>
@@ -70,7 +71,7 @@
 		<div class="muted">recent commits</div>
 		{#each commits as c (c.sha)}
 			<a class="row" href={c.url}>
-				<span class="accent">{c.sha}</span><span class="msg">{c.msg}</span><span class="muted when">{ago(c.date, clock.now)}</span>
+				<span class="accent">{c.sha}</span><span class="msg">{c.msg}{#if c.problem}{' '}<ProblemTag problem={c.problem} />{/if}</span><span class="muted when">{ago(c.date, clock.now)}</span>
 			</a>
 		{/each}
 		<div class="links">

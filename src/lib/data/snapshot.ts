@@ -14,6 +14,8 @@ const c = (repo: string, sha: string, msg: string, date: string, add?: number, d
 
 export const snapshot: GitHubData = {
 	live: false,
+	ridership: { date: '2026-11-25', total: 383129, ncmc: 209865, qr: 166994, other: 6270 },
+	fleet: { asOf: '2026-11-27', inService: 80, testing: 15, inTransit: 0, pending: 64 },
 	commits: {
 		'One-Line-Leets': [
 			c('One-Line-Leets', '94a92f6', 'soln: 2857', '2026-11-19T12:00:00Z'),

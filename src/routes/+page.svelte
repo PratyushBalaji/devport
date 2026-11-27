@@ -2,7 +2,6 @@
 	import { onMount } from 'svelte';
 	import { site, education, progress } from '#lib/data/site.ts';
 	import { leets, featured, courseProjects } from '#lib/data/projects.ts';
-	import { fleet, ridership } from '#lib/data/live.ts';
 	import { nav } from '#lib/nav.svelte.ts';
 	import { clock } from '#lib/time.svelte.ts';
 	import GitHubIcon from '#lib/components/GitHubIcon.svelte';
@@ -26,10 +25,12 @@
 	const day = (iso: string) =>
 		new Date(iso + 'T12:00:00Z').toLocaleDateString('en', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }).toLowerCase();
 
-	const fleetTotal = fleet.inService + fleet.testing + fleet.inTransit + fleet.pending;
-	const widgets: Record<string, { caption: string; stats?: { v: string; k: string; c: string }[]; bars?: { pct: number; c: string; label: string }[] }> = {
+	const fleet = $derived(gh.fleet);
+	const fleetTotal = $derived(fleet.inService + fleet.testing + fleet.inTransit + fleet.pending);
+	const ridership = $derived(gh.ridership);
+	const widgets: Record<string, { caption: string; stats?: { v: string; k: string; c: string }[]; bars?: { pct: number; c: string; label: string }[] }> = $derived({
 		'trainset-tracker': {
-			caption: 'fleet · today · via trainset-tracker',
+			caption: `fleet · as of ${day(fleet.asOf)} · via trainset-tracker`,
 			stats: [
 				{ v: fmt(fleet.inService), k: 'in service', c: 'var(--live)' },
 				{ v: fmt(fleet.testing), k: 'testing', c: 'var(--blue)' },
@@ -59,7 +60,7 @@
 		},
 		cryptor: { caption: 'argon2id → xchacha20-poly1305 · 64 KiB chunks' },
 		'bmtc-api': { caption: '~18 endpoints · routes · stops · live vehicles' }
-	};
+	});
 
 	// Track which section is on screen for the header path.
 	// The current section is the last one whose top has passed 40% of the screen,
@@ -99,7 +100,7 @@
 			<h1>Hi, I'm <span class="accent">Pratyush</span>.</h1>
 			<p>
 				CS @ <a class="ul accent" href="https://uwaterloo.ca">UWaterloo</a>. I reverse-engineer transit APIs, track Bengaluru's metro trains
-				from factory to platform, and write LeetCode in one line of Python.<br />Looking for
+				from factory to platform, and write LeetCode in one line of Python.<br /><br />Looking for
 				<span class="accent">Summer 2027</span> internships in backend, data and infra.
 			</p>
 			<div class="links">
@@ -131,7 +132,10 @@
 				{/each}
 			</div>
 		</div>
-		<div class="map"><MetroMap /></div>
+		<figure class="map">
+			<div class="map-art"><MetroMap /></div>
+			<figcaption>Bengaluru, KA</figcaption>
+		</figure>
 	</section>
 
 	<section id="projects" class="block">
@@ -144,9 +148,13 @@
 			<LeetsMap leets={gh.leets} />
 			{#if gh.leets.latest}
 				{@const l = gh.leets.latest}
-				<CommitStrip sha={l.sha} msg={l.msg} date={l.date} url={l.url}>
-					→ {l.title} · <span style="color: var(--{l.difficulty === 'easy' ? 'easy' : l.difficulty === 'hard' ? 'hard' : 'med'})">{l.difficulty}</span>
-				</CommitStrip>
+				<CommitStrip
+					sha={l.sha}
+					msg={l.msg}
+					date={l.date}
+					url={l.url}
+					problem={{ id: l.id, title: l.title, difficulty: l.difficulty as 'easy' | 'medium' | 'hard' }}
+				/>
 			{/if}
 		</ProjectCard>
 
@@ -276,7 +284,22 @@
 
 	.map {
 		flex: 0 0 290px;
-		height: 280px;
+		height: 300px;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	.map-art {
+		flex: 1;
+		min-height: 0;
+	}
+
+	figcaption {
+		text-align: right;
+		font-size: 11px;
+		color: var(--muted);
 	}
 
 	.block {

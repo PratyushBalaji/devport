@@ -1,6 +1,8 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { ago, clock } from '#lib/time.svelte.ts';
+	import type { Problem } from '#lib/server/github.ts';
+	import ProblemTag from './ProblemTag.svelte';
 
 	let {
 		sha,
@@ -8,14 +10,16 @@
 		date,
 		url,
 		dot = 'var(--live)',
+		problem,
 		children
-	}: { sha: string; msg: string; date: string; url: string; dot?: string; children?: Snippet } = $props();
+	}: { sha: string; msg: string; date: string; url: string; dot?: string; problem?: Problem; children?: Snippet } = $props();
 </script>
 
 <a class="strip" href={url} title="{sha} · {msg}">
 	<span style="color: {dot}" aria-hidden="true">●</span>
 	<span class="accent">{sha}</span>
 	<span class="msg">{msg}</span>
+	{#if problem}<ProblemTag {problem} />{/if}
 	{#if children}<span class="extra">{@render children()}</span>{/if}
 	<span class="when">{ago(date, clock.now)}</span>
 </a>

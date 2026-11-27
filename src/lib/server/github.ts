@@ -23,7 +23,11 @@ export type Commit = {
 	bot?: boolean;
 	add?: number;
 	del?: number;
+	// Set on One-Line-Leets `soln: N` commits: the LeetCode problem that commit solved.
+	problem?: Problem;
 };
+
+export type Problem = { id: number; title: string; difficulty: 'easy' | 'medium' | 'hard' };
 
 export type Lang = { name: string; key: string; pct: number };
 
@@ -41,10 +45,23 @@ export type Leets = {
 		date: string;
 		url: string;
 	} | null;
+	// Problems named by `soln: N` commits, keyed by problem number.
+	problems?: Record<number, Problem>;
 };
+
+const solnId = (msg: string) => {
+	const m = msg.match(/^soln:\s*(\d+)/);
+	return m ? parseInt(m[1], 10) : undefined;
+};
+
+export type Ridership = { date: string; total: number; ncmc: number; qr: number; other: number };
+
+export type Fleet = { asOf: string; inService: number; testing: number; inTransit: number; pending: number };
 
 export type GitHubData = {
 	live: boolean;
+	ridership: Ridership;
+	fleet: Fleet;
 	commits: Record<string, Commit[]>;
 	recent: Commit[];
 	languages: Lang[];
@@ -236,10 +253,69 @@ async function getLeets(commits: Commit[]): Promise<Leets> {
 				hard: [solvedAt('h'), count(3)]
 			},
 			solved,
-			latest
+			latest,
+			problems: Object.fromEntries(
+				commits
+					.map((c) => solnId(c.msg))
+					.filter((id): id is number => id !== undefined && info.has(id))
+					.map((id) => [
+						id,
+						{ id, title: info.get(id)!.title, difficulty: (['easy', 'medium', 'hard'] as const)[info.get(id)!.level - 1] }
+					])
+			)
 		};
 	} catch {
 		return snapshot.leets;
+	}
+}
+
+const RIDERSHIP_CSV = `https://raw.githubusercontent.com/${OWNER}/chennai-metro-ridership-tracker/main/data/ridership/ChennaiMetro_Daily_Ridership.csv`;
+
+// Yesterday's Chennai Metro ridership from the tracker's daily archive. Today's row is
+// still filling in during the day, so take the last row dated before today in India.
+async function getRidership(): Promise<Ridership> {
+	try {
+		const csv = await fetch(RIDERSHIP_CSV).then((r) => {
+			if (!r.ok) throw new Error(`ridership csv: ${r.status}`);
+			return r.text();
+		});
+		const [header, ...lines] = csv.trim().split('\n');
+		const cols = header.split(',').map((c) => c.trim());
+		const rows = lines.map((l) => {
+			const v = l.split(',');
+			return Object.fromEntries(cols.map((c, i) => [c, v[i]?.trim() ?? ''])) as Record<string, string>;
+		});
+		const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+		const row = rows.filter((r) => r.Date < today).at(-1) ?? rows.at(-1);
+		if (!row) throw new Error('ridership csv: no rows');
+		const n = (c: string) => Number(row[c]) || 0;
+		const total = n('Total');
+		const ncmc = n('noOfNCMCcard');
+		// CMRL's QR total also counts Smart Value Pass and TVM tickets; those aren't QR.
+		const qr = n('noOfTotal_QR') - n('noOfSVP') - n('noOfTVM');
+		return { date: row.Date, total, ncmc, qr, other: total - ncmc - qr };
+	} catch {
+		return snapshot.ridership;
+	}
+}
+
+const FLEET_JSON = 'https://trainset-tracker.vercel.app/api/fleet.json';
+
+// Trainset Tracker's "fleet today" numbers. Any missing or non-numeric field means the
+// whole snapshot is used, so the card never mixes live and stale values.
+async function getFleet(): Promise<Fleet> {
+	try {
+		const res = await fetch(FLEET_JSON);
+		if (!res.ok) throw new Error(`fleet: ${res.status}`);
+		const j = await res.json();
+		const num = (k: string) => {
+			if (typeof j[k] !== 'number' || !Number.isFinite(j[k])) throw new Error(`fleet: bad ${k}`);
+			return j[k] as number;
+		};
+		if (typeof j.asOf !== 'string') throw new Error('fleet: bad asOf');
+		return { asOf: j.asOf, inService: num('inService'), testing: num('testing'), inTransit: num('inTransit'), pending: num('pending') };
+	} catch {
+		return snapshot.fleet;
 	}
 }
 
@@ -249,13 +325,26 @@ let cached: Promise<GitHubData> | undefined;
 export function getGitHubData(): Promise<GitHubData> {
 	cached ??= (async () => {
 		const commits = await getCommits();
-		const [recent, languages, contrib, leets] = await Promise.all([
+		const [recent, languages, contrib, leets, ridership, fleet] = await Promise.all([
 			getRecent(commits),
 			getLanguages(),
 			getContrib(),
-			getLeets(commits['One-Line-Leets'] ?? [])
+			getLeets(commits['One-Line-Leets'] ?? []),
+			getRidership(),
+			getFleet()
 		]);
-		return { live: true, commits, recent, languages, contrib, leets };
+		// Tag every `soln: N` commit with its problem so any commit list can show it.
+		const problems: Record<number, Problem> = { ...leets.problems };
+		if (leets.latest) {
+			const l = leets.latest;
+			problems[l.id] ??= { id: l.id, title: l.title, difficulty: l.difficulty as Problem['difficulty'] };
+		}
+		const tag = (c: Commit): Commit => {
+			const id = c.repo === 'One-Line-Leets' ? solnId(c.msg) : undefined;
+			return id !== undefined && problems[id] ? { ...c, problem: problems[id] } : c;
+		};
+		for (const repo of Object.keys(commits)) commits[repo] = commits[repo].map(tag);
+		return { live: true, ridership, fleet, commits, recent: recent.map(tag), languages, contrib, leets };
 	})();
 	return cached;
 }

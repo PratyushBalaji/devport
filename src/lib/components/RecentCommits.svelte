@@ -2,6 +2,7 @@
 	import type { Commit, Lang } from '#lib/server/github.ts';
 	import { site } from '#lib/data/site.ts';
 	import GitHubIcon from './GitHubIcon.svelte';
+	import ProblemTag from './ProblemTag.svelte';
 
 	let { commits, languages }: { commits: Commit[]; languages: Lang[] } = $props();
 
@@ -25,7 +26,7 @@
 				<a href={c.url}>
 					<span class="accent">{c.repo.toLowerCase()}</span>
 					<span class="muted">{c.sha}</span>
-					<span class="msg">{c.msg}</span>
+					<span class="msg">{c.msg}{#if c.problem}{' '}<ProblemTag problem={c.problem} />{/if}</span>
 					{#if c.add !== undefined}
 						<span class="diff"><span class="add">+{c.add}</span><span class="muted">{' / '}</span><span class="del">-{c.del}</span></span>
 					{/if}

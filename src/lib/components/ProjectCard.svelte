@@ -71,6 +71,12 @@
 		font-weight: 700;
 	}
 
+	/* No hover fade: opacity would put the link (and its card-wide click area) on a
+	   lower layer than the problem map, so clicks on the map would stop working. */
+	.title:hover {
+		opacity: 1;
+	}
+
 	.wide .title {
 		font-size: 15px;
 	}
@@ -90,6 +96,8 @@
 		position: absolute;
 		inset: 0;
 		border-radius: 12px;
+		/* Above positioned content like the problem map, below the inner links (z-index 1, later in the DOM). */
+		z-index: 1;
 	}
 
 	.meta {

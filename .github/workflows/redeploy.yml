@@ -1,0 +1,23 @@
+name: Daily redeploy
+
+# Rebuilds the site once a day so build-time data (Chennai Metro ridership, GitHub
+# activity) stays fresh. Runs ~2h after chennai-metro-ridership-tracker's final
+# "yesterday" update at 20:45 UTC (02:15 IST).
+on:
+  schedule:
+    - cron: '0 23 * * *' # 04:30 IST
+  workflow_dispatch:
+
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK secret is not set; skipping redeploy."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK"

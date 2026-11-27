@@ -98,7 +98,7 @@ export const featured: Project[] = [
 		card: 'Reverse-engineered CMRL APIs and a daily archive of Chennai Metro ridership.',
 		desc: 'Building and maintaining a dataset of Chennai Metro ridership through time.',
 		when: 'jan 2026 – present',
-		status: 'rewrite wip',
+		status: 'wip',
 		tone: 'amber',
 		tags: ['python', 'streamlit', 'bruno', 'github actions', 'pytest'],
 		stats: [
