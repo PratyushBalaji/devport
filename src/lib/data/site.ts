@@ -8,7 +8,7 @@ export const site = {
 		github: 'https://github.com/PratyushBalaji',
 		linkedin: 'https://www.linkedin.com/in/pratyush-balaji/',
 		email: 'mailto:balajipratyushca@gmail.com',
-		resume: '' // a site-specific résumé is coming; empty hides the link
+		resume: '/PratyushBalaji_Resume.pdf' // empty hides the link
 	},
 	source: 'https://github.com/PratyushBalaji/devport',
 	inspiredBy: { label: 'jasoncameron.dev', href: 'https://jasoncameron.dev' }

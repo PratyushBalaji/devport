@@ -107,7 +107,7 @@
 				<a href={site.links.github}><GitHubIcon size={14} />github ↗</a>
 				<a href={site.links.linkedin}>linkedin ↗</a>
 				<a href={site.links.email}>email</a>
-				{#if site.links.resume}<a href={site.links.resume}>résumé ↗</a>{/if}
+				{#if site.links.resume}<a href={site.links.resume} target="_blank" rel="noopener" data-sveltekit-reload>résumé ↗</a>{/if}
 			</div>
 			<div class="degrees">
 				{#each degree as d, i (d.label)}
