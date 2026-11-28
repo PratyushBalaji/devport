@@ -10,12 +10,19 @@
 	const days = $derived(
 		levels.map((level, i) => ({ level, date: new Date(new Date(start + 'T00:00:00Z').getTime() + i * DAY) }))
 	);
-	const weeks = $derived(Math.ceil(days.length / 7));
+	const allWeeks = $derived(Math.ceil(days.length / 7));
+
+	// Show only the latest weeks that fit, so narrow screens drop the oldest months instead of scrolling.
+	// Before the width is known (prerendered HTML), show everything and clip.
+	const MIN_COL = 14; // 11px square + 3px gap
+	let width = $state(0);
+	const weeks = $derived(width ? Math.max(1, Math.min(allWeeks, Math.floor((width + 3) / MIN_COL))) : allWeeks);
+	const shown = $derived(days.slice((allWeeks - weeks) * 7));
 
 	// Label a column when its first day is the first Sunday of a new month.
 	const months = $derived(
 		Array.from({ length: weeks }, (_, w) => {
-			const d = days[w * 7]?.date;
+			const d = shown[w * 7]?.date;
 			if (!d || d.getUTCDate() > 7 || (w === 0 && d.getUTCDate() !== 1 && weeks > 1)) return '';
 			return d.toLocaleString('en', { month: 'short', timeZone: 'UTC' }).toLowerCase();
 		})
@@ -25,13 +32,13 @@
 </script>
 
 <div class="contrib">
-	<div class="scroll">
+	<div class="clip" bind:clientWidth={width}>
 		<div class="cal" style="--weeks: {weeks}">
 			<div class="months" aria-hidden="true">
 				{#each months as m, i (i)}<span>{m}</span>{/each}
 			</div>
 			<div class="grid" role="img" aria-label="GitHub contributions over the last year: {total} in total">
-				{#each days as d, i (i)}
+				{#each shown as d, i (i)}
 					<span class:on={d.level > 0} style="opacity: {opacity[d.level]}" title={fmt(d.date)}></span>
 				{/each}
 			</div>
@@ -52,13 +59,20 @@
 		gap: 10px;
 	}
 
-	.scroll {
-		overflow-x: auto;
+	/* Until hydration knows the width, any overflow is cut from the oldest (left) side. */
+	.clip {
+		overflow: hidden;
+		display: flex;
+		justify-content: flex-end;
 	}
 
-	/* One column per week, stretched to the full width; phones scroll instead of shrinking. */
 	.cal {
-		min-width: calc(var(--weeks) * 12px);
+		flex: 1 0 0;
+	}
+
+	/* One column per week, stretched to the full width. */
+	.cal {
+		min-width: calc(var(--weeks) * 11px);
 		display: flex;
 		flex-direction: column;
 		gap: 4px;
