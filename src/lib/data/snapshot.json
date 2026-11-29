@@ -14,6 +14,96 @@
 		"pending": 64
 	},
 	"commits": {
+		"devport": [
+			{
+				"repo": "devport",
+				"sha": "1c9d39a",
+				"msg": "feat: daily job refreshes the fallback snapshot",
+				"date": "2026-11-29T02:11:47Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/1c9d39ab243b9c2a5d01f97bc9827a0af7c892c6",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "9fe57dc",
+				"msg": "feat: Vercel Web Analytics",
+				"date": "2026-11-29T02:01:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ede332b",
+				"msg": "fix: contribution graph shows latest weeks that fit instead of scrolling",
+				"date": "2026-11-28T23:21:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ede332bdaca5cbcf6ad89fbc275ef402df02ced8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "bd4c2d2",
+				"msg": "feat: vim editor and devport project tiles",
+				"date": "2026-11-27T20:38:48Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/bd4c2d2040f2159340ce2af1e228c56c47876635",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "fc5cbe9",
+				"msg": "feat: add résumé and open it in a new tab",
+				"date": "2026-11-27T18:51:45Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/fc5cbe9d023b1cbf57a8e0b572d40c0b364f7c22",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "d6fc97f",
+				"msg": "feat: LinkedIn-style experience list with company logos",
+				"date": "2026-11-27T17:50:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/d6fc97f36f75e13c76664e64c047649b2045237a",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "b39681a",
+				"msg": "feat: highlight key phrases in experience bullets",
+				"date": "2026-11-27T02:44:25Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/b39681a63da9be07d5eb81a0a6dc09da7b7a3f12",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ef011c7",
+				"msg": "feat: live project widgets, daily redeploy, map click fix",
+				"date": "2026-11-27T02:33:27Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ef011c75491caace315f6cb03440e886ce849060",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "a48b762",
+				"msg": "feat: ~/pb favicon",
+				"date": "2026-11-27T01:51:57Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/a48b762a336b1650e0fe7507a6798a10dd2dcb53",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "70fb587",
+				"msg": "ci: type-check and build on push",
+				"date": "2026-11-27T01:46:58Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/70fb587c9fd21a4d2b1f6ec9ec5a8e7d0518c935",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "0e45498",
+				"msg": "feat: portfolio site",
+				"date": "2026-11-27T01:45:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
+				"bot": false
+			}
+		],
 		"chennai-metro-ridership-tracker": [
 			{
 				"repo": "chennai-metro-ridership-tracker",
@@ -256,6 +346,248 @@
 				"bot": true
 			}
 		],
+		"cryptor": [
+			{
+				"repo": "cryptor",
+				"sha": "ebcd541",
+				"msg": "feat: add terminal progress with speed and eta",
+				"date": "2026-10-25T03:39:14Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ebcd54173ff8908a3c5f384b023581748f929484",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9a0419b",
+				"msg": "feat: streamline console warnings and confirmations",
+				"date": "2026-10-11T19:18:43Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9a0419b0cea1b4a956708086cb3e227540c266d5",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "bc84030",
+				"msg": "docs: document new options",
+				"date": "2026-10-10T20:12:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/bc8403025c2fed649a9a16ac2ee417e0b2294046",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "222a691",
+				"msg": "ci: run integration tests",
+				"date": "2026-10-10T19:50:17Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/222a6911d97e0034900718b1006e517639531ea3",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9375514",
+				"msg": "test: add cli integration tests",
+				"date": "2026-10-10T19:49:36Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9375514fff877832cef88f09b03db5645af0bc76",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a183a59",
+				"msg": "feat: add overwrite and in-place warnings",
+				"date": "2026-10-10T19:46:54Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a183a59908768506a3a6c9aab3671b56d794039c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8e48faa",
+				"msg": "feat: add password file input",
+				"date": "2026-10-10T19:43:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8e48faae508d677e4bcf50e4bd9efabfafa95424",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "eac5d4b",
+				"msg": "feat: add hidden password input",
+				"date": "2026-10-10T19:21:31Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/eac5d4ba44ba9fd0fb59bd4e29c686537b4f8940",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "265a850",
+				"msg": "chore: move source files into src",
+				"date": "2026-10-10T18:57:44Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/265a85059b93b04871e6e16e3b6bd50a1319ab16",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e0a8112",
+				"msg": "ci: add ubuntu build checks",
+				"date": "2026-10-10T18:51:55Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e0a8112ba3431b1657f0a4b2cc6a14542e396322",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "065c92f",
+				"msg": "add atomic output and secure memory cleanup",
+				"date": "2026-10-09T19:27:00Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/065c92fe414d8444f9755cf7ecb9dcde51d8d5c2",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "16928f0",
+				"msg": "document unsafe mode",
+				"date": "2026-10-07T17:53:23Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/16928f0d0cd5b5ab57e9e1b5546469657f775780",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "ca03e40",
+				"msg": "todo: unsafe mode params",
+				"date": "2026-10-07T15:39:03Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ca03e40b6a188eebc2144a2e7128e80f13c09885",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "589e7ad",
+				"msg": "document v1 file format",
+				"date": "2026-10-07T02:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/589e7ad37cddb932ed102708c72245d792e652a0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "4c5d7d6",
+				"msg": "init supplementary docs",
+				"date": "2026-10-06T22:04:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/4c5d7d6a8d1255637e938fb05cc0044f5b4de67d",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9db785b",
+				"msg": "document usage and modes",
+				"date": "2026-10-06T22:04:02Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9db785bd4393f7940f4939cdf0ece1ec28caab5a",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "670d3c7",
+				"msg": "wipe safe keys immediately after stream init",
+				"date": "2026-10-06T21:41:41Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/670d3c78b84c0037c522aa8511c9ffd967034c26",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "0c301ca",
+				"msg": "freeze v1 params",
+				"date": "2026-10-06T17:55:57Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/0c301cadd164b3207157bac51da01ab4f4abc6f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "dda8429",
+				"msg": "simplify operation flags",
+				"date": "2026-10-06T17:26:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/dda842925b645b83f35d5266949fe585a0bb6ba6",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9d1f483",
+				"msg": "add secure decrypt",
+				"date": "2026-10-06T06:00:04Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9d1f48312db356a633c444e7693a44d072a1d2fb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8db56a9",
+				"msg": "add secure encrypt",
+				"date": "2026-10-05T22:39:28Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8db56a908c31910609cc122647584d8615c3f655",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e9cc854",
+				"msg": "add CLI11 dep",
+				"date": "2026-10-05T03:55:16Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e9cc854e3344a803dd4cd789bdf8a563f24b70c8",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "b1c6f43",
+				"msg": "add CLI11 arg parsing for operations and mode",
+				"date": "2026-10-05T03:54:40Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/b1c6f43d07136b3df189fa48c4f6305fcc26ea40",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "057b7b5",
+				"msg": "license",
+				"date": "2026-10-05T02:57:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/057b7b5d7446bbb4e4b98d480c03e6828eabcc25",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a7f383c",
+				"msg": "add dependencies",
+				"date": "2026-10-05T02:55:35Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a7f383cac4628e287f898d9173994029a675879c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "63368cd",
+				"msg": "add reversible Argon2id/XChaCha20 encryption",
+				"date": "2026-10-05T01:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/63368cd959fc1e180c36d167a310b0ea98ff3243",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8bf6216",
+				"msg": "key-based encryption and basic error handling",
+				"date": "2026-10-04T22:22:50Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8bf621688d48969f1c56a53c351ff5603dd425f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "804b212",
+				"msg": "gitignore",
+				"date": "2026-10-04T22:21:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/804b212f7ffdb27122a418aad51d9dc1825d2fd7",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "cf5088f",
+				"msg": "simple file copy",
+				"date": "2026-10-04T21:45:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/cf5088fe2ef237b50542272017c76b2c408d32bb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "7308da5",
+				"msg": "makefile",
+				"date": "2026-10-04T21:44:51Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/7308da54c48d46ca4cd0d52910788b382f134e6e",
+				"bot": false
+			}
+		],
 		"BMTC-API": [
 			{
 				"repo": "BMTC-API",
@@ -495,96 +827,6 @@
 				"msg": "resolved merge conflicts",
 				"date": "2025-05-07T16:44:33Z",
 				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
-				"bot": false
-			}
-		],
-		"devport": [
-			{
-				"repo": "devport",
-				"sha": "1c9d39a",
-				"msg": "feat: daily job refreshes the fallback snapshot",
-				"date": "2026-11-29T02:11:47Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/1c9d39ab243b9c2a5d01f97bc9827a0af7c892c6",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "9fe57dc",
-				"msg": "feat: Vercel Web Analytics",
-				"date": "2026-11-29T02:01:24Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "ede332b",
-				"msg": "fix: contribution graph shows latest weeks that fit instead of scrolling",
-				"date": "2026-11-28T23:21:30Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ede332bdaca5cbcf6ad89fbc275ef402df02ced8",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "bd4c2d2",
-				"msg": "feat: vim editor and devport project tiles",
-				"date": "2026-11-27T20:38:48Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/bd4c2d2040f2159340ce2af1e228c56c47876635",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "fc5cbe9",
-				"msg": "feat: add résumé and open it in a new tab",
-				"date": "2026-11-27T18:51:45Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/fc5cbe9d023b1cbf57a8e0b572d40c0b364f7c22",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "d6fc97f",
-				"msg": "feat: LinkedIn-style experience list with company logos",
-				"date": "2026-11-27T17:50:24Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/d6fc97f36f75e13c76664e64c047649b2045237a",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "b39681a",
-				"msg": "feat: highlight key phrases in experience bullets",
-				"date": "2026-11-27T02:44:25Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/b39681a63da9be07d5eb81a0a6dc09da7b7a3f12",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "ef011c7",
-				"msg": "feat: live project widgets, daily redeploy, map click fix",
-				"date": "2026-11-27T02:33:27Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ef011c75491caace315f6cb03440e886ce849060",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "a48b762",
-				"msg": "feat: ~/pb favicon",
-				"date": "2026-11-27T01:51:57Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/a48b762a336b1650e0fe7507a6798a10dd2dcb53",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "70fb587",
-				"msg": "ci: type-check and build on push",
-				"date": "2026-11-27T01:46:58Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/70fb587c9fd21a4d2b1f6ec9ec5a8e7d0518c935",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "0e45498",
-				"msg": "feat: portfolio site",
-				"date": "2026-11-27T01:45:30Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
 				"bot": false
 			}
 		],
@@ -1021,248 +1263,6 @@
 					"difficulty": "medium"
 				}
 			}
-		],
-		"cryptor": [
-			{
-				"repo": "cryptor",
-				"sha": "ebcd541",
-				"msg": "feat: add terminal progress with speed and eta",
-				"date": "2026-10-25T03:39:14Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/ebcd54173ff8908a3c5f384b023581748f929484",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9a0419b",
-				"msg": "feat: streamline console warnings and confirmations",
-				"date": "2026-10-11T19:18:43Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9a0419b0cea1b4a956708086cb3e227540c266d5",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "bc84030",
-				"msg": "docs: document new options",
-				"date": "2026-10-10T20:12:46Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/bc8403025c2fed649a9a16ac2ee417e0b2294046",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "222a691",
-				"msg": "ci: run integration tests",
-				"date": "2026-10-10T19:50:17Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/222a6911d97e0034900718b1006e517639531ea3",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9375514",
-				"msg": "test: add cli integration tests",
-				"date": "2026-10-10T19:49:36Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9375514fff877832cef88f09b03db5645af0bc76",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "a183a59",
-				"msg": "feat: add overwrite and in-place warnings",
-				"date": "2026-10-10T19:46:54Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/a183a59908768506a3a6c9aab3671b56d794039c",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8e48faa",
-				"msg": "feat: add password file input",
-				"date": "2026-10-10T19:43:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8e48faae508d677e4bcf50e4bd9efabfafa95424",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "eac5d4b",
-				"msg": "feat: add hidden password input",
-				"date": "2026-10-10T19:21:31Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/eac5d4ba44ba9fd0fb59bd4e29c686537b4f8940",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "265a850",
-				"msg": "chore: move source files into src",
-				"date": "2026-10-10T18:57:44Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/265a85059b93b04871e6e16e3b6bd50a1319ab16",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "e0a8112",
-				"msg": "ci: add ubuntu build checks",
-				"date": "2026-10-10T18:51:55Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/e0a8112ba3431b1657f0a4b2cc6a14542e396322",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "065c92f",
-				"msg": "add atomic output and secure memory cleanup",
-				"date": "2026-10-09T19:27:00Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/065c92fe414d8444f9755cf7ecb9dcde51d8d5c2",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "16928f0",
-				"msg": "document unsafe mode",
-				"date": "2026-10-07T17:53:23Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/16928f0d0cd5b5ab57e9e1b5546469657f775780",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "ca03e40",
-				"msg": "todo: unsafe mode params",
-				"date": "2026-10-07T15:39:03Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/ca03e40b6a188eebc2144a2e7128e80f13c09885",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "589e7ad",
-				"msg": "document v1 file format",
-				"date": "2026-10-07T02:07:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/589e7ad37cddb932ed102708c72245d792e652a0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "4c5d7d6",
-				"msg": "init supplementary docs",
-				"date": "2026-10-06T22:04:46Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/4c5d7d6a8d1255637e938fb05cc0044f5b4de67d",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9db785b",
-				"msg": "document usage and modes",
-				"date": "2026-10-06T22:04:02Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9db785bd4393f7940f4939cdf0ece1ec28caab5a",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "670d3c7",
-				"msg": "wipe safe keys immediately after stream init",
-				"date": "2026-10-06T21:41:41Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/670d3c78b84c0037c522aa8511c9ffd967034c26",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "0c301ca",
-				"msg": "freeze v1 params",
-				"date": "2026-10-06T17:55:57Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/0c301cadd164b3207157bac51da01ab4f4abc6f0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "dda8429",
-				"msg": "simplify operation flags",
-				"date": "2026-10-06T17:26:10Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/dda842925b645b83f35d5266949fe585a0bb6ba6",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9d1f483",
-				"msg": "add secure decrypt",
-				"date": "2026-10-06T06:00:04Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9d1f48312db356a633c444e7693a44d072a1d2fb",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8db56a9",
-				"msg": "add secure encrypt",
-				"date": "2026-10-05T22:39:28Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8db56a908c31910609cc122647584d8615c3f655",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "e9cc854",
-				"msg": "add CLI11 dep",
-				"date": "2026-10-05T03:55:16Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/e9cc854e3344a803dd4cd789bdf8a563f24b70c8",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "b1c6f43",
-				"msg": "add CLI11 arg parsing for operations and mode",
-				"date": "2026-10-05T03:54:40Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/b1c6f43d07136b3df189fa48c4f6305fcc26ea40",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "057b7b5",
-				"msg": "license",
-				"date": "2026-10-05T02:57:58Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/057b7b5d7446bbb4e4b98d480c03e6828eabcc25",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "a7f383c",
-				"msg": "add dependencies",
-				"date": "2026-10-05T02:55:35Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/a7f383cac4628e287f898d9173994029a675879c",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "63368cd",
-				"msg": "add reversible Argon2id/XChaCha20 encryption",
-				"date": "2026-10-05T01:07:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/63368cd959fc1e180c36d167a310b0ea98ff3243",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8bf6216",
-				"msg": "key-based encryption and basic error handling",
-				"date": "2026-10-04T22:22:50Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8bf621688d48969f1c56a53c351ff5603dd425f0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "804b212",
-				"msg": "gitignore",
-				"date": "2026-10-04T22:21:58Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/804b212f7ffdb27122a418aad51d9dc1825d2fd7",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "cf5088f",
-				"msg": "simple file copy",
-				"date": "2026-10-04T21:45:10Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/cf5088fe2ef237b50542272017c76b2c408d32bb",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "7308da5",
-				"msg": "makefile",
-				"date": "2026-10-04T21:44:51Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/7308da54c48d46ca4cd0d52910788b382f134e6e",
-				"bot": false
-			}
 		]
 	},
 	"recent": [
@@ -1306,7 +1306,7 @@
 		{
 			"name": "python",
 			"key": "python",
-			"pct": 41.9
+			"pct": 42.1
 		},
 		{
 			"name": "svelte",
@@ -1316,7 +1316,7 @@
 		{
 			"name": "typescript",
 			"key": "ts",
-			"pct": 20
+			"pct": 19.6
 		},
 		{
 			"name": "javascript",
