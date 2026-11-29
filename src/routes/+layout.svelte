@@ -4,6 +4,7 @@
 	import '../app.css';
 	import favicon from '#lib/assets/favicon.svg';
 	import { onMount } from 'svelte';
+	import { inject } from '@vercel/analytics';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
 	import { allProjects } from '#lib/data/projects.ts';
@@ -20,6 +21,7 @@
 	onMount(() => {
 		theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
 		startClock();
+		inject({ mode: import.meta.env.DEV ? 'development' : 'production' });
 	});
 
 	function toggleTheme() {
