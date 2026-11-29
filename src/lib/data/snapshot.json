@@ -1,0 +1,2791 @@
+{
+	"ridership": {
+		"date": "2026-11-28",
+		"total": 316947,
+		"ncmc": 127494,
+		"qr": 185777,
+		"other": 3676
+	},
+	"fleet": {
+		"asOf": "2026-11-27",
+		"inService": 80,
+		"testing": 15,
+		"inTransit": 0,
+		"pending": 64
+	},
+	"commits": {
+		"One-Line-Leets": [
+			{
+				"repo": "One-Line-Leets",
+				"sha": "10155df",
+				"msg": "soln: 2391",
+				"date": "2026-11-29T01:56:31Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/10155dfba5345c411308ef567e51ba623ec79d06",
+				"bot": false,
+				"problem": {
+					"id": 2391,
+					"title": "Minimum Amount of Time to Collect Garbage",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "1466eee",
+				"msg": "soln: 3968",
+				"date": "2026-11-29T01:37:18Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/1466eee0789bea3a212f6f377cf8604c152515ef",
+				"bot": false,
+				"problem": {
+					"id": 3968,
+					"title": "Maximum Manhattan Distance After All Moves",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "383e377",
+				"msg": "soln: 2390",
+				"date": "2026-11-29T01:26:49Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/383e37798dc33be585d2d2903952ecc44b5932aa",
+				"bot": false,
+				"problem": {
+					"id": 2390,
+					"title": "Removing Stars From a String",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "aaf949d",
+				"msg": "soln: 0740",
+				"date": "2026-11-29T01:11:52Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/aaf949d4eaca284f12c2b5ebc44612f67beabcec",
+				"bot": false,
+				"problem": {
+					"id": 740,
+					"title": "Delete and Earn",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "b5d4906",
+				"msg": "soln: 1525",
+				"date": "2026-11-29T00:50:51Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b5d4906a5650de09022f46df2b70e0da6685c222",
+				"bot": false,
+				"problem": {
+					"id": 1525,
+					"title": "Number of Good Ways to Split a String",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "02fcf07",
+				"msg": "soln: 2352",
+				"date": "2026-11-29T00:39:30Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/02fcf07b3ccdeb09c3455f9caca3bc654fe0308c",
+				"bot": false,
+				"problem": {
+					"id": 2352,
+					"title": "Equal Row and Column Pairs",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "94a92f6",
+				"msg": "soln: 2857",
+				"date": "2026-11-19T17:37:48Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/94a92f64c1ffa4a9a3c14dc020758cedbe764ae6",
+				"bot": false,
+				"problem": {
+					"id": 2857,
+					"title": "Count Pairs of Points With Distance k",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "ba71fc8",
+				"msg": "soln: 0883",
+				"date": "2026-11-19T12:56:56Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/ba71fc8045ec6b1e592e47ae0511190db43225ef",
+				"bot": false,
+				"problem": {
+					"id": 883,
+					"title": "Projection Area of 3D Shapes",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "7a6691d",
+				"msg": "soln: 3407",
+				"date": "2026-11-19T12:25:07Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/7a6691d3cf06ea4bbb9f3954247fd44445a1e0b2",
+				"bot": false,
+				"problem": {
+					"id": 3407,
+					"title": "Substring Matching Pattern",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "dc2de21",
+				"msg": "soln: 2284",
+				"date": "2026-11-19T10:27:19Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/dc2de2119d73e5b683d8a5ed593ff76ca1370226",
+				"bot": false,
+				"problem": {
+					"id": 2284,
+					"title": "Sender With Largest Word Count",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "1a8966b",
+				"msg": "soln: 1899",
+				"date": "2026-11-19T10:14:41Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/1a8966b4b037b7cfe1de3de1b82c9fc9608c2069",
+				"bot": false,
+				"problem": {
+					"id": 1899,
+					"title": "Merge Triplets to Form Target Triplet",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "0c3800c",
+				"msg": "soln: 1253",
+				"date": "2026-11-19T10:05:57Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/0c3800c8eb5a7dce4783af8ff29094f3ae72b57e",
+				"bot": false,
+				"problem": {
+					"id": 1253,
+					"title": "Reconstruct a 2-Row Binary Matrix",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "075102d",
+				"msg": "perf: 1679",
+				"date": "2026-11-19T05:56:36Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/075102dc9d108989e856f763477b699b80c13806",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "b075d50",
+				"msg": "soln: 1679",
+				"date": "2026-11-19T05:54:26Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b075d5069faf4242048eb16c4deee73494f5dae8",
+				"bot": false,
+				"problem": {
+					"id": 1679,
+					"title": "Max Number of K-Sum Pairs",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "72896d1",
+				"msg": "soln: 2295",
+				"date": "2026-11-19T05:07:43Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/72896d13e3cf983531142bf043cc0ce3089688e0",
+				"bot": false,
+				"problem": {
+					"id": 2295,
+					"title": "Replace Elements in an Array",
+					"difficulty": "medium"
+				}
+			}
+		],
+		"cryptor": [
+			{
+				"repo": "cryptor",
+				"sha": "ebcd541",
+				"msg": "feat: add terminal progress with speed and eta",
+				"date": "2026-10-25T03:39:14Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ebcd54173ff8908a3c5f384b023581748f929484",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9a0419b",
+				"msg": "feat: streamline console warnings and confirmations",
+				"date": "2026-10-11T19:18:43Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9a0419b0cea1b4a956708086cb3e227540c266d5",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "bc84030",
+				"msg": "docs: document new options",
+				"date": "2026-10-10T20:12:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/bc8403025c2fed649a9a16ac2ee417e0b2294046",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "222a691",
+				"msg": "ci: run integration tests",
+				"date": "2026-10-10T19:50:17Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/222a6911d97e0034900718b1006e517639531ea3",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9375514",
+				"msg": "test: add cli integration tests",
+				"date": "2026-10-10T19:49:36Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9375514fff877832cef88f09b03db5645af0bc76",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a183a59",
+				"msg": "feat: add overwrite and in-place warnings",
+				"date": "2026-10-10T19:46:54Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a183a59908768506a3a6c9aab3671b56d794039c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8e48faa",
+				"msg": "feat: add password file input",
+				"date": "2026-10-10T19:43:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8e48faae508d677e4bcf50e4bd9efabfafa95424",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "eac5d4b",
+				"msg": "feat: add hidden password input",
+				"date": "2026-10-10T19:21:31Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/eac5d4ba44ba9fd0fb59bd4e29c686537b4f8940",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "265a850",
+				"msg": "chore: move source files into src",
+				"date": "2026-10-10T18:57:44Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/265a85059b93b04871e6e16e3b6bd50a1319ab16",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e0a8112",
+				"msg": "ci: add ubuntu build checks",
+				"date": "2026-10-10T18:51:55Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e0a8112ba3431b1657f0a4b2cc6a14542e396322",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "065c92f",
+				"msg": "add atomic output and secure memory cleanup",
+				"date": "2026-10-09T19:27:00Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/065c92fe414d8444f9755cf7ecb9dcde51d8d5c2",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "16928f0",
+				"msg": "document unsafe mode",
+				"date": "2026-10-07T17:53:23Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/16928f0d0cd5b5ab57e9e1b5546469657f775780",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "ca03e40",
+				"msg": "todo: unsafe mode params",
+				"date": "2026-10-07T15:39:03Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ca03e40b6a188eebc2144a2e7128e80f13c09885",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "589e7ad",
+				"msg": "document v1 file format",
+				"date": "2026-10-07T02:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/589e7ad37cddb932ed102708c72245d792e652a0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "4c5d7d6",
+				"msg": "init supplementary docs",
+				"date": "2026-10-06T22:04:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/4c5d7d6a8d1255637e938fb05cc0044f5b4de67d",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9db785b",
+				"msg": "document usage and modes",
+				"date": "2026-10-06T22:04:02Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9db785bd4393f7940f4939cdf0ece1ec28caab5a",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "670d3c7",
+				"msg": "wipe safe keys immediately after stream init",
+				"date": "2026-10-06T21:41:41Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/670d3c78b84c0037c522aa8511c9ffd967034c26",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "0c301ca",
+				"msg": "freeze v1 params",
+				"date": "2026-10-06T17:55:57Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/0c301cadd164b3207157bac51da01ab4f4abc6f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "dda8429",
+				"msg": "simplify operation flags",
+				"date": "2026-10-06T17:26:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/dda842925b645b83f35d5266949fe585a0bb6ba6",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9d1f483",
+				"msg": "add secure decrypt",
+				"date": "2026-10-06T06:00:04Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9d1f48312db356a633c444e7693a44d072a1d2fb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8db56a9",
+				"msg": "add secure encrypt",
+				"date": "2026-10-05T22:39:28Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8db56a908c31910609cc122647584d8615c3f655",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e9cc854",
+				"msg": "add CLI11 dep",
+				"date": "2026-10-05T03:55:16Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e9cc854e3344a803dd4cd789bdf8a563f24b70c8",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "b1c6f43",
+				"msg": "add CLI11 arg parsing for operations and mode",
+				"date": "2026-10-05T03:54:40Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/b1c6f43d07136b3df189fa48c4f6305fcc26ea40",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "057b7b5",
+				"msg": "license",
+				"date": "2026-10-05T02:57:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/057b7b5d7446bbb4e4b98d480c03e6828eabcc25",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a7f383c",
+				"msg": "add dependencies",
+				"date": "2026-10-05T02:55:35Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a7f383cac4628e287f898d9173994029a675879c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "63368cd",
+				"msg": "add reversible Argon2id/XChaCha20 encryption",
+				"date": "2026-10-05T01:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/63368cd959fc1e180c36d167a310b0ea98ff3243",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8bf6216",
+				"msg": "key-based encryption and basic error handling",
+				"date": "2026-10-04T22:22:50Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8bf621688d48969f1c56a53c351ff5603dd425f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "804b212",
+				"msg": "gitignore",
+				"date": "2026-10-04T22:21:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/804b212f7ffdb27122a418aad51d9dc1825d2fd7",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "cf5088f",
+				"msg": "simple file copy",
+				"date": "2026-10-04T21:45:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/cf5088fe2ef237b50542272017c76b2c408d32bb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "7308da5",
+				"msg": "makefile",
+				"date": "2026-10-04T21:44:51Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/7308da54c48d46ca4cd0d52910788b382f134e6e",
+				"bot": false
+			}
+		],
+		"trainset-tracker": [
+			{
+				"repo": "trainset-tracker",
+				"sha": "fc9cbe2",
+				"msg": "feat: add fleet.json endpoint for the fleet today numbers",
+				"date": "2026-11-27T02:22:41Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/fc9cbe24f8e5379bf670b9ed9d73c2b272c07012",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "7adbb72",
+				"msg": "fix: carousel behavior inconsistencies",
+				"date": "2026-11-25T14:28:48Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/7adbb727cabc2d559eb4811dc8435da3e550e855",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "5547664",
+				"msg": "fix: size the route map to the map on phones instead of a fixed height",
+				"date": "2026-11-25T12:49:22Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/5547664729e31cde4b4f39be259c09c0cdcd137f",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "97e09bb",
+				"msg": "fix: stop the route map vibrating at some widths",
+				"date": "2026-11-25T12:49:22Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/97e09bb589e1c7d75c551ee7f728ebba5a9277f8",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "989622d",
+				"msg": "fix: keep the home title and map from sliding under the fleet panel on mid-width screens",
+				"date": "2026-11-24T18:43:25Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/989622d8d4d13b375e260c3c88a61c79592d7a6b",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "8d02de5",
+				"msg": "feat: show fleet as of today only and leave the timeline to lifecycle",
+				"date": "2026-11-24T17:37:42Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/8d02de572d0c425153af3a5c470c47bfedcf7601",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "15d813d",
+				"msg": "feat: open the lifecycle step chart on delivered",
+				"date": "2026-11-24T17:33:18Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/15d813d02a649f0d9ea3352148611b5ed505a811",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "1c46d84",
+				"msg": "fix: let the fleet detail panel scroll on its own instead of running into the footer",
+				"date": "2026-11-24T17:30:25Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1c46d8466a9ea4233d32b0fd16bf0d2c49b0af9c",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "31e5977",
+				"msg": "fix: space stat text under the kicker on tiles without a number",
+				"date": "2026-11-24T15:26:16Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/31e597726d1baa19795499ba8a452dc9b9e6e4b1",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "0de63d4",
+				"msg": "docs: mark the route map as a work in progress",
+				"date": "2026-11-24T15:11:52Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/0de63d4748107e986f2db51cf95a2bf2f281f068",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "e1e56c6",
+				"msg": "fix: list timeline lines in one column on phones",
+				"date": "2026-11-24T11:07:05Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/e1e56c6863f4d1fc2e9eaf2de7a3c9dbd8fc2535",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "eafe66f",
+				"msg": "fix: keep train detail content from showing above the sticky header",
+				"date": "2026-11-24T11:07:05Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/eafe66fbf0e66dcd44afb13c9463efdc7e8e43ee",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "78efd09",
+				"msg": "feat: fit the lifecycle chart to phone screens",
+				"date": "2026-11-24T11:07:04Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/78efd0964585ae244e6cf433c1789e3a864fcca7",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "7a25488",
+				"msg": "docs: split the acknowledgements by group",
+				"date": "2026-11-24T10:53:52Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/7a25488bb5b87b92957691506a25808b57049980",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "5f4509d",
+				"msg": "chore: rename the stats deadlines tag",
+				"date": "2026-11-24T10:13:23Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/5f4509d57b4c6bdc98632f6ce7d8a3717fc4ba7f",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "92b7600",
+				"msg": "fix: keep train icons square when stretched",
+				"date": "2026-11-24T10:13:23Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/92b7600c6d7b5e24442f3864c923f5e68a4b45a3",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "1e9a8ad",
+				"msg": "chore: move the 4rs-dm delivery slide second in the carousel",
+				"date": "2026-11-24T09:41:17Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1e9a8adf185752ad6b32a7d2c6e6534790655265",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "a05218a",
+				"msg": "perf: reduce icon payload and clean up codebase",
+				"date": "2026-11-23T17:08:33Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/a05218a2a22caf713f6d5abe976187091e03216e",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "ad6adc0",
+				"msg": "chore: remove the methodology box from the stats page",
+				"date": "2026-11-23T15:03:35Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/ad6adc0920a6e1192a36e7d1db02d9901df65d18",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "a0b5a5c",
+				"msg": "feat: add a github contact line to the footer",
+				"date": "2026-11-23T15:03:34Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/a0b5a5cd0d54a93fda3678f8b48e9d5486ac0e1f",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "9da543d",
+				"msg": "docs: soften and correct the about section",
+				"date": "2026-11-23T15:03:34Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/9da543da3710f4ee387c9c93f43e0f00321eab64",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "75a34d2",
+				"msg": "docs: add a not-affiliated note to the about section",
+				"date": "2026-11-23T14:46:16Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/75a34d2e992d37084a6df441d4c8aa3d3cf3e999",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "1400ba5",
+				"msg": "fix: keep route map zoom controls on the map on tablets",
+				"date": "2026-11-23T14:42:26Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1400ba5df303bc6e98c2da3a635e25eaa7a9d5f8",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "1891fe4",
+				"msg": "feat: start each stat sentence on its own line",
+				"date": "2026-11-23T14:42:00Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1891fe4ca1b4d4d1a68325798cb18e9bc36fbe62",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "9503356",
+				"msg": "feat: mark the furthest-slip date as subject to further delays",
+				"date": "2026-11-23T14:41:42Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/95033563ef98660c36d001c90d836fc2e847bbd7",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "40493f6",
+				"msg": "feat: show the train icon beside stat headlines",
+				"date": "2026-11-23T14:41:24Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/40493f654feedc954a484040e31dec10939b95e2",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "8a9825b",
+				"msg": "feat: link stats to filtered fleet and lifecycle views",
+				"date": "2026-11-23T14:41:07Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/8a9825b50499d8bbd4dc511cae417ee898ad63fa",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "80b73e6",
+				"msg": "fix: count factory-to-depot trips accurately",
+				"date": "2026-11-23T14:40:49Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/80b73e66e6159e56fd547941ca9780cdc805725c",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "c147706",
+				"msg": "fix: let depot-wait bars fill their stat tile",
+				"date": "2026-11-23T13:53:19Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/c147706d09dc5a34923a580c4b5e74de7b4431b6",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "2c20ff8",
+				"msg": "feat: add india route inset to factory-to-depot stat",
+				"date": "2026-11-23T13:36:53Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/2c20ff8062e304040927c5a984e98da677f56bce",
+				"bot": false
+			}
+		],
+		"devport": [
+			{
+				"repo": "devport",
+				"sha": "9fe57dc",
+				"msg": "feat: Vercel Web Analytics",
+				"date": "2026-11-29T02:01:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ede332b",
+				"msg": "fix: contribution graph shows latest weeks that fit instead of scrolling",
+				"date": "2026-11-28T23:21:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ede332bdaca5cbcf6ad89fbc275ef402df02ced8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "bd4c2d2",
+				"msg": "feat: vim editor and devport project tiles",
+				"date": "2026-11-27T20:38:48Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/bd4c2d2040f2159340ce2af1e228c56c47876635",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "fc5cbe9",
+				"msg": "feat: add résumé and open it in a new tab",
+				"date": "2026-11-27T18:51:45Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/fc5cbe9d023b1cbf57a8e0b572d40c0b364f7c22",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "d6fc97f",
+				"msg": "feat: LinkedIn-style experience list with company logos",
+				"date": "2026-11-27T17:50:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/d6fc97f36f75e13c76664e64c047649b2045237a",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "b39681a",
+				"msg": "feat: highlight key phrases in experience bullets",
+				"date": "2026-11-27T02:44:25Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/b39681a63da9be07d5eb81a0a6dc09da7b7a3f12",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ef011c7",
+				"msg": "feat: live project widgets, daily redeploy, map click fix",
+				"date": "2026-11-27T02:33:27Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ef011c75491caace315f6cb03440e886ce849060",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "a48b762",
+				"msg": "feat: ~/pb favicon",
+				"date": "2026-11-27T01:51:57Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/a48b762a336b1650e0fe7507a6798a10dd2dcb53",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "70fb587",
+				"msg": "ci: type-check and build on push",
+				"date": "2026-11-27T01:46:58Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/70fb587c9fd21a4d2b1f6ec9ec5a8e7d0518c935",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "0e45498",
+				"msg": "feat: portfolio site",
+				"date": "2026-11-27T01:45:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
+				"bot": false
+			}
+		],
+		"chennai-metro-ridership-tracker": [
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "db51aa1",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-29T01:40:37Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/db51aa127174034944a2769ed728f46e44e31ab8",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "85cc6db",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-28T23:33:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/85cc6db0c210f2a7611a65959b2869b7fa31441c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b6a2a03",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T22:58:53Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b6a2a03dda2e045960da491f58146f755e84dc10",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8472428",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T20:51:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8472428aec50410f386e94c5d0f8de736459ad5d",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "1ed2a11",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T16:36:20Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1ed2a1187bebc44084739ced354906b2a2e286e2",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "24e2c7c",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T12:50:02Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/24e2c7c393e03b3e58dc3e0ef94771004e4c4b7a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b817570",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-28T09:29:08Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b8175706eee14e6b073103b6e1288cb17b43d208",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "862625a",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-11-28T08:58:59Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/862625a9757d473eb00eb5523250431210a20be3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "eb38dfc",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T02:58:20Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/eb38dfc349ae4b152c022899140893169b31f6c4",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "123a83d",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-28T01:40:14Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/123a83dbf696ecbbd2219a5ded3a5aac881c8ee9",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "1bb93e4",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-28T00:44:20Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1bb93e44aa931dfe06812d89deb54f396b6678ec",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "97da556",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-27T21:55:02Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/97da5568cdd6b4f50a085306e4c351344bee43a9",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b5949fc",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-27T17:49:34Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b5949fcc432e2eaccdf2730ba1e0d8d21213f678",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c47a81c",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-27T13:38:52Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c47a81cfcdd45a569f93b4f52938be701d04aebe",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "7411171",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-11-27T09:46:36Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/741117132a0db510d28c364333739fbb0f4a46c9",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "f80ae5a",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-27T08:41:30Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f80ae5a9fa1b1995957ccc54246b7392158f3764",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "24f2f28",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-27T03:17:49Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/24f2f283d5dd996c3c595a2e97bf199c3f1311a1",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "9006ff2",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-27T01:11:34Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9006ff2b1aae4c7451a459547480a8d9dc6d6a39",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a94cf7f",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-27T00:05:38Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a94cf7fe4e13ac2006ca97907f52da877d23a25a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "d1e6bb1",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-26T22:15:41Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d1e6bb1b4e369f04635c15a8c412750ced02fed4",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "97dd597",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-26T18:05:41Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/97dd5970b5079173e1f1072843d809ea90d510fd",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c8c7250",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-26T13:41:54Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c8c72505d2f93374da1df8760c84ac105c46d447",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a0bdd79",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-11-26T09:41:05Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a0bdd79acc57449e25f56e0410cbe3d010150800",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "629f190",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-26T05:29:44Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/629f19035161d458920016c13639b7abd4f1f581",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "71c55de",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-26T03:08:00Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/71c55de1ab671adc554e3177fc49e10c1a1f116c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "d57a97b",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-26T01:13:03Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d57a97bb19c65fd8f0ecfa84c036a7928faef1d0",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "2b47a54",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-25T23:36:34Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/2b47a543c8cf27d302b7dc513b124784b8184389",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b52e2cc",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-25T22:22:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b52e2ccc7b6069954c2961f657fb12985f00597f",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "36783c3",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-25T18:24:16Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/36783c32cef84aa5f5653dda6045f2b3f2bf6a41",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "de74b07",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-25T14:02:40Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/de74b07084c7239f9f5ceb2cc9ac89ae70b7b708",
+				"bot": true
+			}
+		],
+		"BMTC-API": [
+			{
+				"repo": "BMTC-API",
+				"sha": "f3506fd",
+				"msg": "license",
+				"date": "2026-02-12T14:32:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f3506fdb2f739ca0c7a8dacc9491cb8f5c526485",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "1d5e0a2",
+				"msg": "docs: add visualisation repo link to readme",
+				"date": "2026-02-04T04:27:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1d5e0a249a43bb9b40d8ecbecaa5fe77423136d5",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "c0be641",
+				"msg": "updated documentation completion status in toc",
+				"date": "2025-06-11T19:52:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c0be641777d8e2de00fb1b55f17984d9e8bbfb4c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "972cfca",
+				"msg": "updated disclaimer",
+				"date": "2025-05-27T14:30:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/972cfca7bc88498ba73b99bf6f8f0eb177808f5e",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "b0fea55",
+				"msg": "usage disclaimer",
+				"date": "2025-05-12T18:45:59Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b0fea55910d85196f4d08c0193ef6eb0b0d7ecde",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "9d535d6",
+				"msg": "Update trips.csv",
+				"date": "2025-05-11T19:29:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9d535d608210d35b95e756c4626096ed2d661aee",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "2b7c5b5",
+				"msg": "Update stops.csv",
+				"date": "2025-05-11T19:28:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2b7c5b5a838fda75a19e4962794555388591f542",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "f8a7c2a",
+				"msg": "Update routes.csv",
+				"date": "2025-05-11T19:27:21Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f8a7c2a2b799de3a14c9169996089af45d36c223",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "730bd21",
+				"msg": "added docs for get helpline and service types (misc 2 & 3)",
+				"date": "2025-05-11T19:21:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/730bd21624d2caa4ce36d051174fdbcb049641fc",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "dd9700c",
+				"msg": "removed optional body",
+				"date": "2025-05-11T19:21:19Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/dd9700cd13c4b882a3334215240be6f725c931b7",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0ba13a0",
+				"msg": "updated toc",
+				"date": "2025-05-11T19:10:11Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ba13a0619bb053a24b11796c1926788a2681420",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "5c92d99",
+				"msg": "removed unused header",
+				"date": "2025-05-11T18:46:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/5c92d99e588def4094fb3452908094f97c661a88",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "2ef03a4",
+				"msg": "added basic descriptions for api categories",
+				"date": "2025-05-11T18:38:56Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2ef03a46182fffaf5499d27e6415c4f9ee131fc7",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "e5822bc",
+				"msg": "moved misc to end",
+				"date": "2025-05-11T18:32:07Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/e5822bcd3ff4bf3be9c5d4b0bc8310f46ca77a1d",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "c2a1528",
+				"msg": "added misc category and GetMapConfig docs",
+				"date": "2025-05-11T18:31:58Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c2a1528ffd2c5668ab60ad98c3e47ff17c89b96d",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "059c023",
+				"msg": "added GetTimetableByRouteId_v3 and updated table of contents",
+				"date": "2025-05-11T18:24:37Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/059c023c35e74acbfbf02d76466de5238f5c2ba9",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "71c1417",
+				"msg": "formatted getttbyst_v4",
+				"date": "2025-05-11T18:19:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/71c141706aab0c2528bf9338eb07c889c0d73fca",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "af79991",
+				"msg": "Added GetTimetableByStation_v4",
+				"date": "2025-05-11T18:15:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/af79991bc93d47daf0942cde766cd9cde07e25fe",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "80e15f8",
+				"msg": "added GetPathDetails docs",
+				"date": "2025-05-09T11:20:23Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/80e15f81b4ebbc85440a8aed2843c6d55da0fdbd",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "9ca5ea7",
+				"msg": "indicated missing / incomplete call docs",
+				"date": "2025-05-08T15:12:35Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9ca5ea7ae8a55f73a0e3be765981324c4c08381f",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "a63e7af",
+				"msg": "Added docs for /GetAllRouteList",
+				"date": "2025-05-08T15:00:13Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/a63e7af23b3e895ba31382b7b9e455a1d554a4ec",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0dc7b9a",
+				"msg": "added get all routes",
+				"date": "2025-05-08T15:00:01Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0dc7b9ae57c79c6bf45a7b993d6b18087354fab6",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "6fc4c1d",
+				"msg": "added links in table of contents",
+				"date": "2025-05-08T14:44:14Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/6fc4c1d9457b7843cb179646c80efa723893c487",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "ec6ac36",
+				"msg": "format",
+				"date": "2025-05-08T14:40:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/ec6ac368e4b4fa97b3513d46714745d286d91879",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "2926bae",
+				"msg": "reordered docs for clarity, added sections for search, static, live calls",
+				"date": "2025-05-08T14:40:02Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2926baed1f50c720bc5588b1d95d4c404734163c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "8209e81",
+				"msg": "Added new docs for api calls, updated format",
+				"date": "2025-05-08T14:24:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/8209e81c3e0e01f123de2bdfb55d1b31a88d4cea",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0ac8cc4",
+				"msg": "updated .bru files",
+				"date": "2025-05-08T14:24:27Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ac8cc441182622b0d687d9dc5a31f2ecfa67adc",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "deaf330",
+				"msg": "moved collection.bru to bruno folder so it can be imported on bruno",
+				"date": "2025-05-08T13:08:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/deaf330bbcd1e86cf37a68a7b85806b70d40957c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "1e29c52",
+				"msg": "fixed json error highlight",
+				"date": "2025-05-08T12:51:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1e29c526d3f827dbfe468c94afb4803ad90d98d2",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "b373b77",
+				"msg": "resolved merge conflicts",
+				"date": "2025-05-07T16:44:33Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
+				"bot": false
+			}
+		]
+	},
+	"recent": [
+		{
+			"repo": "devport",
+			"sha": "9fe57dc",
+			"msg": "feat: Vercel Web Analytics",
+			"date": "2026-11-29T02:01:24Z",
+			"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
+			"bot": false
+		},
+		{
+			"repo": "One-Line-Leets",
+			"sha": "10155df",
+			"msg": "soln: 2391",
+			"date": "2026-11-29T01:56:31Z",
+			"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/10155dfba5345c411308ef567e51ba623ec79d06",
+			"bot": false,
+			"problem": {
+				"id": 2391,
+				"title": "Minimum Amount of Time to Collect Garbage",
+				"difficulty": "medium"
+			}
+		},
+		{
+			"repo": "One-Line-Leets",
+			"sha": "1466eee",
+			"msg": "soln: 3968",
+			"date": "2026-11-29T01:37:18Z",
+			"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/1466eee0789bea3a212f6f377cf8604c152515ef",
+			"bot": false,
+			"problem": {
+				"id": 3968,
+				"title": "Maximum Manhattan Distance After All Moves",
+				"difficulty": "medium"
+			}
+		}
+	],
+	"languages": [
+		{
+			"name": "python",
+			"key": "python",
+			"pct": 41.9
+		},
+		{
+			"name": "svelte",
+			"key": "svelte",
+			"pct": 26
+		},
+		{
+			"name": "typescript",
+			"key": "ts",
+			"pct": 20
+		},
+		{
+			"name": "javascript",
+			"key": "js",
+			"pct": 6
+		},
+		{
+			"name": "c++",
+			"key": "cpp",
+			"pct": 2.9
+		},
+		{
+			"name": "other",
+			"key": "other",
+			"pct": 3.3
+		}
+	],
+	"contrib": {
+		"total": 620,
+		"start": "2025-11-23",
+		"levels": [
+			1,
+			0,
+			0,
+			0,
+			0,
+			2,
+			0,
+			0,
+			0,
+			3,
+			1,
+			1,
+			1,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			1,
+			1,
+			0,
+			0,
+			2,
+			2,
+			4,
+			0,
+			1,
+			1,
+			2,
+			0,
+			3,
+			0,
+			2,
+			1,
+			0,
+			3,
+			0,
+			0,
+			0,
+			0,
+			1,
+			2,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			4,
+			2,
+			2,
+			0,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			2,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			1,
+			0,
+			4,
+			0,
+			0,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			2,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			4,
+			4,
+			2,
+			4,
+			1,
+			0,
+			0,
+			4,
+			1,
+			1,
+			4,
+			1,
+			0,
+			1,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			3,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			4,
+			1,
+			3,
+			1,
+			0,
+			1,
+			3,
+			1,
+			4,
+			4,
+			1,
+			4,
+			1,
+			0,
+			4,
+			3,
+			1,
+			0,
+			1,
+			3,
+			4,
+			1,
+			0,
+			2,
+			3,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			1,
+			4,
+			4,
+			4,
+			2,
+			1,
+			2,
+			0,
+			1,
+			0,
+			0,
+			0,
+			4,
+			3,
+			4,
+			1,
+			0,
+			4,
+			4,
+			4,
+			2
+		]
+	},
+	"leets": {
+		"total": 4082,
+		"explained": 13,
+		"byDifficulty": {
+			"easy": [
+				158,
+				971
+			],
+			"medium": [
+				84,
+				2128
+			],
+			"hard": [
+				5,
+				983
+			]
+		},
+		"solved": [
+			{
+				"id": 1,
+				"d": "e"
+			},
+			{
+				"id": 67,
+				"d": "e"
+			},
+			{
+				"id": 91,
+				"d": "m"
+			},
+			{
+				"id": 94,
+				"d": "e"
+			},
+			{
+				"id": 100,
+				"d": "e"
+			},
+			{
+				"id": 104,
+				"d": "e"
+			},
+			{
+				"id": 108,
+				"d": "e"
+			},
+			{
+				"id": 136,
+				"d": "e"
+			},
+			{
+				"id": 144,
+				"d": "e"
+			},
+			{
+				"id": 145,
+				"d": "e"
+			},
+			{
+				"id": 169,
+				"d": "e"
+			},
+			{
+				"id": 172,
+				"d": "m"
+			},
+			{
+				"id": 190,
+				"d": "e"
+			},
+			{
+				"id": 191,
+				"d": "e"
+			},
+			{
+				"id": 198,
+				"d": "m"
+			},
+			{
+				"id": 213,
+				"d": "m"
+			},
+			{
+				"id": 217,
+				"d": "e"
+			},
+			{
+				"id": 229,
+				"d": "m"
+			},
+			{
+				"id": 231,
+				"d": "e"
+			},
+			{
+				"id": 268,
+				"d": "e"
+			},
+			{
+				"id": 319,
+				"d": "m"
+			},
+			{
+				"id": 338,
+				"d": "e"
+			},
+			{
+				"id": 372,
+				"d": "m"
+			},
+			{
+				"id": 389,
+				"d": "e"
+			},
+			{
+				"id": 397,
+				"d": "m"
+			},
+			{
+				"id": 412,
+				"d": "e"
+			},
+			{
+				"id": 434,
+				"d": "e"
+			},
+			{
+				"id": 448,
+				"d": "e"
+			},
+			{
+				"id": 453,
+				"d": "m"
+			},
+			{
+				"id": 462,
+				"d": "m"
+			},
+			{
+				"id": 476,
+				"d": "e"
+			},
+			{
+				"id": 477,
+				"d": "m"
+			},
+			{
+				"id": 495,
+				"d": "e"
+			},
+			{
+				"id": 521,
+				"d": "e"
+			},
+			{
+				"id": 532,
+				"d": "m"
+			},
+			{
+				"id": 537,
+				"d": "m"
+			},
+			{
+				"id": 551,
+				"d": "e"
+			},
+			{
+				"id": 554,
+				"d": "m"
+			},
+			{
+				"id": 575,
+				"d": "e"
+			},
+			{
+				"id": 639,
+				"d": "h"
+			},
+			{
+				"id": 648,
+				"d": "m"
+			},
+			{
+				"id": 680,
+				"d": "e"
+			},
+			{
+				"id": 693,
+				"d": "e"
+			},
+			{
+				"id": 740,
+				"d": "m"
+			},
+			{
+				"id": 775,
+				"d": "m"
+			},
+			{
+				"id": 821,
+				"d": "e"
+			},
+			{
+				"id": 866,
+				"d": "m"
+			},
+			{
+				"id": 883,
+				"d": "e"
+			},
+			{
+				"id": 922,
+				"d": "e"
+			},
+			{
+				"id": 941,
+				"d": "e"
+			},
+			{
+				"id": 961,
+				"d": "e"
+			},
+			{
+				"id": 973,
+				"d": "m"
+			},
+			{
+				"id": 977,
+				"d": "e"
+			},
+			{
+				"id": 989,
+				"d": "e"
+			},
+			{
+				"id": 1008,
+				"d": "m"
+			},
+			{
+				"id": 1009,
+				"d": "e"
+			},
+			{
+				"id": 1010,
+				"d": "m"
+			},
+			{
+				"id": 1018,
+				"d": "e"
+			},
+			{
+				"id": 1025,
+				"d": "e"
+			},
+			{
+				"id": 1072,
+				"d": "m"
+			},
+			{
+				"id": 1128,
+				"d": "e"
+			},
+			{
+				"id": 1221,
+				"d": "e"
+			},
+			{
+				"id": 1227,
+				"d": "m"
+			},
+			{
+				"id": 1238,
+				"d": "m"
+			},
+			{
+				"id": 1253,
+				"d": "m"
+			},
+			{
+				"id": 1266,
+				"d": "e"
+			},
+			{
+				"id": 1276,
+				"d": "m"
+			},
+			{
+				"id": 1281,
+				"d": "e"
+			},
+			{
+				"id": 1295,
+				"d": "e"
+			},
+			{
+				"id": 1304,
+				"d": "e"
+			},
+			{
+				"id": 1317,
+				"d": "e"
+			},
+			{
+				"id": 1331,
+				"d": "e"
+			},
+			{
+				"id": 1365,
+				"d": "e"
+			},
+			{
+				"id": 1374,
+				"d": "e"
+			},
+			{
+				"id": 1409,
+				"d": "m"
+			},
+			{
+				"id": 1423,
+				"d": "m"
+			},
+			{
+				"id": 1424,
+				"d": "m"
+			},
+			{
+				"id": 1441,
+				"d": "m"
+			},
+			{
+				"id": 1442,
+				"d": "m"
+			},
+			{
+				"id": 1460,
+				"d": "e"
+			},
+			{
+				"id": 1486,
+				"d": "e"
+			},
+			{
+				"id": 1512,
+				"d": "e"
+			},
+			{
+				"id": 1525,
+				"d": "m"
+			},
+			{
+				"id": 1551,
+				"d": "m"
+			},
+			{
+				"id": 1561,
+				"d": "m"
+			},
+			{
+				"id": 1566,
+				"d": "e"
+			},
+			{
+				"id": 1572,
+				"d": "e"
+			},
+			{
+				"id": 1630,
+				"d": "m"
+			},
+			{
+				"id": 1649,
+				"d": "h"
+			},
+			{
+				"id": 1657,
+				"d": "m"
+			},
+			{
+				"id": 1663,
+				"d": "m"
+			},
+			{
+				"id": 1679,
+				"d": "m"
+			},
+			{
+				"id": 1688,
+				"d": "e"
+			},
+			{
+				"id": 1704,
+				"d": "e"
+			},
+			{
+				"id": 1710,
+				"d": "e"
+			},
+			{
+				"id": 1752,
+				"d": "e"
+			},
+			{
+				"id": 1763,
+				"d": "e"
+			},
+			{
+				"id": 1790,
+				"d": "e"
+			},
+			{
+				"id": 1791,
+				"d": "e"
+			},
+			{
+				"id": 1805,
+				"d": "e"
+			},
+			{
+				"id": 1807,
+				"d": "m"
+			},
+			{
+				"id": 1812,
+				"d": "e"
+			},
+			{
+				"id": 1813,
+				"d": "m"
+			},
+			{
+				"id": 1814,
+				"d": "m"
+			},
+			{
+				"id": 1817,
+				"d": "m"
+			},
+			{
+				"id": 1822,
+				"d": "e"
+			},
+			{
+				"id": 1833,
+				"d": "m"
+			},
+			{
+				"id": 1835,
+				"d": "h"
+			},
+			{
+				"id": 1848,
+				"d": "e"
+			},
+			{
+				"id": 1876,
+				"d": "e"
+			},
+			{
+				"id": 1877,
+				"d": "m"
+			},
+			{
+				"id": 1899,
+				"d": "m"
+			},
+			{
+				"id": 1922,
+				"d": "m"
+			},
+			{
+				"id": 1946,
+				"d": "m"
+			},
+			{
+				"id": 1952,
+				"d": "e"
+			},
+			{
+				"id": 1980,
+				"d": "m"
+			},
+			{
+				"id": 2000,
+				"d": "e"
+			},
+			{
+				"id": 2006,
+				"d": "e"
+			},
+			{
+				"id": 2022,
+				"d": "e"
+			},
+			{
+				"id": 2032,
+				"d": "e"
+			},
+			{
+				"id": 2038,
+				"d": "m"
+			},
+			{
+				"id": 2057,
+				"d": "e"
+			},
+			{
+				"id": 2089,
+				"d": "e"
+			},
+			{
+				"id": 2108,
+				"d": "e"
+			},
+			{
+				"id": 2114,
+				"d": "e"
+			},
+			{
+				"id": 2154,
+				"d": "e"
+			},
+			{
+				"id": 2161,
+				"d": "m"
+			},
+			{
+				"id": 2185,
+				"d": "e"
+			},
+			{
+				"id": 2206,
+				"d": "e"
+			},
+			{
+				"id": 2210,
+				"d": "e"
+			},
+			{
+				"id": 2225,
+				"d": "m"
+			},
+			{
+				"id": 2239,
+				"d": "e"
+			},
+			{
+				"id": 2240,
+				"d": "m"
+			},
+			{
+				"id": 2248,
+				"d": "e"
+			},
+			{
+				"id": 2255,
+				"d": "e"
+			},
+			{
+				"id": 2259,
+				"d": "e"
+			},
+			{
+				"id": 2284,
+				"d": "m"
+			},
+			{
+				"id": 2285,
+				"d": "m"
+			},
+			{
+				"id": 2295,
+				"d": "m"
+			},
+			{
+				"id": 2331,
+				"d": "e"
+			},
+			{
+				"id": 2342,
+				"d": "m"
+			},
+			{
+				"id": 2352,
+				"d": "m"
+			},
+			{
+				"id": 2357,
+				"d": "e"
+			},
+			{
+				"id": 2367,
+				"d": "e"
+			},
+			{
+				"id": 2389,
+				"d": "e"
+			},
+			{
+				"id": 2390,
+				"d": "m"
+			},
+			{
+				"id": 2391,
+				"d": "m"
+			},
+			{
+				"id": 2418,
+				"d": "e"
+			},
+			{
+				"id": 2423,
+				"d": "e"
+			},
+			{
+				"id": 2441,
+				"d": "e"
+			},
+			{
+				"id": 2455,
+				"d": "e"
+			},
+			{
+				"id": 2491,
+				"d": "m"
+			},
+			{
+				"id": 2527,
+				"d": "m"
+			},
+			{
+				"id": 2535,
+				"d": "e"
+			},
+			{
+				"id": 2544,
+				"d": "e"
+			},
+			{
+				"id": 2546,
+				"d": "m"
+			},
+			{
+				"id": 2549,
+				"d": "e"
+			},
+			{
+				"id": 2553,
+				"d": "e"
+			},
+			{
+				"id": 2559,
+				"d": "m"
+			},
+			{
+				"id": 2570,
+				"d": "e"
+			},
+			{
+				"id": 2574,
+				"d": "e"
+			},
+			{
+				"id": 2579,
+				"d": "m"
+			},
+			{
+				"id": 2582,
+				"d": "e"
+			},
+			{
+				"id": 2586,
+				"d": "e"
+			},
+			{
+				"id": 2595,
+				"d": "e"
+			},
+			{
+				"id": 2598,
+				"d": "m"
+			},
+			{
+				"id": 2610,
+				"d": "m"
+			},
+			{
+				"id": 2639,
+				"d": "e"
+			},
+			{
+				"id": 2651,
+				"d": "e"
+			},
+			{
+				"id": 2652,
+				"d": "e"
+			},
+			{
+				"id": 2656,
+				"d": "e"
+			},
+			{
+				"id": 2678,
+				"d": "e"
+			},
+			{
+				"id": 2708,
+				"d": "m"
+			},
+			{
+				"id": 2710,
+				"d": "e"
+			},
+			{
+				"id": 2716,
+				"d": "e"
+			},
+			{
+				"id": 2732,
+				"d": "h"
+			},
+			{
+				"id": 2784,
+				"d": "e"
+			},
+			{
+				"id": 2788,
+				"d": "e"
+			},
+			{
+				"id": 2798,
+				"d": "e"
+			},
+			{
+				"id": 2810,
+				"d": "e"
+			},
+			{
+				"id": 2828,
+				"d": "e"
+			},
+			{
+				"id": 2833,
+				"d": "e"
+			},
+			{
+				"id": 2857,
+				"d": "m"
+			},
+			{
+				"id": 2864,
+				"d": "e"
+			},
+			{
+				"id": 2870,
+				"d": "m"
+			},
+			{
+				"id": 2917,
+				"d": "e"
+			},
+			{
+				"id": 2932,
+				"d": "e"
+			},
+			{
+				"id": 2980,
+				"d": "e"
+			},
+			{
+				"id": 3014,
+				"d": "e"
+			},
+			{
+				"id": 3019,
+				"d": "e"
+			},
+			{
+				"id": 3024,
+				"d": "e"
+			},
+			{
+				"id": 3028,
+				"d": "e"
+			},
+			{
+				"id": 3042,
+				"d": "e"
+			},
+			{
+				"id": 3069,
+				"d": "e"
+			},
+			{
+				"id": 3079,
+				"d": "e"
+			},
+			{
+				"id": 3083,
+				"d": "e"
+			},
+			{
+				"id": 3099,
+				"d": "e"
+			},
+			{
+				"id": 3110,
+				"d": "e"
+			},
+			{
+				"id": 3136,
+				"d": "e"
+			},
+			{
+				"id": 3151,
+				"d": "e"
+			},
+			{
+				"id": 3168,
+				"d": "e"
+			},
+			{
+				"id": 3181,
+				"d": "h"
+			},
+			{
+				"id": 3190,
+				"d": "e"
+			},
+			{
+				"id": 3216,
+				"d": "e"
+			},
+			{
+				"id": 3223,
+				"d": "m"
+			},
+			{
+				"id": 3226,
+				"d": "e"
+			},
+			{
+				"id": 3227,
+				"d": "m"
+			},
+			{
+				"id": 3289,
+				"d": "e"
+			},
+			{
+				"id": 3304,
+				"d": "e"
+			},
+			{
+				"id": 3335,
+				"d": "m"
+			},
+			{
+				"id": 3340,
+				"d": "e"
+			},
+			{
+				"id": 3375,
+				"d": "e"
+			},
+			{
+				"id": 3392,
+				"d": "e"
+			},
+			{
+				"id": 3407,
+				"d": "e"
+			},
+			{
+				"id": 3438,
+				"d": "e"
+			},
+			{
+				"id": 3442,
+				"d": "e"
+			},
+			{
+				"id": 3516,
+				"d": "e"
+			},
+			{
+				"id": 3536,
+				"d": "e"
+			},
+			{
+				"id": 3550,
+				"d": "e"
+			},
+			{
+				"id": 3572,
+				"d": "m"
+			},
+			{
+				"id": 3622,
+				"d": "e"
+			},
+			{
+				"id": 3644,
+				"d": "m"
+			},
+			{
+				"id": 3678,
+				"d": "e"
+			},
+			{
+				"id": 3683,
+				"d": "e"
+			},
+			{
+				"id": 3684,
+				"d": "e"
+			},
+			{
+				"id": 3688,
+				"d": "e"
+			},
+			{
+				"id": 3689,
+				"d": "m"
+			},
+			{
+				"id": 3692,
+				"d": "e"
+			},
+			{
+				"id": 3702,
+				"d": "m"
+			},
+			{
+				"id": 3718,
+				"d": "e"
+			},
+			{
+				"id": 3723,
+				"d": "m"
+			},
+			{
+				"id": 3726,
+				"d": "e"
+			},
+			{
+				"id": 3727,
+				"d": "m"
+			},
+			{
+				"id": 3732,
+				"d": "m"
+			},
+			{
+				"id": 3794,
+				"d": "e"
+			},
+			{
+				"id": 3839,
+				"d": "m"
+			},
+			{
+				"id": 3866,
+				"d": "e"
+			},
+			{
+				"id": 3870,
+				"d": "e"
+			},
+			{
+				"id": 3903,
+				"d": "e"
+			},
+			{
+				"id": 3904,
+				"d": "m"
+			},
+			{
+				"id": 3912,
+				"d": "e"
+			},
+			{
+				"id": 3913,
+				"d": "m"
+			},
+			{
+				"id": 3954,
+				"d": "e"
+			},
+			{
+				"id": 3961,
+				"d": "m"
+			},
+			{
+				"id": 3963,
+				"d": "e"
+			},
+			{
+				"id": 3968,
+				"d": "m"
+			},
+			{
+				"id": 4000,
+				"d": "e"
+			}
+		],
+		"latest": {
+			"id": 2391,
+			"title": "Minimum Amount of Time to Collect Garbage",
+			"difficulty": "medium",
+			"sha": "10155df",
+			"msg": "soln: 2391",
+			"date": "2026-11-29T01:56:31Z",
+			"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/10155dfba5345c411308ef567e51ba623ec79d06"
+		},
+		"problems": {
+			"740": {
+				"id": 740,
+				"title": "Delete and Earn",
+				"difficulty": "medium"
+			},
+			"883": {
+				"id": 883,
+				"title": "Projection Area of 3D Shapes",
+				"difficulty": "easy"
+			},
+			"1253": {
+				"id": 1253,
+				"title": "Reconstruct a 2-Row Binary Matrix",
+				"difficulty": "medium"
+			},
+			"1525": {
+				"id": 1525,
+				"title": "Number of Good Ways to Split a String",
+				"difficulty": "medium"
+			},
+			"1679": {
+				"id": 1679,
+				"title": "Max Number of K-Sum Pairs",
+				"difficulty": "medium"
+			},
+			"1899": {
+				"id": 1899,
+				"title": "Merge Triplets to Form Target Triplet",
+				"difficulty": "medium"
+			},
+			"2284": {
+				"id": 2284,
+				"title": "Sender With Largest Word Count",
+				"difficulty": "medium"
+			},
+			"2295": {
+				"id": 2295,
+				"title": "Replace Elements in an Array",
+				"difficulty": "medium"
+			},
+			"2352": {
+				"id": 2352,
+				"title": "Equal Row and Column Pairs",
+				"difficulty": "medium"
+			},
+			"2390": {
+				"id": 2390,
+				"title": "Removing Stars From a String",
+				"difficulty": "medium"
+			},
+			"2391": {
+				"id": 2391,
+				"title": "Minimum Amount of Time to Collect Garbage",
+				"difficulty": "medium"
+			},
+			"2857": {
+				"id": 2857,
+				"title": "Count Pairs of Points With Distance k",
+				"difficulty": "medium"
+			},
+			"3407": {
+				"id": 3407,
+				"title": "Substring Matching Pattern",
+				"difficulty": "easy"
+			},
+			"3968": {
+				"id": 3968,
+				"title": "Maximum Manhattan Distance After All Moves",
+				"difficulty": "medium"
+			}
+		}
+	}
+}

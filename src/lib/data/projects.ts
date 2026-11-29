@@ -263,7 +263,7 @@ export const featured: Project[] = [
 					'Latest commits, line counts and the language mix come from the GitHub API.',
 					'The LeetCode map is rebuilt from One-Line-Leets’ solution table and LeetCode’s problem list.',
 					'Chennai Metro ridership is read from the tracker’s daily CSV archive; the Trainset Tracker fleet comes from its JSON endpoint.',
-					'If any source is unreachable, the build falls back to a saved snapshot instead of failing.'
+					'If any source is unreachable, the build falls back to the last data it fetched successfully, which a daily job commits back to the repo.'
 				]
 			},
 			{

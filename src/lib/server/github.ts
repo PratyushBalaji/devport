@@ -2,7 +2,8 @@
 // deployed site is static. Each piece falls back to the snapshot if GitHub can't be reached.
 // Set GITHUB_TOKEN (read-only, public repos) to avoid rate limits and to get the
 // contribution calendar, which needs the GraphQL API.
-import { GITHUB_TOKEN } from '$app/env/private';
+import { writeFileSync } from 'node:fs';
+import { GITHUB_TOKEN, WRITE_SNAPSHOT } from '$app/env/private';
 import { snapshot } from '#lib/data/snapshot.ts';
 
 const OWNER = 'PratyushBalaji';
@@ -106,7 +107,9 @@ const toCommit = (repo: string, c: ApiCommit): Commit => ({
 
 // Commits never shown anywhere on the site. One-Line-Leets' CI writes a `table:` commit
 // after every solution, which would otherwise bury the `soln:` commits.
-const isNoise = (c: Commit) => c.repo === 'One-Line-Leets' && /^table:/.test(c.msg);
+// The daily snapshot refresh commits to devport itself; that isn't work worth showing either.
+const isNoise = (c: Commit) =>
+	(c.repo === 'One-Line-Leets' && /^table:/.test(c.msg)) || (c.repo === 'devport' && /^chore\(snapshot\)/.test(c.msg));
 
 async function getCommits(): Promise<Record<string, Commit[]>> {
 	const out: Record<string, Commit[]> = {};
@@ -319,6 +322,16 @@ async function getFleet(): Promise<Fleet> {
 	}
 }
 
+// The daily workflow builds with WRITE_SNAPSHOT=1 and commits the result, so the fallback
+// is always the last good data. Pieces that failed already hold their snapshot values,
+// so writing the merged result never replaces good data with nothing.
+function writeSnapshot(data: GitHubData) {
+	if (!WRITE_SNAPSHOT) return;
+	const { live: _live, ...rest } = data;
+	writeFileSync('src/lib/data/snapshot.json', JSON.stringify(rest, null, '\t') + '\n');
+	console.log('wrote src/lib/data/snapshot.json');
+}
+
 let cached: Promise<GitHubData> | undefined;
 
 // Memoised so every prerendered page shares one set of requests.
@@ -344,7 +357,9 @@ export function getGitHubData(): Promise<GitHubData> {
 			return id !== undefined && problems[id] ? { ...c, problem: problems[id] } : c;
 		};
 		for (const repo of Object.keys(commits)) commits[repo] = commits[repo].map(tag);
-		return { live: true, ridership, fleet, commits, recent: recent.map(tag), languages, contrib, leets };
+		const data: GitHubData = { live: true, ridership, fleet, commits, recent: recent.map(tag), languages, contrib, leets };
+		writeSnapshot(data);
+		return data;
 	})();
 	return cached;
 }
