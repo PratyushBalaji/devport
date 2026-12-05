@@ -1,10 +1,10 @@
 {
 	"ridership": {
-		"date": "2026-12-03",
-		"total": 382784,
-		"ncmc": 214143,
-		"qr": 162573,
-		"other": 6068
+		"date": "2026-12-04",
+		"total": 386709,
+		"ncmc": 208288,
+		"qr": 172574,
+		"other": 5847
 	},
 	"fleet": {
 		"asOf": "2026-12-02",
@@ -14,490 +14,6 @@
 		"pending": 64
 	},
 	"commits": {
-		"chennai-metro-ridership-tracker": [
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8623722",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-04T10:27:17Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/862372228969792559f8fd8f701c44da95599e32",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "f0900f7",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-04T05:04:10Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f0900f77e85e97f05a2efc24d162c041bf81134c",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "03dbc9a",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-04T02:06:06Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/03dbc9ae7b5fd94977bf0fd58f7e99852497b1b5",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "486eb7d",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-03T20:45:00Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/486eb7d09d76f604ff4b3a0eeca8d81576d111f2",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "a5e9d80",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-12-03T19:27:58Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a5e9d8092798dceba0ea1df7c8c12b5b1dacc8f6",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "6813b64",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-03T19:06:30Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6813b64b1d78a3177eff75e780e19fbc368c45c3",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4fc090b",
-				"msg": "chore(data): catch up dec 2 collections",
-				"date": "2026-12-03T16:10:55Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4fc090be82e883d8957c26b6f14daa764f13d930",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "c9c1081",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-03T15:47:23Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c9c1081f6b3aaf9bfd681e1d52486ec61d63dca0",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "04ce13d",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-03T09:47:13Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/04ce13dad1df2bc79b05cdef7b382b3571ac8c6c",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "b4cd9ce",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-03T03:35:16Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b4cd9ce65f1f016de67a2156ebc31b1c7afb9557",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "6404017",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-02T16:27:00Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6404017ffd8f164bf0e8f2913043e913481b09f2",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "dc91d71",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-02T14:39:01Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/dc91d71f421e5776bf99d146759723ad154ba839",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "b99b602",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-02T11:43:12Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b99b60219fe46bcd89c6ef0dafc74360ebdc02ae",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "44c2deb",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-02T05:22:00Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/44c2deb4a05dcef23eb8b6266ec377c642af2dd3",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "9d87cad",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-12-01T22:45:15Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9d87cad2f19825613d8ea8b210bba81920d6e8c6",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "e4e882e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-01T22:25:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/e4e882e208381dd2aa5d08df74a06910649f8d1a",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "7482b7e",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-01T17:33:11Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/7482b7e76451755cb9d06dca79855f33cdaedcde",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "5871cb3",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-01T09:36:32Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/5871cb3ebd6228c1efd8d1f9a0addbea97096df6",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "845aa7a",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-01T07:56:25Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/845aa7adec6255ecb5ebaf35e97b148cd8419de8",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "28f54e4",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-01T03:44:39Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/28f54e4052add2af9d32ef59c2279bf5a237db21",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "1afbf24",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-30T20:48:14Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1afbf241515a3491c5856d3489a1343ede34fa80",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "771e3ba",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-30T15:04:40Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/771e3ba6c58d5505db1accf8582c49fdde46363b",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "82b72cc",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-11-30T10:00:22Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/82b72cc86575eb22e12941c1809e102af97a697c",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "f8d1b4f",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-11-30T02:53:55Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f8d1b4fa66adddeae06205d3a8b0af2fedf519e8",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "ef53680",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-30T02:13:06Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/ef536800b9c17329ce817cc883d443a4dbb482c2",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "9684dee",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-29T23:22:57Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9684deecbcc299d4a4496542f9bd300c492b2e88",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "5abbd6f",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-29T21:15:40Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/5abbd6f7ed9afade484c4ca2520ec163fec8ba29",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "f95b4fd",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-29T16:42:38Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f95b4fdb250bafd15536bbd0a7f2121b2c456bea",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "857057a",
-				"msg": "chore(data): update daily data",
-				"date": "2026-11-29T13:06:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/857057a75d0ca4eab217f76d785b816e97f8cd52",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "078dbfd",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-11-29T08:54:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/078dbfd41e2a7513e2c2f6137f3aea90aaee2889",
-				"bot": true
-			}
-		],
-		"cryptor": [
-			{
-				"repo": "cryptor",
-				"sha": "ebcd541",
-				"msg": "feat: add terminal progress with speed and eta",
-				"date": "2026-10-25T03:39:14Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/ebcd54173ff8908a3c5f384b023581748f929484",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9a0419b",
-				"msg": "feat: streamline console warnings and confirmations",
-				"date": "2026-10-11T19:18:43Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9a0419b0cea1b4a956708086cb3e227540c266d5",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "bc84030",
-				"msg": "docs: document new options",
-				"date": "2026-10-10T20:12:46Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/bc8403025c2fed649a9a16ac2ee417e0b2294046",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "222a691",
-				"msg": "ci: run integration tests",
-				"date": "2026-10-10T19:50:17Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/222a6911d97e0034900718b1006e517639531ea3",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9375514",
-				"msg": "test: add cli integration tests",
-				"date": "2026-10-10T19:49:36Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9375514fff877832cef88f09b03db5645af0bc76",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "a183a59",
-				"msg": "feat: add overwrite and in-place warnings",
-				"date": "2026-10-10T19:46:54Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/a183a59908768506a3a6c9aab3671b56d794039c",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8e48faa",
-				"msg": "feat: add password file input",
-				"date": "2026-10-10T19:43:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8e48faae508d677e4bcf50e4bd9efabfafa95424",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "eac5d4b",
-				"msg": "feat: add hidden password input",
-				"date": "2026-10-10T19:21:31Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/eac5d4ba44ba9fd0fb59bd4e29c686537b4f8940",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "265a850",
-				"msg": "chore: move source files into src",
-				"date": "2026-10-10T18:57:44Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/265a85059b93b04871e6e16e3b6bd50a1319ab16",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "e0a8112",
-				"msg": "ci: add ubuntu build checks",
-				"date": "2026-10-10T18:51:55Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/e0a8112ba3431b1657f0a4b2cc6a14542e396322",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "065c92f",
-				"msg": "add atomic output and secure memory cleanup",
-				"date": "2026-10-09T19:27:00Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/065c92fe414d8444f9755cf7ecb9dcde51d8d5c2",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "16928f0",
-				"msg": "document unsafe mode",
-				"date": "2026-10-07T17:53:23Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/16928f0d0cd5b5ab57e9e1b5546469657f775780",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "ca03e40",
-				"msg": "todo: unsafe mode params",
-				"date": "2026-10-07T15:39:03Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/ca03e40b6a188eebc2144a2e7128e80f13c09885",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "589e7ad",
-				"msg": "document v1 file format",
-				"date": "2026-10-07T02:07:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/589e7ad37cddb932ed102708c72245d792e652a0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "4c5d7d6",
-				"msg": "init supplementary docs",
-				"date": "2026-10-06T22:04:46Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/4c5d7d6a8d1255637e938fb05cc0044f5b4de67d",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9db785b",
-				"msg": "document usage and modes",
-				"date": "2026-10-06T22:04:02Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9db785bd4393f7940f4939cdf0ece1ec28caab5a",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "670d3c7",
-				"msg": "wipe safe keys immediately after stream init",
-				"date": "2026-10-06T21:41:41Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/670d3c78b84c0037c522aa8511c9ffd967034c26",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "0c301ca",
-				"msg": "freeze v1 params",
-				"date": "2026-10-06T17:55:57Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/0c301cadd164b3207157bac51da01ab4f4abc6f0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "dda8429",
-				"msg": "simplify operation flags",
-				"date": "2026-10-06T17:26:10Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/dda842925b645b83f35d5266949fe585a0bb6ba6",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "9d1f483",
-				"msg": "add secure decrypt",
-				"date": "2026-10-06T06:00:04Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/9d1f48312db356a633c444e7693a44d072a1d2fb",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8db56a9",
-				"msg": "add secure encrypt",
-				"date": "2026-10-05T22:39:28Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8db56a908c31910609cc122647584d8615c3f655",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "e9cc854",
-				"msg": "add CLI11 dep",
-				"date": "2026-10-05T03:55:16Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/e9cc854e3344a803dd4cd789bdf8a563f24b70c8",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "b1c6f43",
-				"msg": "add CLI11 arg parsing for operations and mode",
-				"date": "2026-10-05T03:54:40Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/b1c6f43d07136b3df189fa48c4f6305fcc26ea40",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "057b7b5",
-				"msg": "license",
-				"date": "2026-10-05T02:57:58Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/057b7b5d7446bbb4e4b98d480c03e6828eabcc25",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "a7f383c",
-				"msg": "add dependencies",
-				"date": "2026-10-05T02:55:35Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/a7f383cac4628e287f898d9173994029a675879c",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "63368cd",
-				"msg": "add reversible Argon2id/XChaCha20 encryption",
-				"date": "2026-10-05T01:07:06Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/63368cd959fc1e180c36d167a310b0ea98ff3243",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "8bf6216",
-				"msg": "key-based encryption and basic error handling",
-				"date": "2026-10-04T22:22:50Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/8bf621688d48969f1c56a53c351ff5603dd425f0",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "804b212",
-				"msg": "gitignore",
-				"date": "2026-10-04T22:21:58Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/804b212f7ffdb27122a418aad51d9dc1825d2fd7",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "cf5088f",
-				"msg": "simple file copy",
-				"date": "2026-10-04T21:45:10Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/cf5088fe2ef237b50542272017c76b2c408d32bb",
-				"bot": false
-			},
-			{
-				"repo": "cryptor",
-				"sha": "7308da5",
-				"msg": "makefile",
-				"date": "2026-10-04T21:44:51Z",
-				"url": "https://github.com/PratyushBalaji/cryptor/commit/7308da54c48d46ca4cd0d52910788b382f134e6e",
-				"bot": false
-			}
-		],
 		"devport": [
 			{
 				"repo": "devport",
@@ -838,193 +354,6 @@
 				"bot": false
 			}
 		],
-		"One-Line-Leets": [
-			{
-				"repo": "One-Line-Leets",
-				"sha": "6271d1d",
-				"msg": "soln: 1328",
-				"date": "2026-12-01T02:38:31Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/6271d1d56c6546767f6875b2ec2140cb6b8bf468",
-				"bot": false,
-				"problem": {
-					"id": 1328,
-					"title": "Break a Palindrome",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "cc68d72",
-				"msg": "soln: 1338",
-				"date": "2026-12-01T02:24:40Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/cc68d722ad66d54e69f4fc08ee89acfaeb0a843a",
-				"bot": false,
-				"problem": {
-					"id": 1338,
-					"title": "Reduce Array Size to The Half",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "37c0304",
-				"msg": "soln: 1481",
-				"date": "2026-12-01T02:13:09Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/37c0304946dca828b6f585f8f16705e9150a8690",
-				"bot": false,
-				"problem": {
-					"id": 1481,
-					"title": "Least Number of Unique Integers after K Removals",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "2ed1960",
-				"msg": "soln: 3016",
-				"date": "2026-12-01T02:06:59Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/2ed196084f103a4b7e0bc7daf654735bea880389",
-				"bot": false,
-				"problem": {
-					"id": 3016,
-					"title": "Minimum Number of Pushes to Type Word II",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "370128a",
-				"msg": "docs: add 1201 to showcase",
-				"date": "2026-12-01T01:57:19Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/370128a55b6b3923cfd7a3526f8d175afc2d135c",
-				"bot": false
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "09c13cd",
-				"msg": "expl: 1201",
-				"date": "2026-12-01T01:57:19Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/09c13cd8d9335072bd040a459089fee9f6da643a",
-				"bot": false
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "bd3e9a2",
-				"msg": "soln: 1201",
-				"date": "2026-12-01T00:55:13Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/bd3e9a248360301e56553b8f80c724f4ff3aa58d",
-				"bot": false,
-				"problem": {
-					"id": 1201,
-					"title": "Ugly Number III",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "8059f0d",
-				"msg": "soln: 3708",
-				"date": "2026-11-30T04:22:13Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/8059f0dc69cad29fbe8f0d9d6abf0c16886df48a",
-				"bot": false,
-				"problem": {
-					"id": 3708,
-					"title": "Longest Fibonacci Subarray",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "a71f420",
-				"msg": "soln: 3918",
-				"date": "2026-11-30T04:13:43Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/a71f420c9861e19203ec63e7f9564e20d81e43bb",
-				"bot": false,
-				"problem": {
-					"id": 3918,
-					"title": "Sum of Primes Between Number and Its Reverse",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "b3278f6",
-				"msg": "soln: 4030",
-				"date": "2026-11-30T04:02:02Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b3278f691f6f99ea223f90cf8355d4b9f9c5686d",
-				"bot": false,
-				"problem": {
-					"id": 4030,
-					"title": "Check ASCII Palindromic",
-					"difficulty": "easy"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "9d6a25c",
-				"msg": "soln: 2319",
-				"date": "2026-11-30T03:54:46Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/9d6a25c89b6543a2e5719a4ad8b9ba23d8c366fa",
-				"bot": false,
-				"problem": {
-					"id": 2319,
-					"title": "Check if Matrix Is X-Matrix",
-					"difficulty": "easy"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "d5dba0f",
-				"msg": "soln: 0400",
-				"date": "2026-11-30T03:22:33Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/d5dba0fff0fe566fc49067261d4d180f64e38ab5",
-				"bot": false,
-				"problem": {
-					"id": 400,
-					"title": "Nth Digit",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "775107a",
-				"msg": "soln: 2110",
-				"date": "2026-11-30T03:09:49Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/775107ac03e2956edf312acca946c850d4e18509",
-				"bot": false,
-				"problem": {
-					"id": 2110,
-					"title": "Number of Smooth Descent Periods of a Stock",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "3d9dad5",
-				"msg": "soln: 1513",
-				"date": "2026-11-30T03:05:02Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/3d9dad5b8796508128de0eb410727677ac3c8681",
-				"bot": false,
-				"problem": {
-					"id": 1513,
-					"title": "Number of Substrings With Only 1s",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "476894f",
-				"msg": "soln: 1759",
-				"date": "2026-11-30T02:52:25Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/476894f8ab3f01e9644b2d17092788905f81069d",
-				"bot": false,
-				"problem": {
-					"id": 1759,
-					"title": "Count Number of Homogenous Substrings",
-					"difficulty": "medium"
-				}
-			}
-		],
 		"BMTC-API": [
 			{
 				"repo": "BMTC-API",
@@ -1264,6 +593,677 @@
 				"msg": "resolved merge conflicts",
 				"date": "2025-05-07T16:44:33Z",
 				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
+				"bot": false
+			}
+		],
+		"chennai-metro-ridership-tracker": [
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "bb0e4ad",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-05T02:40:51Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/bb0e4add0a903957a35ddd941f83346fcc5890bf",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "ed16f20",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-12-05T01:43:45Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/ed16f200656278e9b0f83bfdd8035adcaa5e45e4",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8efbf0d",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-05T00:14:45Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8efbf0d108aa65c7f7fe598c6fecbec5a8fd700c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "e96d047",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-04T21:27:56Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/e96d047beb115aa4368128f0ebc78eb08e02db5b",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "6af2237",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-04T16:38:10Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6af2237e22f8db0c4bd717f7928cc9b39b74d074",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8623722",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-04T10:27:17Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/862372228969792559f8fd8f701c44da95599e32",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "f0900f7",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-04T05:04:10Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f0900f77e85e97f05a2efc24d162c041bf81134c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "03dbc9a",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-04T02:06:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/03dbc9ae7b5fd94977bf0fd58f7e99852497b1b5",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "486eb7d",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-03T20:45:00Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/486eb7d09d76f604ff4b3a0eeca8d81576d111f2",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a5e9d80",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-12-03T19:27:58Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a5e9d8092798dceba0ea1df7c8c12b5b1dacc8f6",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "6813b64",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-03T19:06:30Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6813b64b1d78a3177eff75e780e19fbc368c45c3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4fc090b",
+				"msg": "chore(data): catch up dec 2 collections",
+				"date": "2026-12-03T16:10:55Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4fc090be82e883d8957c26b6f14daa764f13d930",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c9c1081",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-03T15:47:23Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c9c1081f6b3aaf9bfd681e1d52486ec61d63dca0",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "04ce13d",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-03T09:47:13Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/04ce13dad1df2bc79b05cdef7b382b3571ac8c6c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b4cd9ce",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-03T03:35:16Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b4cd9ce65f1f016de67a2156ebc31b1c7afb9557",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "6404017",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-02T16:27:00Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6404017ffd8f164bf0e8f2913043e913481b09f2",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "dc91d71",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-02T14:39:01Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/dc91d71f421e5776bf99d146759723ad154ba839",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b99b602",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-02T11:43:12Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b99b60219fe46bcd89c6ef0dafc74360ebdc02ae",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "44c2deb",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-02T05:22:00Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/44c2deb4a05dcef23eb8b6266ec377c642af2dd3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "9d87cad",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-12-01T22:45:15Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9d87cad2f19825613d8ea8b210bba81920d6e8c6",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "e4e882e",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-01T22:25:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/e4e882e208381dd2aa5d08df74a06910649f8d1a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "7482b7e",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-01T17:33:11Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/7482b7e76451755cb9d06dca79855f33cdaedcde",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "5871cb3",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-01T09:36:32Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/5871cb3ebd6228c1efd8d1f9a0addbea97096df6",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "845aa7a",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-01T07:56:25Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/845aa7adec6255ecb5ebaf35e97b148cd8419de8",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "28f54e4",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-01T03:44:39Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/28f54e4052add2af9d32ef59c2279bf5a237db21",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "1afbf24",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-30T20:48:14Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1afbf241515a3491c5856d3489a1343ede34fa80",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "771e3ba",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-30T15:04:40Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/771e3ba6c58d5505db1accf8582c49fdde46363b",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "82b72cc",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-11-30T10:00:22Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/82b72cc86575eb22e12941c1809e102af97a697c",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "f8d1b4f",
+				"msg": "chore(data): retry ridership",
+				"date": "2026-11-30T02:53:55Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f8d1b4fa66adddeae06205d3a8b0af2fedf519e8",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "ef53680",
+				"msg": "chore(data): update daily data",
+				"date": "2026-11-30T02:13:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/ef536800b9c17329ce817cc883d443a4dbb482c2",
+				"bot": true
+			}
+		],
+		"One-Line-Leets": [
+			{
+				"repo": "One-Line-Leets",
+				"sha": "6271d1d",
+				"msg": "soln: 1328",
+				"date": "2026-12-01T02:38:31Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/6271d1d56c6546767f6875b2ec2140cb6b8bf468",
+				"bot": false,
+				"problem": {
+					"id": 1328,
+					"title": "Break a Palindrome",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "cc68d72",
+				"msg": "soln: 1338",
+				"date": "2026-12-01T02:24:40Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/cc68d722ad66d54e69f4fc08ee89acfaeb0a843a",
+				"bot": false,
+				"problem": {
+					"id": 1338,
+					"title": "Reduce Array Size to The Half",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "37c0304",
+				"msg": "soln: 1481",
+				"date": "2026-12-01T02:13:09Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/37c0304946dca828b6f585f8f16705e9150a8690",
+				"bot": false,
+				"problem": {
+					"id": 1481,
+					"title": "Least Number of Unique Integers after K Removals",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "2ed1960",
+				"msg": "soln: 3016",
+				"date": "2026-12-01T02:06:59Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/2ed196084f103a4b7e0bc7daf654735bea880389",
+				"bot": false,
+				"problem": {
+					"id": 3016,
+					"title": "Minimum Number of Pushes to Type Word II",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "370128a",
+				"msg": "docs: add 1201 to showcase",
+				"date": "2026-12-01T01:57:19Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/370128a55b6b3923cfd7a3526f8d175afc2d135c",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "09c13cd",
+				"msg": "expl: 1201",
+				"date": "2026-12-01T01:57:19Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/09c13cd8d9335072bd040a459089fee9f6da643a",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "bd3e9a2",
+				"msg": "soln: 1201",
+				"date": "2026-12-01T00:55:13Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/bd3e9a248360301e56553b8f80c724f4ff3aa58d",
+				"bot": false,
+				"problem": {
+					"id": 1201,
+					"title": "Ugly Number III",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "8059f0d",
+				"msg": "soln: 3708",
+				"date": "2026-11-30T04:22:13Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/8059f0dc69cad29fbe8f0d9d6abf0c16886df48a",
+				"bot": false,
+				"problem": {
+					"id": 3708,
+					"title": "Longest Fibonacci Subarray",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "a71f420",
+				"msg": "soln: 3918",
+				"date": "2026-11-30T04:13:43Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/a71f420c9861e19203ec63e7f9564e20d81e43bb",
+				"bot": false,
+				"problem": {
+					"id": 3918,
+					"title": "Sum of Primes Between Number and Its Reverse",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "b3278f6",
+				"msg": "soln: 4030",
+				"date": "2026-11-30T04:02:02Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b3278f691f6f99ea223f90cf8355d4b9f9c5686d",
+				"bot": false,
+				"problem": {
+					"id": 4030,
+					"title": "Check ASCII Palindromic",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "9d6a25c",
+				"msg": "soln: 2319",
+				"date": "2026-11-30T03:54:46Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/9d6a25c89b6543a2e5719a4ad8b9ba23d8c366fa",
+				"bot": false,
+				"problem": {
+					"id": 2319,
+					"title": "Check if Matrix Is X-Matrix",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "d5dba0f",
+				"msg": "soln: 0400",
+				"date": "2026-11-30T03:22:33Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/d5dba0fff0fe566fc49067261d4d180f64e38ab5",
+				"bot": false,
+				"problem": {
+					"id": 400,
+					"title": "Nth Digit",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "775107a",
+				"msg": "soln: 2110",
+				"date": "2026-11-30T03:09:49Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/775107ac03e2956edf312acca946c850d4e18509",
+				"bot": false,
+				"problem": {
+					"id": 2110,
+					"title": "Number of Smooth Descent Periods of a Stock",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "3d9dad5",
+				"msg": "soln: 1513",
+				"date": "2026-11-30T03:05:02Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/3d9dad5b8796508128de0eb410727677ac3c8681",
+				"bot": false,
+				"problem": {
+					"id": 1513,
+					"title": "Number of Substrings With Only 1s",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "476894f",
+				"msg": "soln: 1759",
+				"date": "2026-11-30T02:52:25Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/476894f8ab3f01e9644b2d17092788905f81069d",
+				"bot": false,
+				"problem": {
+					"id": 1759,
+					"title": "Count Number of Homogenous Substrings",
+					"difficulty": "medium"
+				}
+			}
+		],
+		"cryptor": [
+			{
+				"repo": "cryptor",
+				"sha": "ebcd541",
+				"msg": "feat: add terminal progress with speed and eta",
+				"date": "2026-10-25T03:39:14Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ebcd54173ff8908a3c5f384b023581748f929484",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9a0419b",
+				"msg": "feat: streamline console warnings and confirmations",
+				"date": "2026-10-11T19:18:43Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9a0419b0cea1b4a956708086cb3e227540c266d5",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "bc84030",
+				"msg": "docs: document new options",
+				"date": "2026-10-10T20:12:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/bc8403025c2fed649a9a16ac2ee417e0b2294046",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "222a691",
+				"msg": "ci: run integration tests",
+				"date": "2026-10-10T19:50:17Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/222a6911d97e0034900718b1006e517639531ea3",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9375514",
+				"msg": "test: add cli integration tests",
+				"date": "2026-10-10T19:49:36Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9375514fff877832cef88f09b03db5645af0bc76",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a183a59",
+				"msg": "feat: add overwrite and in-place warnings",
+				"date": "2026-10-10T19:46:54Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a183a59908768506a3a6c9aab3671b56d794039c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8e48faa",
+				"msg": "feat: add password file input",
+				"date": "2026-10-10T19:43:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8e48faae508d677e4bcf50e4bd9efabfafa95424",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "eac5d4b",
+				"msg": "feat: add hidden password input",
+				"date": "2026-10-10T19:21:31Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/eac5d4ba44ba9fd0fb59bd4e29c686537b4f8940",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "265a850",
+				"msg": "chore: move source files into src",
+				"date": "2026-10-10T18:57:44Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/265a85059b93b04871e6e16e3b6bd50a1319ab16",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e0a8112",
+				"msg": "ci: add ubuntu build checks",
+				"date": "2026-10-10T18:51:55Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e0a8112ba3431b1657f0a4b2cc6a14542e396322",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "065c92f",
+				"msg": "add atomic output and secure memory cleanup",
+				"date": "2026-10-09T19:27:00Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/065c92fe414d8444f9755cf7ecb9dcde51d8d5c2",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "16928f0",
+				"msg": "document unsafe mode",
+				"date": "2026-10-07T17:53:23Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/16928f0d0cd5b5ab57e9e1b5546469657f775780",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "ca03e40",
+				"msg": "todo: unsafe mode params",
+				"date": "2026-10-07T15:39:03Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/ca03e40b6a188eebc2144a2e7128e80f13c09885",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "589e7ad",
+				"msg": "document v1 file format",
+				"date": "2026-10-07T02:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/589e7ad37cddb932ed102708c72245d792e652a0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "4c5d7d6",
+				"msg": "init supplementary docs",
+				"date": "2026-10-06T22:04:46Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/4c5d7d6a8d1255637e938fb05cc0044f5b4de67d",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9db785b",
+				"msg": "document usage and modes",
+				"date": "2026-10-06T22:04:02Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9db785bd4393f7940f4939cdf0ece1ec28caab5a",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "670d3c7",
+				"msg": "wipe safe keys immediately after stream init",
+				"date": "2026-10-06T21:41:41Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/670d3c78b84c0037c522aa8511c9ffd967034c26",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "0c301ca",
+				"msg": "freeze v1 params",
+				"date": "2026-10-06T17:55:57Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/0c301cadd164b3207157bac51da01ab4f4abc6f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "dda8429",
+				"msg": "simplify operation flags",
+				"date": "2026-10-06T17:26:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/dda842925b645b83f35d5266949fe585a0bb6ba6",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "9d1f483",
+				"msg": "add secure decrypt",
+				"date": "2026-10-06T06:00:04Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/9d1f48312db356a633c444e7693a44d072a1d2fb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8db56a9",
+				"msg": "add secure encrypt",
+				"date": "2026-10-05T22:39:28Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8db56a908c31910609cc122647584d8615c3f655",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "e9cc854",
+				"msg": "add CLI11 dep",
+				"date": "2026-10-05T03:55:16Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/e9cc854e3344a803dd4cd789bdf8a563f24b70c8",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "b1c6f43",
+				"msg": "add CLI11 arg parsing for operations and mode",
+				"date": "2026-10-05T03:54:40Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/b1c6f43d07136b3df189fa48c4f6305fcc26ea40",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "057b7b5",
+				"msg": "license",
+				"date": "2026-10-05T02:57:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/057b7b5d7446bbb4e4b98d480c03e6828eabcc25",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "a7f383c",
+				"msg": "add dependencies",
+				"date": "2026-10-05T02:55:35Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/a7f383cac4628e287f898d9173994029a675879c",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "63368cd",
+				"msg": "add reversible Argon2id/XChaCha20 encryption",
+				"date": "2026-10-05T01:07:06Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/63368cd959fc1e180c36d167a310b0ea98ff3243",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "8bf6216",
+				"msg": "key-based encryption and basic error handling",
+				"date": "2026-10-04T22:22:50Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/8bf621688d48969f1c56a53c351ff5603dd425f0",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "804b212",
+				"msg": "gitignore",
+				"date": "2026-10-04T22:21:58Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/804b212f7ffdb27122a418aad51d9dc1825d2fd7",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "cf5088f",
+				"msg": "simple file copy",
+				"date": "2026-10-04T21:45:10Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/cf5088fe2ef237b50542272017c76b2c408d32bb",
+				"bot": false
+			},
+			{
+				"repo": "cryptor",
+				"sha": "7308da5",
+				"msg": "makefile",
+				"date": "2026-10-04T21:44:51Z",
+				"url": "https://github.com/PratyushBalaji/cryptor/commit/7308da54c48d46ca4cd0d52910788b382f134e6e",
 				"bot": false
 			}
 		]
@@ -1710,6 +1710,7 @@
 			3,
 			1,
 			2,
+			0,
 			0
 		]
 	},
