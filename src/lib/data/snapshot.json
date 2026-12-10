@@ -1,20 +1,174 @@
 {
 	"ridership": {
-		"date": "2026-12-08",
-		"total": 381426,
-		"ncmc": 214782,
-		"qr": 160573,
-		"other": 6071
+		"date": "2026-12-09",
+		"total": 382721,
+		"ncmc": 215723,
+		"qr": 160765,
+		"other": 6233
 	},
 	"fleet": {
-		"asOf": "2026-12-02",
-		"inService": 80,
-		"testing": 15,
+		"asOf": "2026-12-09",
+		"inService": 82,
+		"testing": 13,
 		"inTransit": 0,
 		"pending": 64
 	},
 	"commits": {
+		"devport": [
+			{
+				"repo": "devport",
+				"sha": "980418a",
+				"msg": "chore: update résumé",
+				"date": "2026-11-30T00:29:53Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/980418ac36195a96dcfc0ad75cacf426be2ce9bc",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "1c9d39a",
+				"msg": "feat: daily job refreshes the fallback snapshot",
+				"date": "2026-11-29T02:11:47Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/1c9d39ab243b9c2a5d01f97bc9827a0af7c892c6",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "9fe57dc",
+				"msg": "feat: Vercel Web Analytics",
+				"date": "2026-11-29T02:01:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ede332b",
+				"msg": "fix: contribution graph shows latest weeks that fit instead of scrolling",
+				"date": "2026-11-28T23:21:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ede332bdaca5cbcf6ad89fbc275ef402df02ced8",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "bd4c2d2",
+				"msg": "feat: vim editor and devport project tiles",
+				"date": "2026-11-27T20:38:48Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/bd4c2d2040f2159340ce2af1e228c56c47876635",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "fc5cbe9",
+				"msg": "feat: add résumé and open it in a new tab",
+				"date": "2026-11-27T18:51:45Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/fc5cbe9d023b1cbf57a8e0b572d40c0b364f7c22",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "d6fc97f",
+				"msg": "feat: LinkedIn-style experience list with company logos",
+				"date": "2026-11-27T17:50:24Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/d6fc97f36f75e13c76664e64c047649b2045237a",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "b39681a",
+				"msg": "feat: highlight key phrases in experience bullets",
+				"date": "2026-11-27T02:44:25Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/b39681a63da9be07d5eb81a0a6dc09da7b7a3f12",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ef011c7",
+				"msg": "feat: live project widgets, daily redeploy, map click fix",
+				"date": "2026-11-27T02:33:27Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ef011c75491caace315f6cb03440e886ce849060",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "a48b762",
+				"msg": "feat: ~/pb favicon",
+				"date": "2026-11-27T01:51:57Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/a48b762a336b1650e0fe7507a6798a10dd2dcb53",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "70fb587",
+				"msg": "ci: type-check and build on push",
+				"date": "2026-11-27T01:46:58Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/70fb587c9fd21a4d2b1f6ec9ec5a8e7d0518c935",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "0e45498",
+				"msg": "feat: portfolio site",
+				"date": "2026-11-27T01:45:30Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
+				"bot": false
+			}
+		],
 		"trainset-tracker": [
+			{
+				"repo": "trainset-tracker",
+				"sha": "a6a3513",
+				"msg": "add bmrcl 4rs ts019 ts020 induction",
+				"date": "2026-12-09T12:41:18Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/a6a3513184ec07e81c78043780556a88745447db",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "796d181",
+				"msg": "polish: make the lifecycle chart and stat tiles easier to read and use",
+				"date": "2026-12-09T11:49:41Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/796d181faf3a5bc1d8d9dae2ee86b41a43b39faa",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "75fced5",
+				"msg": "fix: prune stale map assets, authenticate the data-update fetch, tidy data lookups",
+				"date": "2026-12-09T11:49:41Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/75fced5b6eaee1d25afac788b61c5daa8abfa60a",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "6ce67c2",
+				"msg": "docs: add glossary of domain terms",
+				"date": "2026-12-09T11:49:40Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/6ce67c242532f6f6a3706abcb7d45c354deeb543",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "40f2fd4",
+				"msg": "refactor: move gantt geometry and hover rules out of the component",
+				"date": "2026-12-09T11:49:40Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/40f2fd47f7cd1a078945e8a990cb57f39dc07dcd",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "fa8a4ad",
+				"msg": "refactor: fleet snapshot shared by home, fleet.json and fleet page",
+				"date": "2026-12-09T11:49:40Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/fa8a4ade919e0f5c4f6eb2fd9da00863450a28fa",
+				"bot": false
+			},
+			{
+				"repo": "trainset-tracker",
+				"sha": "43e261e",
+				"msg": "refactor: one home for contract and opening-target figures; split stats into chapters",
+				"date": "2026-12-09T11:49:39Z",
+				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/43e261e7ea6547b05187eb60b6bef017fceb2d37",
+				"bot": false
+			},
 			{
 				"repo": "trainset-tracker",
 				"sha": "9876c48",
@@ -198,61 +352,247 @@
 				"date": "2026-11-23T15:03:34Z",
 				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/9da543da3710f4ee387c9c93f43e0f00321eab64",
 				"bot": false
-			},
+			}
+		],
+		"BMTC-API": [
 			{
-				"repo": "trainset-tracker",
-				"sha": "75a34d2",
-				"msg": "docs: add a not-affiliated note to the about section",
-				"date": "2026-11-23T14:46:16Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/75a34d2e992d37084a6df441d4c8aa3d3cf3e999",
+				"repo": "BMTC-API",
+				"sha": "f3506fd",
+				"msg": "license",
+				"date": "2026-02-12T14:32:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f3506fdb2f739ca0c7a8dacc9491cb8f5c526485",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "1400ba5",
-				"msg": "fix: keep route map zoom controls on the map on tablets",
-				"date": "2026-11-23T14:42:26Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1400ba5df303bc6e98c2da3a635e25eaa7a9d5f8",
+				"repo": "BMTC-API",
+				"sha": "1d5e0a2",
+				"msg": "docs: add visualisation repo link to readme",
+				"date": "2026-02-04T04:27:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1d5e0a249a43bb9b40d8ecbecaa5fe77423136d5",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "1891fe4",
-				"msg": "feat: start each stat sentence on its own line",
-				"date": "2026-11-23T14:42:00Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/1891fe4ca1b4d4d1a68325798cb18e9bc36fbe62",
+				"repo": "BMTC-API",
+				"sha": "c0be641",
+				"msg": "updated documentation completion status in toc",
+				"date": "2025-06-11T19:52:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c0be641777d8e2de00fb1b55f17984d9e8bbfb4c",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "9503356",
-				"msg": "feat: mark the furthest-slip date as subject to further delays",
-				"date": "2026-11-23T14:41:42Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/95033563ef98660c36d001c90d836fc2e847bbd7",
+				"repo": "BMTC-API",
+				"sha": "972cfca",
+				"msg": "updated disclaimer",
+				"date": "2025-05-27T14:30:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/972cfca7bc88498ba73b99bf6f8f0eb177808f5e",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "40493f6",
-				"msg": "feat: show the train icon beside stat headlines",
-				"date": "2026-11-23T14:41:24Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/40493f654feedc954a484040e31dec10939b95e2",
+				"repo": "BMTC-API",
+				"sha": "b0fea55",
+				"msg": "usage disclaimer",
+				"date": "2025-05-12T18:45:59Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b0fea55910d85196f4d08c0193ef6eb0b0d7ecde",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "8a9825b",
-				"msg": "feat: link stats to filtered fleet and lifecycle views",
-				"date": "2026-11-23T14:41:07Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/8a9825b50499d8bbd4dc511cae417ee898ad63fa",
+				"repo": "BMTC-API",
+				"sha": "9d535d6",
+				"msg": "Update trips.csv",
+				"date": "2025-05-11T19:29:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9d535d608210d35b95e756c4626096ed2d661aee",
 				"bot": false
 			},
 			{
-				"repo": "trainset-tracker",
-				"sha": "80b73e6",
-				"msg": "fix: count factory-to-depot trips accurately",
-				"date": "2026-11-23T14:40:49Z",
-				"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/80b73e66e6159e56fd547941ca9780cdc805725c",
+				"repo": "BMTC-API",
+				"sha": "2b7c5b5",
+				"msg": "Update stops.csv",
+				"date": "2025-05-11T19:28:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2b7c5b5a838fda75a19e4962794555388591f542",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "f8a7c2a",
+				"msg": "Update routes.csv",
+				"date": "2025-05-11T19:27:21Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f8a7c2a2b799de3a14c9169996089af45d36c223",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "730bd21",
+				"msg": "added docs for get helpline and service types (misc 2 & 3)",
+				"date": "2025-05-11T19:21:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/730bd21624d2caa4ce36d051174fdbcb049641fc",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "dd9700c",
+				"msg": "removed optional body",
+				"date": "2025-05-11T19:21:19Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/dd9700cd13c4b882a3334215240be6f725c931b7",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0ba13a0",
+				"msg": "updated toc",
+				"date": "2025-05-11T19:10:11Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ba13a0619bb053a24b11796c1926788a2681420",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "5c92d99",
+				"msg": "removed unused header",
+				"date": "2025-05-11T18:46:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/5c92d99e588def4094fb3452908094f97c661a88",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "2ef03a4",
+				"msg": "added basic descriptions for api categories",
+				"date": "2025-05-11T18:38:56Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2ef03a46182fffaf5499d27e6415c4f9ee131fc7",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "e5822bc",
+				"msg": "moved misc to end",
+				"date": "2025-05-11T18:32:07Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/e5822bcd3ff4bf3be9c5d4b0bc8310f46ca77a1d",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "c2a1528",
+				"msg": "added misc category and GetMapConfig docs",
+				"date": "2025-05-11T18:31:58Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c2a1528ffd2c5668ab60ad98c3e47ff17c89b96d",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "059c023",
+				"msg": "added GetTimetableByRouteId_v3 and updated table of contents",
+				"date": "2025-05-11T18:24:37Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/059c023c35e74acbfbf02d76466de5238f5c2ba9",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "71c1417",
+				"msg": "formatted getttbyst_v4",
+				"date": "2025-05-11T18:19:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/71c141706aab0c2528bf9338eb07c889c0d73fca",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "af79991",
+				"msg": "Added GetTimetableByStation_v4",
+				"date": "2025-05-11T18:15:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/af79991bc93d47daf0942cde766cd9cde07e25fe",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "80e15f8",
+				"msg": "added GetPathDetails docs",
+				"date": "2025-05-09T11:20:23Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/80e15f81b4ebbc85440a8aed2843c6d55da0fdbd",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "9ca5ea7",
+				"msg": "indicated missing / incomplete call docs",
+				"date": "2025-05-08T15:12:35Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9ca5ea7ae8a55f73a0e3be765981324c4c08381f",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "a63e7af",
+				"msg": "Added docs for /GetAllRouteList",
+				"date": "2025-05-08T15:00:13Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/a63e7af23b3e895ba31382b7b9e455a1d554a4ec",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0dc7b9a",
+				"msg": "added get all routes",
+				"date": "2025-05-08T15:00:01Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0dc7b9ae57c79c6bf45a7b993d6b18087354fab6",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "6fc4c1d",
+				"msg": "added links in table of contents",
+				"date": "2025-05-08T14:44:14Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/6fc4c1d9457b7843cb179646c80efa723893c487",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "ec6ac36",
+				"msg": "format",
+				"date": "2025-05-08T14:40:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/ec6ac368e4b4fa97b3513d46714745d286d91879",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "2926bae",
+				"msg": "reordered docs for clarity, added sections for search, static, live calls",
+				"date": "2025-05-08T14:40:02Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2926baed1f50c720bc5588b1d95d4c404734163c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "8209e81",
+				"msg": "Added new docs for api calls, updated format",
+				"date": "2025-05-08T14:24:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/8209e81c3e0e01f123de2bdfb55d1b31a88d4cea",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "0ac8cc4",
+				"msg": "updated .bru files",
+				"date": "2025-05-08T14:24:27Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ac8cc441182622b0d687d9dc5a31f2ecfa67adc",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "deaf330",
+				"msg": "moved collection.bru to bruno folder so it can be imported on bruno",
+				"date": "2025-05-08T13:08:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/deaf330bbcd1e86cf37a68a7b85806b70d40957c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "1e29c52",
+				"msg": "fixed json error highlight",
+				"date": "2025-05-08T12:51:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1e29c526d3f827dbfe468c94afb4803ad90d98d2",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "b373b77",
+				"msg": "resolved merge conflicts",
+				"date": "2025-05-07T16:44:33Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
 				"bot": false
 			}
 		],
@@ -498,105 +838,47 @@
 				"bot": false
 			}
 		],
-		"devport": [
-			{
-				"repo": "devport",
-				"sha": "980418a",
-				"msg": "chore: update résumé",
-				"date": "2026-11-30T00:29:53Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/980418ac36195a96dcfc0ad75cacf426be2ce9bc",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "1c9d39a",
-				"msg": "feat: daily job refreshes the fallback snapshot",
-				"date": "2026-11-29T02:11:47Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/1c9d39ab243b9c2a5d01f97bc9827a0af7c892c6",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "9fe57dc",
-				"msg": "feat: Vercel Web Analytics",
-				"date": "2026-11-29T02:01:24Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/9fe57dcfa675d6495437f19661137ed0d2dcb0c8",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "ede332b",
-				"msg": "fix: contribution graph shows latest weeks that fit instead of scrolling",
-				"date": "2026-11-28T23:21:30Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ede332bdaca5cbcf6ad89fbc275ef402df02ced8",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "bd4c2d2",
-				"msg": "feat: vim editor and devport project tiles",
-				"date": "2026-11-27T20:38:48Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/bd4c2d2040f2159340ce2af1e228c56c47876635",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "fc5cbe9",
-				"msg": "feat: add résumé and open it in a new tab",
-				"date": "2026-11-27T18:51:45Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/fc5cbe9d023b1cbf57a8e0b572d40c0b364f7c22",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "d6fc97f",
-				"msg": "feat: LinkedIn-style experience list with company logos",
-				"date": "2026-11-27T17:50:24Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/d6fc97f36f75e13c76664e64c047649b2045237a",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "b39681a",
-				"msg": "feat: highlight key phrases in experience bullets",
-				"date": "2026-11-27T02:44:25Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/b39681a63da9be07d5eb81a0a6dc09da7b7a3f12",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "ef011c7",
-				"msg": "feat: live project widgets, daily redeploy, map click fix",
-				"date": "2026-11-27T02:33:27Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ef011c75491caace315f6cb03440e886ce849060",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "a48b762",
-				"msg": "feat: ~/pb favicon",
-				"date": "2026-11-27T01:51:57Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/a48b762a336b1650e0fe7507a6798a10dd2dcb53",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "70fb587",
-				"msg": "ci: type-check and build on push",
-				"date": "2026-11-27T01:46:58Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/70fb587c9fd21a4d2b1f6ec9ec5a8e7d0518c935",
-				"bot": false
-			},
-			{
-				"repo": "devport",
-				"sha": "0e45498",
-				"msg": "feat: portfolio site",
-				"date": "2026-11-27T01:45:30Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
-				"bot": false
-			}
-		],
 		"chennai-metro-ridership-tracker": [
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a6edc2a",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-10T09:02:56Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a6edc2a87a3c715020aa2a8425d0ae3cb469fbb8",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "beed3ca",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-10T07:08:48Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/beed3cac9710f205ab6bd146d2ab4679d861f142",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "85d3847",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-10T04:02:21Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/85d3847403db7065dfbca062f55d90a91ae09783",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "30b9a61",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-09T17:45:09Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/30b9a614df8e09f03bde36ca92eca35657f50b2a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "2d84988",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-09T12:59:39Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/2d849884f040e1497b0e8a2dd0f32e3dac5c27ea",
+				"bot": true
+			},
 			{
 				"repo": "chennai-metro-ridership-tracker",
 				"sha": "a39fac3",
@@ -796,46 +1078,6 @@
 				"date": "2026-12-05T13:08:12Z",
 				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a22878f123eedb100f432584bcedd4481e070923",
 				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "77bd6e9",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-12-05T09:50:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/77bd6e957134e2d211875fc7ba85bb366c7dfcde",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "35c7ffb",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-05T09:17:42Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/35c7ffbc9025d89d9c003d353e16c003bf505ad5",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "bb0e4ad",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-05T02:40:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/bb0e4add0a903957a35ddd941f83346fcc5890bf",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "ed16f20",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-12-05T01:43:45Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/ed16f200656278e9b0f83bfdd8035adcaa5e45e4",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8efbf0d",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-05T00:14:45Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8efbf0d108aa65c7f7fe598c6fecbec5a8fd700c",
-				"bot": true
 			}
 		],
 		"One-Line-Leets": [
@@ -1024,302 +1266,60 @@
 					"difficulty": "medium"
 				}
 			}
-		],
-		"BMTC-API": [
-			{
-				"repo": "BMTC-API",
-				"sha": "f3506fd",
-				"msg": "license",
-				"date": "2026-02-12T14:32:52Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f3506fdb2f739ca0c7a8dacc9491cb8f5c526485",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "1d5e0a2",
-				"msg": "docs: add visualisation repo link to readme",
-				"date": "2026-02-04T04:27:18Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1d5e0a249a43bb9b40d8ecbecaa5fe77423136d5",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "c0be641",
-				"msg": "updated documentation completion status in toc",
-				"date": "2025-06-11T19:52:36Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c0be641777d8e2de00fb1b55f17984d9e8bbfb4c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "972cfca",
-				"msg": "updated disclaimer",
-				"date": "2025-05-27T14:30:49Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/972cfca7bc88498ba73b99bf6f8f0eb177808f5e",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "b0fea55",
-				"msg": "usage disclaimer",
-				"date": "2025-05-12T18:45:59Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b0fea55910d85196f4d08c0193ef6eb0b0d7ecde",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "9d535d6",
-				"msg": "Update trips.csv",
-				"date": "2025-05-11T19:29:36Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9d535d608210d35b95e756c4626096ed2d661aee",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2b7c5b5",
-				"msg": "Update stops.csv",
-				"date": "2025-05-11T19:28:18Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2b7c5b5a838fda75a19e4962794555388591f542",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "f8a7c2a",
-				"msg": "Update routes.csv",
-				"date": "2025-05-11T19:27:21Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f8a7c2a2b799de3a14c9169996089af45d36c223",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "730bd21",
-				"msg": "added docs for get helpline and service types (misc 2 & 3)",
-				"date": "2025-05-11T19:21:42Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/730bd21624d2caa4ce36d051174fdbcb049641fc",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "dd9700c",
-				"msg": "removed optional body",
-				"date": "2025-05-11T19:21:19Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/dd9700cd13c4b882a3334215240be6f725c931b7",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0ba13a0",
-				"msg": "updated toc",
-				"date": "2025-05-11T19:10:11Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ba13a0619bb053a24b11796c1926788a2681420",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "5c92d99",
-				"msg": "removed unused header",
-				"date": "2025-05-11T18:46:43Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/5c92d99e588def4094fb3452908094f97c661a88",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2ef03a4",
-				"msg": "added basic descriptions for api categories",
-				"date": "2025-05-11T18:38:56Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2ef03a46182fffaf5499d27e6415c4f9ee131fc7",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "e5822bc",
-				"msg": "moved misc to end",
-				"date": "2025-05-11T18:32:07Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/e5822bcd3ff4bf3be9c5d4b0bc8310f46ca77a1d",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "c2a1528",
-				"msg": "added misc category and GetMapConfig docs",
-				"date": "2025-05-11T18:31:58Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c2a1528ffd2c5668ab60ad98c3e47ff17c89b96d",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "059c023",
-				"msg": "added GetTimetableByRouteId_v3 and updated table of contents",
-				"date": "2025-05-11T18:24:37Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/059c023c35e74acbfbf02d76466de5238f5c2ba9",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "71c1417",
-				"msg": "formatted getttbyst_v4",
-				"date": "2025-05-11T18:19:42Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/71c141706aab0c2528bf9338eb07c889c0d73fca",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "af79991",
-				"msg": "Added GetTimetableByStation_v4",
-				"date": "2025-05-11T18:15:52Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/af79991bc93d47daf0942cde766cd9cde07e25fe",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "80e15f8",
-				"msg": "added GetPathDetails docs",
-				"date": "2025-05-09T11:20:23Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/80e15f81b4ebbc85440a8aed2843c6d55da0fdbd",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "9ca5ea7",
-				"msg": "indicated missing / incomplete call docs",
-				"date": "2025-05-08T15:12:35Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9ca5ea7ae8a55f73a0e3be765981324c4c08381f",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "a63e7af",
-				"msg": "Added docs for /GetAllRouteList",
-				"date": "2025-05-08T15:00:13Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/a63e7af23b3e895ba31382b7b9e455a1d554a4ec",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0dc7b9a",
-				"msg": "added get all routes",
-				"date": "2025-05-08T15:00:01Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0dc7b9ae57c79c6bf45a7b993d6b18087354fab6",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "6fc4c1d",
-				"msg": "added links in table of contents",
-				"date": "2025-05-08T14:44:14Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/6fc4c1d9457b7843cb179646c80efa723893c487",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "ec6ac36",
-				"msg": "format",
-				"date": "2025-05-08T14:40:43Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/ec6ac368e4b4fa97b3513d46714745d286d91879",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2926bae",
-				"msg": "reordered docs for clarity, added sections for search, static, live calls",
-				"date": "2025-05-08T14:40:02Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2926baed1f50c720bc5588b1d95d4c404734163c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "8209e81",
-				"msg": "Added new docs for api calls, updated format",
-				"date": "2025-05-08T14:24:49Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/8209e81c3e0e01f123de2bdfb55d1b31a88d4cea",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0ac8cc4",
-				"msg": "updated .bru files",
-				"date": "2025-05-08T14:24:27Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ac8cc441182622b0d687d9dc5a31f2ecfa67adc",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "deaf330",
-				"msg": "moved collection.bru to bruno folder so it can be imported on bruno",
-				"date": "2025-05-08T13:08:51Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/deaf330bbcd1e86cf37a68a7b85806b70d40957c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "1e29c52",
-				"msg": "fixed json error highlight",
-				"date": "2025-05-08T12:51:51Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1e29c526d3f827dbfe468c94afb4803ad90d98d2",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "b373b77",
-				"msg": "resolved merge conflicts",
-				"date": "2025-05-07T16:44:33Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
-				"bot": false
-			}
 		]
 	},
 	"recent": [
 		{
-			"repo": "chennai-metro-ridership-tracker",
-			"sha": "45b7147",
-			"msg": "fix: skip overnight live runs #9",
-			"date": "2026-12-08T09:00:29Z",
-			"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/45b7147913f26725205343e2a78c29491dacdeb5",
-			"bot": false,
-			"add": 89,
-			"del": 4
-		},
-		{
 			"repo": "trainset-tracker",
-			"sha": "9876c48",
-			"msg": "feat: put fleet and lifecycle filters in the url so views can be shared",
-			"date": "2026-12-02T10:56:31Z",
-			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/9876c487079b049a2ab2c9182083aa10ed85910a",
+			"sha": "a6a3513",
+			"msg": "add bmrcl 4rs ts019 ts020 induction",
+			"date": "2026-12-09T12:41:18Z",
+			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/a6a3513184ec07e81c78043780556a88745447db",
 			"bot": false,
-			"add": 22,
-			"del": 9
-		},
-		{
-			"repo": "trainset-tracker",
-			"sha": "99ac318",
-			"msg": "fix: say \"as of\" instead of \"on\" in the step chart",
-			"date": "2026-12-02T10:51:52Z",
-			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/99ac318ee55c0d5677223da9fab38f7c8ccf8915",
-			"bot": false,
-			"add": 1,
+			"add": 11,
 			"del": 1
+		},
+		{
+			"repo": "trainset-tracker",
+			"sha": "796d181",
+			"msg": "polish: make the lifecycle chart and stat tiles easier to read and use",
+			"date": "2026-12-09T11:49:41Z",
+			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/796d181faf3a5bc1d8d9dae2ee86b41a43b39faa",
+			"bot": false,
+			"add": 88,
+			"del": 39
+		},
+		{
+			"repo": "trainset-tracker",
+			"sha": "75fced5",
+			"msg": "fix: prune stale map assets, authenticate the data-update fetch, tidy data lookups",
+			"date": "2026-12-09T11:49:41Z",
+			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/75fced5b6eaee1d25afac788b61c5daa8abfa60a",
+			"bot": false,
+			"add": 77,
+			"del": 51
 		}
 	],
 	"languages": [
 		{
 			"name": "python",
 			"key": "python",
-			"pct": 43
+			"pct": 42
 		},
 		{
 			"name": "svelte",
 			"key": "svelte",
-			"pct": 25.7
+			"pct": 25.1
 		},
 		{
 			"name": "typescript",
 			"key": "ts",
-			"pct": 19.3
+			"pct": 20.2
 		},
 		{
 			"name": "javascript",
 			"key": "js",
-			"pct": 5.9
+			"pct": 6.6
 		},
 		{
 			"name": "c++",
@@ -1329,11 +1329,11 @@
 		{
 			"name": "other",
 			"key": "other",
-			"pct": 3.3
+			"pct": 3.2
 		}
 	],
 	"contrib": {
-		"total": 675,
+		"total": 682,
 		"start": "2025-12-07",
 		"levels": [
 			0,
@@ -1703,6 +1703,7 @@
 			0,
 			0,
 			1,
+			3,
 			0
 		]
 	},
