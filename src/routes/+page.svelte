@@ -11,6 +11,7 @@
 	import CommitStrip from '#lib/components/CommitStrip.svelte';
 	import StatRow from '#lib/components/StatRow.svelte';
 	import Experience from '#lib/components/Experience.svelte';
+	import OpenSource from '#lib/components/OpenSource.svelte';
 	import RecentCommits from '#lib/components/RecentCommits.svelte';
 	import ContribGraph from '#lib/components/ContribGraph.svelte';
 	import type { PageProps } from './$types';
@@ -67,7 +68,7 @@
 	// The current section is the last one whose top has passed 40% of the screen,
 	// so the gaps between sections never blank the path.
 	onMount(() => {
-		const els = ['projects', 'experience', 'activity']
+		const els = ['projects', 'open-source', 'experience', 'activity']
 			.map((id) => document.getElementById(id))
 			.filter((el): el is HTMLElement => !!el);
 		let frame = 0;
@@ -168,6 +169,13 @@
 		</div>
 
 	</section>
+
+	{#if data.oss.length}
+		<section id="open-source" class="block">
+			<h2 class="section-title"><span class="slash">/</span>open-source</h2>
+			<OpenSource repos={data.oss} />
+		</section>
+	{/if}
 
 	<section id="experience" class="block">
 		<h2 class="section-title"><span class="slash">/</span>experience</h2>

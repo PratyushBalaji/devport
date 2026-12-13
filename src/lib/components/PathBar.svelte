@@ -28,7 +28,7 @@
 		return () => clearTimeout(timer);
 	});
 
-	const SECTIONS = new Set(['projects', 'experience', 'activity']);
+	const SECTIONS = new Set(['projects', 'open-source', 'experience', 'activity']);
 
 	// Each typed segment links to its own level: ~/projects → the projects section,
 	// ~/projects/<slug> → that project's page.

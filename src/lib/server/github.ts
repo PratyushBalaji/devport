@@ -5,6 +5,7 @@
 import { writeFileSync } from 'node:fs';
 import { GITHUB_TOKEN, WRITE_SNAPSHOT } from '$app/env/private';
 import { snapshot } from '#lib/data/snapshot.ts';
+import { ossRepos, type OssAdvisory, type OssItem, type OssRepo, type OssState } from '#lib/data/opensource.ts';
 
 const OWNER = 'PratyushBalaji';
 const FEATURED = ['One-Line-Leets', 'trainset-tracker', 'chennai-metro-ridership-tracker', 'cryptor', 'BMTC-API', 'devport'];
@@ -330,6 +331,51 @@ function writeSnapshot(data: GitHubData) {
 	const { live: _live, ...rest } = data;
 	writeFileSync('src/lib/data/snapshot.json', JSON.stringify(rest, null, '\t') + '\n');
 	console.log('wrote src/lib/data/snapshot.json');
+}
+
+// Refresh the hand-picked open-source list: stars, and each item's state and diffstat.
+// Anything that fails keeps the value typed into opensource.ts.
+export async function getOss(): Promise<OssRepo[]> {
+	return Promise.all(
+		ossRepos.map(async (r) => {
+			const stars = await gh<{ stargazers_count: number }>(`/repos/${r.repo}`)
+				.then((j) => j.stargazers_count)
+				.catch(() => r.stars);
+			const items = await Promise.all(
+				r.items.map(async (it): Promise<OssItem> => {
+					try {
+						if (it.kind === 'commit') return it;
+						if (it.kind === 'pr') {
+							const p = await gh<{ state: string; merged_at: string | null; additions: number; deletions: number }>(
+								`/repos/${r.repo}/pulls/${it.number}`
+							);
+							const state: OssState = p.merged_at ? 'merged' : p.state === 'open' ? 'open' : 'closed';
+							return { ...it, state, add: p.additions, del: p.deletions, date: p.merged_at?.slice(0, 10) ?? it.date };
+						}
+						const i = await gh<{ state: string }>(`/repos/${r.repo}/issues/${it.number}`);
+						return { ...it, state: i.state === 'open' ? 'open' : 'closed' };
+					} catch {
+						return it;
+					}
+				})
+			);
+			// The advisory's CVE ID, severity and score can change after publishing.
+			const advisory = r.advisory
+				? await gh<{ cve_id: string | null; severity: OssAdvisory['severity']; cvss: { score: number | null; vector_string: string | null } }>(
+						`/repos/${r.repo}/security-advisories/${r.advisory.ghsa}`
+					)
+						.then((a) => ({
+							...r.advisory!,
+							cve: a.cve_id ?? r.advisory!.cve,
+							severity: a.severity ?? r.advisory!.severity,
+							cvss: a.cvss?.score ?? r.advisory!.cvss,
+							vector: a.cvss?.vector_string ?? r.advisory!.vector
+						}))
+						.catch(() => r.advisory)
+				: undefined;
+			return { ...r, stars, items, advisory };
+		})
+	);
 }
 
 let cached: Promise<GitHubData> | undefined;

@@ -18,6 +18,8 @@
 	--pend: #8d857a;
 	--add: #9fd49a;
 	--del: #e59a9a;
+	--merged: #b79cf0;
+	--closed: #8d857a;
 
 	--easy: #8ec5b0;
 	--med: #e3b96b;
@@ -66,6 +68,8 @@
 	--pend: #8a8070;
 	--add: #2f7a46;
 	--del: #a8413f;
+	--merged: #7a52c7;
+	--closed: #7b7268;
 
 	--easy: #2f7a63;
 	--med: #94650f;

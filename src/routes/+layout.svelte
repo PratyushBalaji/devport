@@ -54,6 +54,7 @@
 		<PathBar {path} />
 		<nav aria-label="Sections">
 			<a href="{resolve('/')}#projects">projects</a>
+			<a href="{resolve('/')}#open-source" aria-label="open-source"><span class="long">open-source</span><span class="short">oss</span></a>
 			<a href="{resolve('/')}#experience">experience</a>
 			<a href="{resolve('/')}#activity">activity</a>
 			<button class="theme" onclick={toggleTheme} aria-label="Switch to {theme === 'dark' ? 'light' : 'dark'} theme">
@@ -144,5 +145,24 @@
 		text-decoration: underline;
 		text-decoration-style: dashed;
 		text-underline-offset: 3px;
+	}
+
+	nav .short {
+		display: none;
+	}
+
+	/* Keep the section links on one line on phones. */
+	@media (max-width: 480px) {
+		nav {
+			gap: 14px;
+		}
+
+		nav .long {
+			display: none;
+		}
+
+		nav .short {
+			display: inline;
+		}
 	}
 </style>
