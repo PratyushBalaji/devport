@@ -1,10 +1,10 @@
 {
 	"ridership": {
-		"date": "2026-12-11",
-		"total": 393411,
-		"ncmc": 209226,
-		"qr": 178394,
-		"other": 5791
+		"date": "2026-12-12",
+		"total": 317351,
+		"ncmc": 123643,
+		"qr": 190397,
+		"other": 3311
 	},
 	"fleet": {
 		"asOf": "2026-12-09",
@@ -15,6 +15,38 @@
 	},
 	"commits": {
 		"chennai-metro-ridership-tracker": [
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "6bd94c0",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-13T08:54:00Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/6bd94c08b49c5ccb78c1a790cab5e7d217726449",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "60c1a76",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-13T07:05:16Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/60c1a76dfeab67f6aea72f97c8e86c4798ae0e5b",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a54e3a2",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-13T05:09:15Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a54e3a26a3b76adac6bf28e1c0838c24ff431e63",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "467e234",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-12T15:41:48Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/467e2340722480248fd460d0b50aa62f3eecc12c",
+				"bot": true
+			},
 			{
 				"repo": "chennai-metro-ridership-tracker",
 				"sha": "3b5efa6",
@@ -221,38 +253,6 @@
 				"msg": "chore(data): update daily data",
 				"date": "2026-12-06T23:40:26Z",
 				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a89ecb0c782a1a3438ab7e916c7792b6e51a172c",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "b3967f8",
-				"msg": "chore(data): retry ridership",
-				"date": "2026-12-06T23:36:46Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b3967f883a6509e3f75b59d894b326870aad81a5",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "70b1511",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-06T21:12:53Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/70b15110acfc9c8f0e5a896c21ba0d25a7f841c9",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "e5c60ff",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-06T16:47:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/e5c60ff4ab4a630ffbdae853413bed32eab175a4",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "122ac0b",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-06T13:05:37Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/122ac0b1c1cbe6f1eb3b96dd1ab5b344513af9d2",
 				"bot": true
 			}
 		],
@@ -496,193 +496,6 @@
 				"date": "2025-05-07T16:44:33Z",
 				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
 				"bot": false
-			}
-		],
-		"One-Line-Leets": [
-			{
-				"repo": "One-Line-Leets",
-				"sha": "6271d1d",
-				"msg": "soln: 1328",
-				"date": "2026-12-01T02:38:31Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/6271d1d56c6546767f6875b2ec2140cb6b8bf468",
-				"bot": false,
-				"problem": {
-					"id": 1328,
-					"title": "Break a Palindrome",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "cc68d72",
-				"msg": "soln: 1338",
-				"date": "2026-12-01T02:24:40Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/cc68d722ad66d54e69f4fc08ee89acfaeb0a843a",
-				"bot": false,
-				"problem": {
-					"id": 1338,
-					"title": "Reduce Array Size to The Half",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "37c0304",
-				"msg": "soln: 1481",
-				"date": "2026-12-01T02:13:09Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/37c0304946dca828b6f585f8f16705e9150a8690",
-				"bot": false,
-				"problem": {
-					"id": 1481,
-					"title": "Least Number of Unique Integers after K Removals",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "2ed1960",
-				"msg": "soln: 3016",
-				"date": "2026-12-01T02:06:59Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/2ed196084f103a4b7e0bc7daf654735bea880389",
-				"bot": false,
-				"problem": {
-					"id": 3016,
-					"title": "Minimum Number of Pushes to Type Word II",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "370128a",
-				"msg": "docs: add 1201 to showcase",
-				"date": "2026-12-01T01:57:19Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/370128a55b6b3923cfd7a3526f8d175afc2d135c",
-				"bot": false
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "09c13cd",
-				"msg": "expl: 1201",
-				"date": "2026-12-01T01:57:19Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/09c13cd8d9335072bd040a459089fee9f6da643a",
-				"bot": false
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "bd3e9a2",
-				"msg": "soln: 1201",
-				"date": "2026-12-01T00:55:13Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/bd3e9a248360301e56553b8f80c724f4ff3aa58d",
-				"bot": false,
-				"problem": {
-					"id": 1201,
-					"title": "Ugly Number III",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "8059f0d",
-				"msg": "soln: 3708",
-				"date": "2026-11-30T04:22:13Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/8059f0dc69cad29fbe8f0d9d6abf0c16886df48a",
-				"bot": false,
-				"problem": {
-					"id": 3708,
-					"title": "Longest Fibonacci Subarray",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "a71f420",
-				"msg": "soln: 3918",
-				"date": "2026-11-30T04:13:43Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/a71f420c9861e19203ec63e7f9564e20d81e43bb",
-				"bot": false,
-				"problem": {
-					"id": 3918,
-					"title": "Sum of Primes Between Number and Its Reverse",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "b3278f6",
-				"msg": "soln: 4030",
-				"date": "2026-11-30T04:02:02Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b3278f691f6f99ea223f90cf8355d4b9f9c5686d",
-				"bot": false,
-				"problem": {
-					"id": 4030,
-					"title": "Check ASCII Palindromic",
-					"difficulty": "easy"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "9d6a25c",
-				"msg": "soln: 2319",
-				"date": "2026-11-30T03:54:46Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/9d6a25c89b6543a2e5719a4ad8b9ba23d8c366fa",
-				"bot": false,
-				"problem": {
-					"id": 2319,
-					"title": "Check if Matrix Is X-Matrix",
-					"difficulty": "easy"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "d5dba0f",
-				"msg": "soln: 0400",
-				"date": "2026-11-30T03:22:33Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/d5dba0fff0fe566fc49067261d4d180f64e38ab5",
-				"bot": false,
-				"problem": {
-					"id": 400,
-					"title": "Nth Digit",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "775107a",
-				"msg": "soln: 2110",
-				"date": "2026-11-30T03:09:49Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/775107ac03e2956edf312acca946c850d4e18509",
-				"bot": false,
-				"problem": {
-					"id": 2110,
-					"title": "Number of Smooth Descent Periods of a Stock",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "3d9dad5",
-				"msg": "soln: 1513",
-				"date": "2026-11-30T03:05:02Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/3d9dad5b8796508128de0eb410727677ac3c8681",
-				"bot": false,
-				"problem": {
-					"id": 1513,
-					"title": "Number of Substrings With Only 1s",
-					"difficulty": "medium"
-				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "476894f",
-				"msg": "soln: 1759",
-				"date": "2026-11-30T02:52:25Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/476894f8ab3f01e9644b2d17092788905f81069d",
-				"bot": false,
-				"problem": {
-					"id": 1759,
-					"title": "Count Number of Homogenous Substrings",
-					"difficulty": "medium"
-				}
 			}
 		],
 		"trainset-tracker": [
@@ -930,6 +743,30 @@
 		"devport": [
 			{
 				"repo": "devport",
+				"sha": "82f922f",
+				"msg": "chore: update résumé and experience bullets",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "ded2e07",
+				"msg": "feat: twitter link, security in target roles, tail -n 3",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
+				"bot": false
+			},
+			{
+				"repo": "devport",
+				"sha": "026df14",
+				"msg": "feat: open-source section",
+				"date": "2026-12-13T06:36:17Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
+				"bot": false
+			},
+			{
+				"repo": "devport",
 				"sha": "980418a",
 				"msg": "chore: update résumé",
 				"date": "2026-11-30T00:29:53Z",
@@ -1023,6 +860,193 @@
 				"date": "2026-11-27T01:45:30Z",
 				"url": "https://github.com/PratyushBalaji/devport/commit/0e4549806cc0efdcf9b88f2eb04fcd60b8d73a3a",
 				"bot": false
+			}
+		],
+		"One-Line-Leets": [
+			{
+				"repo": "One-Line-Leets",
+				"sha": "6271d1d",
+				"msg": "soln: 1328",
+				"date": "2026-12-01T02:38:31Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/6271d1d56c6546767f6875b2ec2140cb6b8bf468",
+				"bot": false,
+				"problem": {
+					"id": 1328,
+					"title": "Break a Palindrome",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "cc68d72",
+				"msg": "soln: 1338",
+				"date": "2026-12-01T02:24:40Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/cc68d722ad66d54e69f4fc08ee89acfaeb0a843a",
+				"bot": false,
+				"problem": {
+					"id": 1338,
+					"title": "Reduce Array Size to The Half",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "37c0304",
+				"msg": "soln: 1481",
+				"date": "2026-12-01T02:13:09Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/37c0304946dca828b6f585f8f16705e9150a8690",
+				"bot": false,
+				"problem": {
+					"id": 1481,
+					"title": "Least Number of Unique Integers after K Removals",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "2ed1960",
+				"msg": "soln: 3016",
+				"date": "2026-12-01T02:06:59Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/2ed196084f103a4b7e0bc7daf654735bea880389",
+				"bot": false,
+				"problem": {
+					"id": 3016,
+					"title": "Minimum Number of Pushes to Type Word II",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "370128a",
+				"msg": "docs: add 1201 to showcase",
+				"date": "2026-12-01T01:57:19Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/370128a55b6b3923cfd7a3526f8d175afc2d135c",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "09c13cd",
+				"msg": "expl: 1201",
+				"date": "2026-12-01T01:57:19Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/09c13cd8d9335072bd040a459089fee9f6da643a",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "bd3e9a2",
+				"msg": "soln: 1201",
+				"date": "2026-12-01T00:55:13Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/bd3e9a248360301e56553b8f80c724f4ff3aa58d",
+				"bot": false,
+				"problem": {
+					"id": 1201,
+					"title": "Ugly Number III",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "8059f0d",
+				"msg": "soln: 3708",
+				"date": "2026-11-30T04:22:13Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/8059f0dc69cad29fbe8f0d9d6abf0c16886df48a",
+				"bot": false,
+				"problem": {
+					"id": 3708,
+					"title": "Longest Fibonacci Subarray",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "a71f420",
+				"msg": "soln: 3918",
+				"date": "2026-11-30T04:13:43Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/a71f420c9861e19203ec63e7f9564e20d81e43bb",
+				"bot": false,
+				"problem": {
+					"id": 3918,
+					"title": "Sum of Primes Between Number and Its Reverse",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "b3278f6",
+				"msg": "soln: 4030",
+				"date": "2026-11-30T04:02:02Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b3278f691f6f99ea223f90cf8355d4b9f9c5686d",
+				"bot": false,
+				"problem": {
+					"id": 4030,
+					"title": "Check ASCII Palindromic",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "9d6a25c",
+				"msg": "soln: 2319",
+				"date": "2026-11-30T03:54:46Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/9d6a25c89b6543a2e5719a4ad8b9ba23d8c366fa",
+				"bot": false,
+				"problem": {
+					"id": 2319,
+					"title": "Check if Matrix Is X-Matrix",
+					"difficulty": "easy"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "d5dba0f",
+				"msg": "soln: 0400",
+				"date": "2026-11-30T03:22:33Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/d5dba0fff0fe566fc49067261d4d180f64e38ab5",
+				"bot": false,
+				"problem": {
+					"id": 400,
+					"title": "Nth Digit",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "775107a",
+				"msg": "soln: 2110",
+				"date": "2026-11-30T03:09:49Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/775107ac03e2956edf312acca946c850d4e18509",
+				"bot": false,
+				"problem": {
+					"id": 2110,
+					"title": "Number of Smooth Descent Periods of a Stock",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "3d9dad5",
+				"msg": "soln: 1513",
+				"date": "2026-11-30T03:05:02Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/3d9dad5b8796508128de0eb410727677ac3c8681",
+				"bot": false,
+				"problem": {
+					"id": 1513,
+					"title": "Number of Substrings With Only 1s",
+					"difficulty": "medium"
+				}
+			},
+			{
+				"repo": "One-Line-Leets",
+				"sha": "476894f",
+				"msg": "soln: 1759",
+				"date": "2026-11-30T02:52:25Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/476894f8ab3f01e9644b2d17092788905f81069d",
+				"bot": false,
+				"problem": {
+					"id": 1759,
+					"title": "Count Number of Homogenous Substrings",
+					"difficulty": "medium"
+				}
 			}
 		],
 		"cryptor": [
@@ -1270,61 +1294,61 @@
 	},
 	"recent": [
 		{
-			"repo": "trainset-tracker",
-			"sha": "a6a3513",
-			"msg": "add bmrcl 4rs ts019 ts020 induction",
-			"date": "2026-12-09T12:41:18Z",
-			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/a6a3513184ec07e81c78043780556a88745447db",
+			"repo": "devport",
+			"sha": "82f922f",
+			"msg": "chore: update résumé and experience bullets",
+			"date": "2026-12-13T06:36:23Z",
+			"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
 			"bot": false,
-			"add": 11,
-			"del": 1
+			"add": 2,
+			"del": 2
 		},
 		{
-			"repo": "trainset-tracker",
-			"sha": "796d181",
-			"msg": "polish: make the lifecycle chart and stat tiles easier to read and use",
-			"date": "2026-12-09T11:49:41Z",
-			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/796d181faf3a5bc1d8d9dae2ee86b41a43b39faa",
+			"repo": "devport",
+			"sha": "ded2e07",
+			"msg": "feat: twitter link, security in target roles, tail -n 3",
+			"date": "2026-12-13T06:36:23Z",
+			"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
 			"bot": false,
-			"add": 88,
-			"del": 39
+			"add": 4,
+			"del": 2
 		},
 		{
-			"repo": "trainset-tracker",
-			"sha": "75fced5",
-			"msg": "fix: prune stale map assets, authenticate the data-update fetch, tidy data lookups",
-			"date": "2026-12-09T11:49:41Z",
-			"url": "https://github.com/PratyushBalaji/trainset-tracker/commit/75fced5b6eaee1d25afac788b61c5daa8abfa60a",
+			"repo": "devport",
+			"sha": "026df14",
+			"msg": "feat: open-source section",
+			"date": "2026-12-13T06:36:17Z",
+			"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
 			"bot": false,
-			"add": 77,
-			"del": 51
+			"add": 515,
+			"del": 4
 		}
 	],
 	"languages": [
 		{
 			"name": "python",
 			"key": "python",
-			"pct": 42
+			"pct": 41.5
 		},
 		{
 			"name": "svelte",
 			"key": "svelte",
-			"pct": 25.1
+			"pct": 25.5
 		},
 		{
 			"name": "typescript",
 			"key": "ts",
-			"pct": 20.2
+			"pct": 20.6
 		},
 		{
 			"name": "javascript",
 			"key": "js",
-			"pct": 6.6
+			"pct": 6.5
 		},
 		{
 			"name": "c++",
 			"key": "cpp",
-			"pct": 2.8
+			"pct": 2.7
 		},
 		{
 			"name": "other",
@@ -1333,8 +1357,8 @@
 		}
 	],
 	"contrib": {
-		"total": 682,
-		"start": "2025-12-07",
+		"total": 685,
+		"start": "2025-12-14",
 		"levels": [
 			0,
 			0,
@@ -1372,13 +1396,6 @@
 			0,
 			0,
 			0,
-			0,
-			0,
-			0,
-			0,
-			0,
-			0,
-			0,
 			1,
 			1,
 			0,
@@ -1706,7 +1723,8 @@
 			3,
 			0,
 			0,
-			0
+			0,
+			2
 		]
 	},
 	"leets": {
