@@ -103,11 +103,12 @@
 			<p>
 				CS @ <a class="ul accent" href="https://uwaterloo.ca">UWaterloo</a>. I reverse-engineer transit APIs, track Bengaluru's metro trains
 				from factory to platform, and write LeetCode in one line of Python.<br /><br />Looking for
-				<span class="accent">Summer 2027</span> internships in backend, data and infra.
+				<span class="accent">Summer 2027</span> internships in backend, data, infra, and security.
 			</p>
 			<div class="links">
 				<a href={site.links.github}><GitHubIcon size={14} />github ↗</a>
 				<a href={site.links.linkedin}>linkedin ↗</a>
+				<a href={site.links.twitter}>twitter ↗</a>
 				<a href={site.links.email}>email</a>
 				{#if site.links.resume}<a href={site.links.resume} target="_blank" rel="noopener" data-sveltekit-reload>résumé ↗</a>{/if}
 			</div>

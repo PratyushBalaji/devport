@@ -7,6 +7,7 @@ export const site = {
 	links: {
 		github: 'https://github.com/PratyushBalaji',
 		linkedin: 'https://www.linkedin.com/in/pratyush-balaji/',
+		twitter: 'https://x.com/pratyush_balaji',
 		email: 'mailto:balajipratyushca@gmail.com',
 		resume: '/PratyushBalaji_Resume.pdf' // empty hides the link
 	},

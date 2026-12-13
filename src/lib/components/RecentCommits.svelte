@@ -17,7 +17,7 @@
 				><circle cx="12" cy="12" r="3.5" /><path d="M2 12h6.5M15.5 12H22" /></svg
 			>recent commits
 		</span>
-		<span class="muted small">[latest 3]</span>
+		<span class="muted small">tail -n 3</span>
 	</div>
 
 	<ul>
