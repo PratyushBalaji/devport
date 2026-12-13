@@ -31,7 +31,7 @@ export const jobs: Job[] = [
 		tags: ['python', 'selenium', 'groovy', 'power bi'],
 		bullets: [
 			'Built **Python/Selenium automation** for a large data migration (Kahua, SharePoint → ASITE): metadata entry, workflow navigation, verification and validation against document-control standards.',
-			'Designed and QA-tested **18 multi-stage ASITE workflows** (purchase orders, contract variations, change notices, inspection logs, invoices) with Groovy decision logic, multi-stage approvals and role-based access.',
+			'Designed and QA-tested **18 multi-stage ASITE workflows** (purchase orders, contract variations, change notices, inspection logs, invoices) with Groovy decision logic, multi-stage approvals and role-based access; deployed all 18 to production and trained staff.',
 			'Built Power BI dashboards from Excel/SharePoint data to analyse subcontractor invoices and project spend.'
 		]
 	},
@@ -68,7 +68,7 @@ export const jobs: Job[] = [
 		summary: 'automated intake for a fellowship programme',
 		tags: ['python', 'pandas'],
 		bullets: [
-			'Built a Python/pandas pipeline that processed **400+ fellowship applications and 2,000+ files**: downloading, validating, categorising and organising them for expert review.'
+			'Replaced days of manual intake with a Python/pandas pipeline that downloaded, validated, categorised and organised **400+ fellowship applications and 2,000+ files** for expert review in less than an hour.'
 		]
 	}
 ];
