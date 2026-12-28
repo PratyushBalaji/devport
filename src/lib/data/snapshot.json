@@ -1,10 +1,10 @@
 {
 	"ridership": {
-		"date": "2026-12-26",
-		"total": 166471,
-		"ncmc": 59401,
-		"qr": 105547,
-		"other": 1523
+		"date": "2026-12-27",
+		"total": 131630,
+		"ncmc": 31333,
+		"qr": 99151,
+		"other": 1146
 	},
 	"fleet": {
 		"asOf": "2026-12-18",
@@ -14,30 +14,246 @@
 		"pending": 64
 	},
 	"commits": {
-		"devport": [
+		"chennai-metro-ridership-tracker": [
 			{
-				"repo": "devport",
-				"sha": "82f922f",
-				"msg": "chore: update résumé and experience bullets",
-				"date": "2026-12-13T06:36:23Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "30076b4",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-28T00:17:35Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/30076b4e4e700c3d48bb1e73a78a162090a07bd3",
+				"bot": true
 			},
 			{
-				"repo": "devport",
-				"sha": "ded2e07",
-				"msg": "feat: twitter link, security in target roles, tail -n 3",
-				"date": "2026-12-13T06:36:23Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "72746de",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T15:02:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/72746decf8d35b93fe4c97ad538fe641c279ac22",
+				"bot": true
 			},
 			{
-				"repo": "devport",
-				"sha": "026df14",
-				"msg": "feat: open-source section",
-				"date": "2026-12-13T06:36:17Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "77ab059",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T11:00:57Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/77ab059aeeffa7bfe862b906d1ffaec0efd77c6a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "124a2d8",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-27T07:26:33Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/124a2d8aa292347bdf082d9fd55f912ffd7fca49",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "80b6919",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T00:05:44Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/80b691910d77659ed9edcda4532afa9915c1ebcd",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8deebfb",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T17:59:14Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8deebfb906ebf3460748bc4326bcc5bdcac14d35",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "1eedca6",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T14:39:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1eedca67c01273c71d8ba3547e7b2e7add749d65",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "fd63a42",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T10:53:10Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/fd63a426f35d71044c24c2c7806784748a064b46",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c0b9921",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-26T07:27:19Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c0b99219ca16f4e1b51e9ba02cc1d1f49a349a97",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "3d48143",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T00:35:09Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3d48143e6c84bc558fe8c224d94fee6c184968aa",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "42088a2",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T15:26:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/42088a292104557929eaff160b1cef89f5d87a83",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4452b2e",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T11:25:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4452b2ef174b2c86edaec71f2e31ab84bb027cad",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "d680522",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-25T07:46:26Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d68052206fb19ee3feef58c6686854dc0c825f80",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "de5bb4f",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T00:48:27Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/de5bb4f3c4a4d9d55f14ba2e2343b57aba2416db",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4635c5b",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T15:23:20Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4635c5b57af72f6de051e7e13d232c9154f7247f",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a257933",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T11:16:21Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a25793312e3697e91daef523b8cafddc4464fe73",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "cc90cca",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-24T07:32:21Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/cc90ccaa19ef7cac113beba85051c00b3f9ffad3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "888bcd8",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T00:50:54Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/888bcd80dc1371c93a35356fdb963ea9c274324f",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8133ad8",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-23T15:29:04Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8133ad86cc8e47346b99bf244a8a8f42e153fcaf",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4a056bd",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-23T11:17:42Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4a056bd6082cb1cc7fa014bf3b280f08dec9021b",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "3970d21",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-23T07:26:04Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3970d219a75b4e437e9450e61a31a4ff73cf5686",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "db220f0",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-23T00:47:51Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/db220f0089416bcea5644e9e41567215e8203af9",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "942131e",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-22T15:31:29Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/942131e6ba8802c4c3efa77185970d100b2d8022",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "b0fa2b0",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-22T11:13:26Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b0fa2b0ccb6576173da5d3453c2ffdd0ca48656d",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a2ea380",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-22T07:39:19Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a2ea380b4688ac65b54611065497b5cee2302618",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "0ed369b",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-22T02:25:17Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/0ed369bb9200363d0ef7a5fa734cf1bbe78d9219",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "52b5b21",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-21T17:32:31Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/52b5b216ead87be75c757e60ca28da218a8b6217",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "784fce7",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-21T11:38:48Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/784fce7e2d78a9b968142d620204bb3b9eaeca2d",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a5bab3d",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-21T07:26:16Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a5bab3d3efcdc1f97e3e408e47921d87a51d9083",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "585295a",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-20T23:51:43Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/585295acfee87ce212bdd5624e712f7e7874d271",
+				"bot": true
 			}
 		],
 		"trainset-tracker": [
@@ -282,246 +498,272 @@
 				"bot": false
 			}
 		],
-		"chennai-metro-ridership-tracker": [
+		"devport": [
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "80b6919",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-27T00:05:44Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/80b691910d77659ed9edcda4532afa9915c1ebcd",
-				"bot": true
+				"repo": "devport",
+				"sha": "82f922f",
+				"msg": "chore: update résumé and experience bullets",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8deebfb",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T17:59:14Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8deebfb906ebf3460748bc4326bcc5bdcac14d35",
-				"bot": true
+				"repo": "devport",
+				"sha": "ded2e07",
+				"msg": "feat: twitter link, security in target roles, tail -n 3",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "1eedca6",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T14:39:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1eedca67c01273c71d8ba3547e7b2e7add749d65",
-				"bot": true
+				"repo": "devport",
+				"sha": "026df14",
+				"msg": "feat: open-source section",
+				"date": "2026-12-13T06:36:17Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
+				"bot": false
+			}
+		],
+		"BMTC-API": [
+			{
+				"repo": "BMTC-API",
+				"sha": "f3506fd",
+				"msg": "license",
+				"date": "2026-02-12T14:32:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f3506fdb2f739ca0c7a8dacc9491cb8f5c526485",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "fd63a42",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T10:53:10Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/fd63a426f35d71044c24c2c7806784748a064b46",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "1d5e0a2",
+				"msg": "docs: add visualisation repo link to readme",
+				"date": "2026-02-04T04:27:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1d5e0a249a43bb9b40d8ecbecaa5fe77423136d5",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "c0b9921",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-26T07:27:19Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c0b99219ca16f4e1b51e9ba02cc1d1f49a349a97",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "c0be641",
+				"msg": "updated documentation completion status in toc",
+				"date": "2025-06-11T19:52:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c0be641777d8e2de00fb1b55f17984d9e8bbfb4c",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "3d48143",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T00:35:09Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3d48143e6c84bc558fe8c224d94fee6c184968aa",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "972cfca",
+				"msg": "updated disclaimer",
+				"date": "2025-05-27T14:30:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/972cfca7bc88498ba73b99bf6f8f0eb177808f5e",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "42088a2",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T15:26:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/42088a292104557929eaff160b1cef89f5d87a83",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "b0fea55",
+				"msg": "usage disclaimer",
+				"date": "2025-05-12T18:45:59Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b0fea55910d85196f4d08c0193ef6eb0b0d7ecde",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4452b2e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T11:25:06Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4452b2ef174b2c86edaec71f2e31ab84bb027cad",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "9d535d6",
+				"msg": "Update trips.csv",
+				"date": "2025-05-11T19:29:36Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9d535d608210d35b95e756c4626096ed2d661aee",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "d680522",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-25T07:46:26Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d68052206fb19ee3feef58c6686854dc0c825f80",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "2b7c5b5",
+				"msg": "Update stops.csv",
+				"date": "2025-05-11T19:28:18Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2b7c5b5a838fda75a19e4962794555388591f542",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "de5bb4f",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T00:48:27Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/de5bb4f3c4a4d9d55f14ba2e2343b57aba2416db",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "f8a7c2a",
+				"msg": "Update routes.csv",
+				"date": "2025-05-11T19:27:21Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f8a7c2a2b799de3a14c9169996089af45d36c223",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4635c5b",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T15:23:20Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4635c5b57af72f6de051e7e13d232c9154f7247f",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "730bd21",
+				"msg": "added docs for get helpline and service types (misc 2 & 3)",
+				"date": "2025-05-11T19:21:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/730bd21624d2caa4ce36d051174fdbcb049641fc",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "a257933",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T11:16:21Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a25793312e3697e91daef523b8cafddc4464fe73",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "dd9700c",
+				"msg": "removed optional body",
+				"date": "2025-05-11T19:21:19Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/dd9700cd13c4b882a3334215240be6f725c931b7",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "cc90cca",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-24T07:32:21Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/cc90ccaa19ef7cac113beba85051c00b3f9ffad3",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "0ba13a0",
+				"msg": "updated toc",
+				"date": "2025-05-11T19:10:11Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ba13a0619bb053a24b11796c1926788a2681420",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "888bcd8",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T00:50:54Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/888bcd80dc1371c93a35356fdb963ea9c274324f",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "5c92d99",
+				"msg": "removed unused header",
+				"date": "2025-05-11T18:46:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/5c92d99e588def4094fb3452908094f97c661a88",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8133ad8",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T15:29:04Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8133ad86cc8e47346b99bf244a8a8f42e153fcaf",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "2ef03a4",
+				"msg": "added basic descriptions for api categories",
+				"date": "2025-05-11T18:38:56Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2ef03a46182fffaf5499d27e6415c4f9ee131fc7",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4a056bd",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T11:17:42Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4a056bd6082cb1cc7fa014bf3b280f08dec9021b",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "e5822bc",
+				"msg": "moved misc to end",
+				"date": "2025-05-11T18:32:07Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/e5822bcd3ff4bf3be9c5d4b0bc8310f46ca77a1d",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "3970d21",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-23T07:26:04Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3970d219a75b4e437e9450e61a31a4ff73cf5686",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "c2a1528",
+				"msg": "added misc category and GetMapConfig docs",
+				"date": "2025-05-11T18:31:58Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c2a1528ffd2c5668ab60ad98c3e47ff17c89b96d",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "db220f0",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T00:47:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/db220f0089416bcea5644e9e41567215e8203af9",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "059c023",
+				"msg": "added GetTimetableByRouteId_v3 and updated table of contents",
+				"date": "2025-05-11T18:24:37Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/059c023c35e74acbfbf02d76466de5238f5c2ba9",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "942131e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-22T15:31:29Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/942131e6ba8802c4c3efa77185970d100b2d8022",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "71c1417",
+				"msg": "formatted getttbyst_v4",
+				"date": "2025-05-11T18:19:42Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/71c141706aab0c2528bf9338eb07c889c0d73fca",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "b0fa2b0",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-22T11:13:26Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/b0fa2b0ccb6576173da5d3453c2ffdd0ca48656d",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "af79991",
+				"msg": "Added GetTimetableByStation_v4",
+				"date": "2025-05-11T18:15:52Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/af79991bc93d47daf0942cde766cd9cde07e25fe",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "a2ea380",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-22T07:39:19Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a2ea380b4688ac65b54611065497b5cee2302618",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "80e15f8",
+				"msg": "added GetPathDetails docs",
+				"date": "2025-05-09T11:20:23Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/80e15f81b4ebbc85440a8aed2843c6d55da0fdbd",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "0ed369b",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-22T02:25:17Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/0ed369bb9200363d0ef7a5fa734cf1bbe78d9219",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "9ca5ea7",
+				"msg": "indicated missing / incomplete call docs",
+				"date": "2025-05-08T15:12:35Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9ca5ea7ae8a55f73a0e3be765981324c4c08381f",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "52b5b21",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-21T17:32:31Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/52b5b216ead87be75c757e60ca28da218a8b6217",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "a63e7af",
+				"msg": "Added docs for /GetAllRouteList",
+				"date": "2025-05-08T15:00:13Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/a63e7af23b3e895ba31382b7b9e455a1d554a4ec",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "784fce7",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-21T11:38:48Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/784fce7e2d78a9b968142d620204bb3b9eaeca2d",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "0dc7b9a",
+				"msg": "added get all routes",
+				"date": "2025-05-08T15:00:01Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0dc7b9ae57c79c6bf45a7b993d6b18087354fab6",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "a5bab3d",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-21T07:26:16Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a5bab3d3efcdc1f97e3e408e47921d87a51d9083",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "6fc4c1d",
+				"msg": "added links in table of contents",
+				"date": "2025-05-08T14:44:14Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/6fc4c1d9457b7843cb179646c80efa723893c487",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "585295a",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-20T23:51:43Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/585295acfee87ce212bdd5624e712f7e7874d271",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "ec6ac36",
+				"msg": "format",
+				"date": "2025-05-08T14:40:43Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/ec6ac368e4b4fa97b3513d46714745d286d91879",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "084d01e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-20T17:40:23Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/084d01e39269cc278ee429a742e931d4ce5b5897",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "2926bae",
+				"msg": "reordered docs for clarity, added sections for search, static, live calls",
+				"date": "2025-05-08T14:40:02Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2926baed1f50c720bc5588b1d95d4c404734163c",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "9facd5b",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-20T14:02:21Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9facd5bedb62330ef780d9f68e82b04d2d26af1a",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "8209e81",
+				"msg": "Added new docs for api calls, updated format",
+				"date": "2025-05-08T14:24:49Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/8209e81c3e0e01f123de2bdfb55d1b31a88d4cea",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "9761d10",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-20T09:59:36Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9761d1093675841d9aa55380128575d8d8742b91",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "0ac8cc4",
+				"msg": "updated .bru files",
+				"date": "2025-05-08T14:24:27Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ac8cc441182622b0d687d9dc5a31f2ecfa67adc",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "f45bc47",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-20T06:41:33Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f45bc47eb35106d2259c79cd5328c0fe99a1e52d",
-				"bot": true
+				"repo": "BMTC-API",
+				"sha": "deaf330",
+				"msg": "moved collection.bru to bruno folder so it can be imported on bruno",
+				"date": "2025-05-08T13:08:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/deaf330bbcd1e86cf37a68a7b85806b70d40957c",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "1e29c52",
+				"msg": "fixed json error highlight",
+				"date": "2025-05-08T12:51:51Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1e29c526d3f827dbfe468c94afb4803ad90d98d2",
+				"bot": false
+			},
+			{
+				"repo": "BMTC-API",
+				"sha": "b373b77",
+				"msg": "resolved merge conflicts",
+				"date": "2025-05-07T16:44:33Z",
+				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
+				"bot": false
 			}
 		],
 		"cryptor": [
@@ -769,6 +1011,14 @@
 		"One-Line-Leets": [
 			{
 				"repo": "One-Line-Leets",
+				"sha": "39f99bb",
+				"msg": "soln: 3146",
+				"date": "2026-12-27T16:24:02Z",
+				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/39f99bbbf378f4f155d07eab463c23f9266895be",
+				"bot": false
+			},
+			{
+				"repo": "One-Line-Leets",
 				"sha": "c354425",
 				"msg": "soln: 0020",
 				"date": "2026-12-23T17:32:16Z",
@@ -938,265 +1188,20 @@
 					"title": "Check if Matrix Is X-Matrix",
 					"difficulty": "easy"
 				}
-			},
-			{
-				"repo": "One-Line-Leets",
-				"sha": "d5dba0f",
-				"msg": "soln: 0400",
-				"date": "2026-11-30T03:22:33Z",
-				"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/d5dba0fff0fe566fc49067261d4d180f64e38ab5",
-				"bot": false,
-				"problem": {
-					"id": 400,
-					"title": "Nth Digit",
-					"difficulty": "medium"
-				}
-			}
-		],
-		"BMTC-API": [
-			{
-				"repo": "BMTC-API",
-				"sha": "f3506fd",
-				"msg": "license",
-				"date": "2026-02-12T14:32:52Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f3506fdb2f739ca0c7a8dacc9491cb8f5c526485",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "1d5e0a2",
-				"msg": "docs: add visualisation repo link to readme",
-				"date": "2026-02-04T04:27:18Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1d5e0a249a43bb9b40d8ecbecaa5fe77423136d5",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "c0be641",
-				"msg": "updated documentation completion status in toc",
-				"date": "2025-06-11T19:52:36Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c0be641777d8e2de00fb1b55f17984d9e8bbfb4c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "972cfca",
-				"msg": "updated disclaimer",
-				"date": "2025-05-27T14:30:49Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/972cfca7bc88498ba73b99bf6f8f0eb177808f5e",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "b0fea55",
-				"msg": "usage disclaimer",
-				"date": "2025-05-12T18:45:59Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b0fea55910d85196f4d08c0193ef6eb0b0d7ecde",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "9d535d6",
-				"msg": "Update trips.csv",
-				"date": "2025-05-11T19:29:36Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9d535d608210d35b95e756c4626096ed2d661aee",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2b7c5b5",
-				"msg": "Update stops.csv",
-				"date": "2025-05-11T19:28:18Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2b7c5b5a838fda75a19e4962794555388591f542",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "f8a7c2a",
-				"msg": "Update routes.csv",
-				"date": "2025-05-11T19:27:21Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/f8a7c2a2b799de3a14c9169996089af45d36c223",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "730bd21",
-				"msg": "added docs for get helpline and service types (misc 2 & 3)",
-				"date": "2025-05-11T19:21:42Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/730bd21624d2caa4ce36d051174fdbcb049641fc",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "dd9700c",
-				"msg": "removed optional body",
-				"date": "2025-05-11T19:21:19Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/dd9700cd13c4b882a3334215240be6f725c931b7",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0ba13a0",
-				"msg": "updated toc",
-				"date": "2025-05-11T19:10:11Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ba13a0619bb053a24b11796c1926788a2681420",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "5c92d99",
-				"msg": "removed unused header",
-				"date": "2025-05-11T18:46:43Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/5c92d99e588def4094fb3452908094f97c661a88",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2ef03a4",
-				"msg": "added basic descriptions for api categories",
-				"date": "2025-05-11T18:38:56Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2ef03a46182fffaf5499d27e6415c4f9ee131fc7",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "e5822bc",
-				"msg": "moved misc to end",
-				"date": "2025-05-11T18:32:07Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/e5822bcd3ff4bf3be9c5d4b0bc8310f46ca77a1d",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "c2a1528",
-				"msg": "added misc category and GetMapConfig docs",
-				"date": "2025-05-11T18:31:58Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/c2a1528ffd2c5668ab60ad98c3e47ff17c89b96d",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "059c023",
-				"msg": "added GetTimetableByRouteId_v3 and updated table of contents",
-				"date": "2025-05-11T18:24:37Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/059c023c35e74acbfbf02d76466de5238f5c2ba9",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "71c1417",
-				"msg": "formatted getttbyst_v4",
-				"date": "2025-05-11T18:19:42Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/71c141706aab0c2528bf9338eb07c889c0d73fca",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "af79991",
-				"msg": "Added GetTimetableByStation_v4",
-				"date": "2025-05-11T18:15:52Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/af79991bc93d47daf0942cde766cd9cde07e25fe",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "80e15f8",
-				"msg": "added GetPathDetails docs",
-				"date": "2025-05-09T11:20:23Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/80e15f81b4ebbc85440a8aed2843c6d55da0fdbd",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "9ca5ea7",
-				"msg": "indicated missing / incomplete call docs",
-				"date": "2025-05-08T15:12:35Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/9ca5ea7ae8a55f73a0e3be765981324c4c08381f",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "a63e7af",
-				"msg": "Added docs for /GetAllRouteList",
-				"date": "2025-05-08T15:00:13Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/a63e7af23b3e895ba31382b7b9e455a1d554a4ec",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0dc7b9a",
-				"msg": "added get all routes",
-				"date": "2025-05-08T15:00:01Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0dc7b9ae57c79c6bf45a7b993d6b18087354fab6",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "6fc4c1d",
-				"msg": "added links in table of contents",
-				"date": "2025-05-08T14:44:14Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/6fc4c1d9457b7843cb179646c80efa723893c487",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "ec6ac36",
-				"msg": "format",
-				"date": "2025-05-08T14:40:43Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/ec6ac368e4b4fa97b3513d46714745d286d91879",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "2926bae",
-				"msg": "reordered docs for clarity, added sections for search, static, live calls",
-				"date": "2025-05-08T14:40:02Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/2926baed1f50c720bc5588b1d95d4c404734163c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "8209e81",
-				"msg": "Added new docs for api calls, updated format",
-				"date": "2025-05-08T14:24:49Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/8209e81c3e0e01f123de2bdfb55d1b31a88d4cea",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "0ac8cc4",
-				"msg": "updated .bru files",
-				"date": "2025-05-08T14:24:27Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/0ac8cc441182622b0d687d9dc5a31f2ecfa67adc",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "deaf330",
-				"msg": "moved collection.bru to bruno folder so it can be imported on bruno",
-				"date": "2025-05-08T13:08:51Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/deaf330bbcd1e86cf37a68a7b85806b70d40957c",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "1e29c52",
-				"msg": "fixed json error highlight",
-				"date": "2025-05-08T12:51:51Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/1e29c526d3f827dbfe468c94afb4803ad90d98d2",
-				"bot": false
-			},
-			{
-				"repo": "BMTC-API",
-				"sha": "b373b77",
-				"msg": "resolved merge conflicts",
-				"date": "2025-05-07T16:44:33Z",
-				"url": "https://github.com/PratyushBalaji/BMTC-API/commit/b373b773a96be00e57bc0499c3a49ca4c17e723c",
-				"bot": false
 			}
 		]
 	},
 	"recent": [
+		{
+			"repo": "One-Line-Leets",
+			"sha": "39f99bb",
+			"msg": "soln: 3146",
+			"date": "2026-12-27T16:24:02Z",
+			"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/39f99bbbf378f4f155d07eab463c23f9266895be",
+			"bot": false,
+			"add": 9,
+			"del": 0
+		},
 		{
 			"repo": "One-Line-Leets",
 			"sha": "c354425",
@@ -1225,21 +1230,6 @@
 				"id": 3364,
 				"title": "Minimum Positive Sum Subarray ",
 				"difficulty": "easy"
-			}
-		},
-		{
-			"repo": "One-Line-Leets",
-			"sha": "b0406ec",
-			"msg": "soln: 0056",
-			"date": "2026-12-19T12:21:01Z",
-			"url": "https://github.com/PratyushBalaji/One-Line-Leets/commit/b0406ecf2d8ecd4e2ef26eec9895cc8b6599511a",
-			"bot": false,
-			"add": 8,
-			"del": 0,
-			"problem": {
-				"id": 56,
-				"title": "Merge Intervals",
-				"difficulty": "medium"
 			}
 		}
 	],
@@ -1276,7 +1266,7 @@
 		}
 	],
 	"contrib": {
-		"total": 695,
+		"total": 697,
 		"start": "2025-12-28",
 		"levels": [
 			0,
@@ -1643,6 +1633,7 @@
 			0,
 			0,
 			0,
+			1,
 			0
 		]
 	},
