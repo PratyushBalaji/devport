@@ -1,10 +1,10 @@
 {
 	"ridership": {
-		"date": "2026-12-29",
-		"total": 353462,
-		"ncmc": 176354,
-		"qr": 171498,
-		"other": 5610
+		"date": "2026-12-30",
+		"total": 360759,
+		"ncmc": 177087,
+		"qr": 178086,
+		"other": 5586
 	},
 	"fleet": {
 		"asOf": "2026-12-18",
@@ -14,246 +14,30 @@
 		"pending": 64
 	},
 	"commits": {
-		"chennai-metro-ridership-tracker": [
+		"devport": [
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "c25b507",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-30T01:38:03Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c25b5076aea423da09adcb8f23d0325fadd2677d",
-				"bot": true
+				"repo": "devport",
+				"sha": "82f922f",
+				"msg": "chore: update résumé and experience bullets",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "75f5903",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-29T16:11:48Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/75f5903613e8b9ce3ef7e07c06f4938488089c49",
-				"bot": true
+				"repo": "devport",
+				"sha": "ded2e07",
+				"msg": "feat: twitter link, security in target roles, tail -n 3",
+				"date": "2026-12-13T06:36:23Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
+				"bot": false
 			},
 			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "7cd0a63",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-29T12:10:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/7cd0a6352f931aa4c9147b832dcc076cb1df02d2",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4e7525f",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-29T08:29:54Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4e7525fd7d150dc4d91bdb3d6ab1a73f1e203464",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "22cc3bb",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-29T03:14:17Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/22cc3bbce82f224eeba879271983c61b542f6880",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "9dec886",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-28T12:54:44Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9dec8863899bca01a737a00763de1430d2113c70",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "d2ce7ce",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-28T08:23:08Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d2ce7ce4fda77e7867b1d8c5653c4b7f2aa1e361",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "30076b4",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-28T00:17:35Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/30076b4e4e700c3d48bb1e73a78a162090a07bd3",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "72746de",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-27T15:02:06Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/72746decf8d35b93fe4c97ad538fe641c279ac22",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "77ab059",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-27T11:00:57Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/77ab059aeeffa7bfe862b906d1ffaec0efd77c6a",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "124a2d8",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-27T07:26:33Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/124a2d8aa292347bdf082d9fd55f912ffd7fca49",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "80b6919",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-27T00:05:44Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/80b691910d77659ed9edcda4532afa9915c1ebcd",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8deebfb",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T17:59:14Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8deebfb906ebf3460748bc4326bcc5bdcac14d35",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "1eedca6",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T14:39:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1eedca67c01273c71d8ba3547e7b2e7add749d65",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "fd63a42",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T10:53:10Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/fd63a426f35d71044c24c2c7806784748a064b46",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "c0b9921",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-26T07:27:19Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c0b99219ca16f4e1b51e9ba02cc1d1f49a349a97",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "3d48143",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-26T00:35:09Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3d48143e6c84bc558fe8c224d94fee6c184968aa",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "42088a2",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T15:26:50Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/42088a292104557929eaff160b1cef89f5d87a83",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4452b2e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T11:25:06Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4452b2ef174b2c86edaec71f2e31ab84bb027cad",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "d680522",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-25T07:46:26Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d68052206fb19ee3feef58c6686854dc0c825f80",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "de5bb4f",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-25T00:48:27Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/de5bb4f3c4a4d9d55f14ba2e2343b57aba2416db",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4635c5b",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T15:23:20Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4635c5b57af72f6de051e7e13d232c9154f7247f",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "a257933",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T11:16:21Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a25793312e3697e91daef523b8cafddc4464fe73",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "cc90cca",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-24T07:32:21Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/cc90ccaa19ef7cac113beba85051c00b3f9ffad3",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "888bcd8",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-24T00:50:54Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/888bcd80dc1371c93a35356fdb963ea9c274324f",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "8133ad8",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T15:29:04Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8133ad86cc8e47346b99bf244a8a8f42e153fcaf",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "4a056bd",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T11:17:42Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4a056bd6082cb1cc7fa014bf3b280f08dec9021b",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "3970d21",
-				"msg": "chore(data): update phpdt",
-				"date": "2026-12-23T07:26:04Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3970d219a75b4e437e9450e61a31a4ff73cf5686",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "db220f0",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-23T00:47:51Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/db220f0089416bcea5644e9e41567215e8203af9",
-				"bot": true
-			},
-			{
-				"repo": "chennai-metro-ridership-tracker",
-				"sha": "942131e",
-				"msg": "chore(data): update daily data",
-				"date": "2026-12-22T15:31:29Z",
-				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/942131e6ba8802c4c3efa77185970d100b2d8022",
-				"bot": true
+				"repo": "devport",
+				"sha": "026df14",
+				"msg": "feat: open-source section",
+				"date": "2026-12-13T06:36:17Z",
+				"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
+				"bot": false
 			}
 		],
 		"trainset-tracker": [
@@ -498,30 +282,246 @@
 				"bot": false
 			}
 		],
-		"devport": [
+		"chennai-metro-ridership-tracker": [
 			{
-				"repo": "devport",
-				"sha": "82f922f",
-				"msg": "chore: update résumé and experience bullets",
-				"date": "2026-12-13T06:36:23Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/82f922f99c537d7b95d37860ec39972f5e495f74",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "dd8bd71",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-31T01:20:29Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/dd8bd71390c10a67e91c3609ab69c63ef51585eb",
+				"bot": true
 			},
 			{
-				"repo": "devport",
-				"sha": "ded2e07",
-				"msg": "feat: twitter link, security in target roles, tail -n 3",
-				"date": "2026-12-13T06:36:23Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/ded2e072d56248c2170744571534738322661ee1",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "f25e7ea",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-30T15:44:59Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/f25e7eadae62e687781b9d588f210e76564e3cca",
+				"bot": true
 			},
 			{
-				"repo": "devport",
-				"sha": "026df14",
-				"msg": "feat: open-source section",
-				"date": "2026-12-13T06:36:17Z",
-				"url": "https://github.com/PratyushBalaji/devport/commit/026df1477618adcae21a72fa61759b5f9137b0da",
-				"bot": false
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4f109e7",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-30T11:40:36Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4f109e7adaead190c9b4b5ac5293ff01084963f9",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "2f9b0c9",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-30T08:04:08Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/2f9b0c9cb1fca586b8e520aa88ef8f3379bca3a5",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c25b507",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-30T01:38:03Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c25b5076aea423da09adcb8f23d0325fadd2677d",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "75f5903",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-29T16:11:48Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/75f5903613e8b9ce3ef7e07c06f4938488089c49",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "7cd0a63",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-29T12:10:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/7cd0a6352f931aa4c9147b832dcc076cb1df02d2",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4e7525f",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-29T08:29:54Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4e7525fd7d150dc4d91bdb3d6ab1a73f1e203464",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "22cc3bb",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-29T03:14:17Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/22cc3bbce82f224eeba879271983c61b542f6880",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "9dec886",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-28T12:54:44Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/9dec8863899bca01a737a00763de1430d2113c70",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "d2ce7ce",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-28T08:23:08Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d2ce7ce4fda77e7867b1d8c5653c4b7f2aa1e361",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "30076b4",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-28T00:17:35Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/30076b4e4e700c3d48bb1e73a78a162090a07bd3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "72746de",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T15:02:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/72746decf8d35b93fe4c97ad538fe641c279ac22",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "77ab059",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T11:00:57Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/77ab059aeeffa7bfe862b906d1ffaec0efd77c6a",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "124a2d8",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-27T07:26:33Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/124a2d8aa292347bdf082d9fd55f912ffd7fca49",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "80b6919",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-27T00:05:44Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/80b691910d77659ed9edcda4532afa9915c1ebcd",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8deebfb",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T17:59:14Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8deebfb906ebf3460748bc4326bcc5bdcac14d35",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "1eedca6",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T14:39:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/1eedca67c01273c71d8ba3547e7b2e7add749d65",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "fd63a42",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T10:53:10Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/fd63a426f35d71044c24c2c7806784748a064b46",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "c0b9921",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-26T07:27:19Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/c0b99219ca16f4e1b51e9ba02cc1d1f49a349a97",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "3d48143",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-26T00:35:09Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/3d48143e6c84bc558fe8c224d94fee6c184968aa",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "42088a2",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T15:26:50Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/42088a292104557929eaff160b1cef89f5d87a83",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4452b2e",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T11:25:06Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4452b2ef174b2c86edaec71f2e31ab84bb027cad",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "d680522",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-25T07:46:26Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/d68052206fb19ee3feef58c6686854dc0c825f80",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "de5bb4f",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-25T00:48:27Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/de5bb4f3c4a4d9d55f14ba2e2343b57aba2416db",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "4635c5b",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T15:23:20Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/4635c5b57af72f6de051e7e13d232c9154f7247f",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "a257933",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T11:16:21Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/a25793312e3697e91daef523b8cafddc4464fe73",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "cc90cca",
+				"msg": "chore(data): update phpdt",
+				"date": "2026-12-24T07:32:21Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/cc90ccaa19ef7cac113beba85051c00b3f9ffad3",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "888bcd8",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-24T00:50:54Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/888bcd80dc1371c93a35356fdb963ea9c274324f",
+				"bot": true
+			},
+			{
+				"repo": "chennai-metro-ridership-tracker",
+				"sha": "8133ad8",
+				"msg": "chore(data): update daily data",
+				"date": "2026-12-23T15:29:04Z",
+				"url": "https://github.com/PratyushBalaji/chennai-metro-ridership-tracker/commit/8133ad86cc8e47346b99bf244a8a8f42e153fcaf",
+				"bot": true
 			}
 		],
 		"cryptor": [
@@ -1644,6 +1644,7 @@
 			0,
 			0,
 			1,
+			0,
 			0,
 			0,
 			0
